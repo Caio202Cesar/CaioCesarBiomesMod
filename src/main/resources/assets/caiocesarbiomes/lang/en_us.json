@@ -427,7 +427,9 @@
   "block.caiocesarbiomes.western_hemlock_planks": "Tsuga Planks",
   "block.caiocesarbiomes.western_hemlock_leaves": "Western Hemlock Leaves",
   "block.caiocesarbiomes.western_hemlock_sapling": "Western Hemlock Sapling",
+
   "block.caiocesarbiomes.yew_log": "Yew Log",
+  "block.caiocesarbiomes.stripped_yew_log": "Stripped Yew Log",
   "block.caiocesarbiomes.yew_planks": "Yew Planks",
   "block.caiocesarbiomes.yew_leaves": "Yew Leaves",
   "block.caiocesarbiomes.yew_fruiting_leaves": "Yew Fruiting Leaves",
