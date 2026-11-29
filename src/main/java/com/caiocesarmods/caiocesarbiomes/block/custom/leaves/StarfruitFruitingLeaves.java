@@ -99,7 +99,7 @@ public class StarfruitFruitingLeaves extends LeavesBlock implements IForgeSheara
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.STARFRUIT_WINTER_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, TreeBlocks.STARFRUIT_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }

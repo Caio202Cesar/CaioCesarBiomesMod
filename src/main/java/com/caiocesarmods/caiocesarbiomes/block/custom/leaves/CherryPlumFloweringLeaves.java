@@ -75,7 +75,7 @@ public class CherryPlumFloweringLeaves extends LeavesBlock implements IForgeShea
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_WINTER_BRANCHES.get()
+            worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 

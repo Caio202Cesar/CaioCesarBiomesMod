@@ -114,7 +114,7 @@ public class OrchidTreeLeaves extends LeavesBlock implements IForgeShearable {
     private void setDeciduous(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.ORCHID_TREE_WINTER_BRANCHES.get()
+                TreeBlocks.ORCHID_TREE_BRANCHES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),

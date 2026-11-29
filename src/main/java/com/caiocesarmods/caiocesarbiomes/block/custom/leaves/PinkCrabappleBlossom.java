@@ -53,7 +53,7 @@ public class PinkCrabappleBlossom extends LeavesBlock implements IForgeShearable
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.PINK_CRABAPPLE_WINTER_BRANCHES.get()
+            worldIn.setBlockState(pos, TreeBlocks.PINK_CRABAPPLE_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }

@@ -109,7 +109,7 @@ public class PomegranateWinterFruitingBranches extends LeavesBlock implements IF
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_WINTER_BRANCHES.get().getDefaultState());
+            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_BRANCHES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

@@ -83,7 +83,7 @@ public class PinkCrapeMyrtleSpringLeaves extends LeavesBlock implements IForgeSh
                 int distance = state.get(LeavesBlock.DISTANCE);
                 boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-                worldIn.setBlockState(pos, TreeBlocks.PINK_CRAPE_MYRTLE_WINTER_BRANCHES.get()
+                worldIn.setBlockState(pos, TreeBlocks.PINK_CRAPE_MYRTLE_BRANCHES.get()
                         .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
                 return;
             }

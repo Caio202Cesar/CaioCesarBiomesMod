@@ -73,7 +73,7 @@ public class PersimmonWinterFruitingBranches extends LeavesBlock implements IFor
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.PERSIMMON_WINTER_BRANCHES.get().getDefaultState());
+            worldIn.setBlockState(pos, TreeBlocks.PERSIMMON_BRANCHES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

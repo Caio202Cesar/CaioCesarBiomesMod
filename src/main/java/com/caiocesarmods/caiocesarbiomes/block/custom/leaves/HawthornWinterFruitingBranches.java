@@ -115,7 +115,7 @@ public class HawthornWinterFruitingBranches extends LeavesBlock implements IForg
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.HAWTHORN_WINTER_BRANCHES.get().getDefaultState());
+            worldIn.setBlockState(pos, TreeBlocks.HAWTHORN_BRANCHES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

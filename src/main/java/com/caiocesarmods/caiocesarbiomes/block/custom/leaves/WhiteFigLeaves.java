@@ -47,7 +47,7 @@ public class WhiteFigLeaves extends LeavesBlock implements IForgeShearable {
 
             worldIn.setBlockState(
                     pos,
-                    TreeBlocks.WHITE_FIG_WINTER_BRANCHES.get()
+                    TreeBlocks.WHITE_FIG_BRANCHES.get()
                             .getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance)
                             .with(LeavesBlock.PERSISTENT, persistent),
@@ -64,7 +64,7 @@ public class WhiteFigLeaves extends LeavesBlock implements IForgeShearable {
 
             worldIn.setBlockState(
                     pos,
-                    TreeBlocks.WHITE_FIG_WINTER_BRANCHES.get()
+                    TreeBlocks.WHITE_FIG_BRANCHES.get()
                             .getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance)
                             .with(LeavesBlock.PERSISTENT, persistent),
