@@ -801,8 +801,8 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BALD_CYPRESS_AUTUMN_LEAVES));
     public static final RegistryObject<Block> BALD_CYPRESS_AUTUMN_LEAVES = registerBlock("bald_cypress_fall_leaves",
             () -> new BaldCypressAutumnLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BALD_CYPRESS_LEAVES));
-    public static final RegistryObject<Block> BALD_CYPRESS_LEAVES = registerBlock("bald_cypress_branches",
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BALD_CYPRESS_BRANCHES));
+    public static final RegistryObject<Block> BALD_CYPRESS_BRANCHES = registerBlock("bald_cypress_branches",
             () -> new BaldCypressWinterLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BALD_CYPRESS_LEAVES));
     public static final RegistryObject<Block> BALD_CYPRESS_AERIAL_ROOT_LARGE = registerBlock("bald_cypress_aerial_root_large",
@@ -1989,10 +1989,10 @@ public class TreeBlocks {
     public static final RegistryObject<Block> STARFRUIT_FRUITING_LEAVES = registerBlock("starfruit_fruiting_leaves",
             () -> new StarfruitFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> STARFRUIT_LEAVES = registerBlock("starfruit_winter_leaves",
+    public static final RegistryObject<Block> STARFRUIT_WINTER_LEAVES = registerBlock("starfruit_winter_leaves",
             () -> new StarfruitWinterLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.STARFRUIT_BRANCHES));
-    public static final RegistryObject<Block> STARFRUIT_FRUITING_LEAVES = registerBlock("starfruit_winter_fruiting_leaves",
+    public static final RegistryObject<Block> STARFRUIT_WINTER_FRUITING_LEAVES = registerBlock("starfruit_winter_fruiting_leaves",
             () -> new StarfruitWinterFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.STARFRUIT_BRANCHES));
     public static final RegistryObject<Block> STARFRUIT_BRANCHES = registerBlock("starfruit_branches",

@@ -77,7 +77,7 @@ public class StarfruitLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.STARFRUIT_LEAVES.get()
+            worldIn.setBlockState(pos, TreeBlocks.STARFRUIT_WINTER_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
