@@ -309,7 +309,7 @@ public class DefaultBiomeTreeFeatures {
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(5, 0.1F, 1))));
 
     /// Temperate
-    public static final ConfiguredFeature<?, ?> GIANT_GINKGO_FOREST_TRESS = register("giant_ginkgo_trees",
+    public static final ConfiguredFeature<?, ?> GIANT_GINKGO_FOREST_TRESS = register("ginkgo_forest_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(GINKGO_FANCY_TREE.withChance(0.2F),
                             ANCIENT_GINKGO_TREE.withChance(0.2F), LARGE_CONIC_GINKGO_TREE.withChance(0.2F)),
                             CONIC_GINKGO_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
