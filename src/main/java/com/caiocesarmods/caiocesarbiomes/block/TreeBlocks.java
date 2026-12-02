@@ -1689,40 +1689,40 @@ public class TreeBlocks {
                     .zeroHardnessAndResistance().notSolid()));
 
     //Lenga
-    public static final RegistryObject<Block> RED_LENGA_LEAVES = registerBlock("red_lenga_leaves",
+    public static final RegistryObject<Block> RED_LENGA_LEAVES = registerBlock("lenga_red_leaves",
             () -> new LengaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_LENGA_FALL_LEAVES));
-    public static final RegistryObject<Block> RED_LENGA_FALL_LEAVES = registerBlock("red_lenga_fall_leaves",
+    public static final RegistryObject<Block> RED_LENGA_FALL_LEAVES = registerBlock("lenga_red_fall_leaves",
             () -> new LengaFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_LENGA_BRANCHES));
-    public static final RegistryObject<Block> RED_LENGA_BRANCHES = registerBlock("red_lenga_branches",
+    public static final RegistryObject<Block> RED_LENGA_BRANCHES = registerBlock("lenga_red_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_LENGA_LEAVES));
-    public static final RegistryObject<Block> RED_LENGA_SAPLING = registerBlock("red_lenga_sapling",
+    public static final RegistryObject<Block> RED_LENGA_SAPLING = registerBlock("lenga_red_sapling",
             RedLengaSapling::new);
 
-    public static final RegistryObject<Block> ORANGE_LENGA_LEAVES = registerBlock("orange_lenga_leaves",
+    public static final RegistryObject<Block> ORANGE_LENGA_LEAVES = registerBlock("lenga_orange_leaves",
             () -> new LengaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.ORANGE_LENGA_FALL_LEAVES));
-    public static final RegistryObject<Block> ORANGE_LENGA_FALL_LEAVES = registerBlock("orange_lenga_fall_leaves",
+    public static final RegistryObject<Block> ORANGE_LENGA_FALL_LEAVES = registerBlock("lenga_orange_fall_leaves",
             () -> new LengaFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.ORANGE_LENGA_BRANCHES));
-    public static final RegistryObject<Block> ORANGE_LENGA_BRANCHES = registerBlock("orange_lenga_branches",
+    public static final RegistryObject<Block> ORANGE_LENGA_BRANCHES = registerBlock("lenga_orange_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.ORANGE_LENGA_LEAVES));
-    public static final RegistryObject<Block> ORANGE_LENGA_SAPLING = registerBlock("orange_lenga_sapling",
+    public static final RegistryObject<Block> ORANGE_LENGA_SAPLING = registerBlock("lenga_orange_sapling",
             OrangeLengaSapling::new);
 
-    public static final RegistryObject<Block> YELLOW_LENGA_LEAVES = registerBlock("yellow_lenga_leaves",
+    public static final RegistryObject<Block> YELLOW_LENGA_LEAVES = registerBlock("lenga_yellow_leaves",
             () -> new LengaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YELLOW_LENGA_FALL_LEAVES));
-    public static final RegistryObject<Block> YELLOW_LENGA_FALL_LEAVES = registerBlock("yellow_lenga_fall_leaves",
+    public static final RegistryObject<Block> YELLOW_LENGA_FALL_LEAVES = registerBlock("lenga_yellow_fall_leaves",
             () -> new LengaFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YELLOW_LENGA_BRANCHES));
-    public static final RegistryObject<Block> YELLOW_LENGA_BRANCHES = registerBlock("yellow_lenga_branches",
+    public static final RegistryObject<Block> YELLOW_LENGA_BRANCHES = registerBlock("lengayellow__branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YELLOW_LENGA_LEAVES));
-    public static final RegistryObject<Block> YELLOW_LENGA_SAPLING = registerBlock("yellow_lenga_sapling",
+    public static final RegistryObject<Block> YELLOW_LENGA_SAPLING = registerBlock("lenga_yellow_sapling",
             YellowLengaSapling::new);
 
     //Coihue
