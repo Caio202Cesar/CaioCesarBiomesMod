@@ -34,7 +34,7 @@ public class OcoteaSapling extends SaplingBlock {
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
         RenderTypeLookup.setRenderLayer(TreeBlocks.OCOTEA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_OCOTEA_FOREST_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_OCOTEA_SAPLING.get(), RenderType.getCutout());
 
     }
 
@@ -46,11 +46,11 @@ public class OcoteaSapling extends SaplingBlock {
         return 60;
     }
 
-    //Hardy from zone 9 to 11
+    //Hardy from zone 10 to 11
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
-        float minTemp = 0.8f;
+        float minTemp = 0.85f;
         float maxTemp = 0.94f;
 
         if (biomeTemp >= minTemp && biomeTemp <= maxTemp) {
@@ -73,7 +73,7 @@ public class OcoteaSapling extends SaplingBlock {
 
         // ---- YOUR TEMPERATURE RESTRICTION LOGIC ----
         boolean tooHot = temp > 0.94F;
-        boolean tooCold = temp < 0.8F;
+        boolean tooCold = temp < 0.85F;
 
         if (tooHot || tooCold) {
             return false;
@@ -92,7 +92,7 @@ public class OcoteaSapling extends SaplingBlock {
     public ActionResultType onBlockActivated(BlockState state, World worldIn, BlockPos pos, PlayerEntity player, Hand handIn, BlockRayTraceResult hit) {
         if (!worldIn.isRemote) {
             float temp = worldIn.getBiome(pos).getTemperature(pos);
-            float minTemp = 0.8f, maxTemp = 0.94f;
+            float minTemp = 0.85f, maxTemp = 0.94f;
 
             if (temp < minTemp) {
                 player.sendMessage(
