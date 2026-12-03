@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "caiocesarbiomes:block/royal_poinciana_log",
+    "side": "caiocesarbiomes:block/royal_poinciana_log"
+  }
+}
