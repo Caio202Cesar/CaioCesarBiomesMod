@@ -1719,7 +1719,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> YELLOW_LENGA_FALL_LEAVES = registerBlock("lenga_yellow_fall_leaves",
             () -> new LengaFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YELLOW_LENGA_BRANCHES));
-    public static final RegistryObject<Block> YELLOW_LENGA_BRANCHES = registerBlock("lengayellow__branches",
+    public static final RegistryObject<Block> YELLOW_LENGA_BRANCHES = registerBlock("lenga_yellow_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YELLOW_LENGA_LEAVES));
     public static final RegistryObject<Block> YELLOW_LENGA_SAPLING = registerBlock("lenga_yellow_sapling",
