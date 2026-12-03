@@ -340,10 +340,10 @@ public class TreeFeatures {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> MESQUITE_TREE = register("mesquite_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.MESQUITE_LOG),
                     new SimpleBlockStateProvider(States.MESQUITE_LEAVES),
-                    new AcaciaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
-                    new ForkyTrunkPlacer(5, 2, 2),
-                    new TwoLayerFeature(1, 0, 2)))
-                    .setDecorators(ImmutableList.of(Features.Placements.BEES_0002_PLACEMENT)).setIgnoreVines().build()));
+                    new AcaciaFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
+                    new FancyTrunkPlacer(6, 10, 0),
+                    new TwoLayerFeature(1, 1, 2, OptionalInt.of(4)))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines().build())));
 
     //Coast Cottonwood Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COAST_COTTONWOOD_TREE = register("coast_cottonwood_tree",

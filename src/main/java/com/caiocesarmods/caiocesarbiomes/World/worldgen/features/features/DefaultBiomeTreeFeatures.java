@@ -253,14 +253,15 @@ public class DefaultBiomeTreeFeatures {
     /// Desert and drylands
     public static final ConfiguredFeature<?, ?> TEMPERATE_DESERT_TREES = register("temperate_desert_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(PISTACHIO_TREE.withChance(0.2F),
-                            BLACK_POPLAR_FANCY_TREE.withChance(0.3F), DATE_PALM_TREE.withChance(0.2F), ALMOND_TREE.withChance(0.3F)),
+                            BLACK_POPLAR_FANCY_TREE.withChance(0.3F), DATE_PALM_TREE.withChance(0.2F),
+                            ALMOND_TREE.withChance(0.3F), MESQUITE_TREE.withChance(0.2F), MESQUITE_FANCY_TREE.withChance(0.2F)),
                             LOMBARDY_POPLAR_TREE))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(10, 0.5F, 6))));
 
     public static final ConfiguredFeature<?, ?> LOWLAND_BADLANDS_VEGETATION = register("lowland_badlands_vegetation",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(JUNIPER_TREE.withChance(0.3F),
-                            MESQUITE_TREE.withChance(0.15F), MESQUITE_FANCY_TREE.withChance(0.25F),
+                            MESQUITE_TREE.withChance(0.2F), MESQUITE_FANCY_TREE.withChance(0.2F),
                             FREMONT_POPLAR_TREE.withChance(0.34F)), PINYON_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(6, 0.1F, 1))));
 
@@ -279,7 +280,7 @@ public class DefaultBiomeTreeFeatures {
 
     public static final ConfiguredFeature<?, ?> TROPICAL_STEEPE_TREES = register("tropical_steepe_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(TAMARIND_TREE.withChance(0.2F),
-                            MESQUITE_TREE.withChance(0.2F), MESQUITE_FANCY_TREE.withChance(0.2F), ANCIENT_SYCAMORE_FIG.withChance(0.2F),
+                            MESQUITE_TREE.withChance(0.25F), MESQUITE_FANCY_TREE.withChance(0.25F), ANCIENT_SYCAMORE_FIG.withChance(0.2F),
                             SYCAMORE_FIG_TREE.withChance(0.2F), SYCAMORE_FIG_FANCY_TREE.withChance(0.2F), UMBRELLA_ANCIENT_SYCAMORE_FIG.withChance(0.2F),
                             DATE_PALM_TREE.withChance(0.2F)), BAOBAB_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(0, 0.1F, 1))));
@@ -637,7 +638,8 @@ public class DefaultBiomeTreeFeatures {
                             STARFRUIT_TREE.withChance(0.08F), ORCHID_TREE1.withChance(0.29F),  ORCHID_TREE2.withChance(0.33F),
                             PINK_IVORY_TREE.withChance(0.2F), PINK_IVORY_FANCY_TREE.withChance(0.2F), SOUTHERN_WAX_MYRTLE_SHRUB.withChance(0.21F),
                             ROYAL_POINCIANA_BIG_TREE.withChance(0.3F), TROPICAL_ALMOND_FANCY_TREE.withChance(0.2F),
-                            TROPICAL_ALMOND_TREE.withChance(0.12F), TROPICAL_ALMOND_BIG_TREE.withChance(0.2F),
+                            TROPICAL_ALMOND_TREE.withChance(0.12F), TROPICAL_ALMOND_BIG_TREE.withChance(0.2F), MESQUITE_TREE.withChance(0.2F),
+                            MESQUITE_FANCY_TREE.withChance(0.2F),
                             ORANGE_OLEANDER_TREE.withChance(0.09F), YELLOW_OLEANDER_TREE.withChance(0.09F), TEAK_TALL_TREE.withChance(0.5F),
                             MEGA_TEAK_TREE.withChance(0.5F), TEAK_FANCY_TREE.withChance(0.5F),
                             FOREST_ACACIA_TREE.withChance(0.34F)), TAMARIND_TREE))
