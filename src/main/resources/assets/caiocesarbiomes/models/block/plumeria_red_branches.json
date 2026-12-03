@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "caiocesarbiomes:block/plumeria_red_leaves",
+    "all": "caiocesarbiomes:block/plumeria_red_branches",
     "particle": "caiocesarbiomes:block/plumeria_red_branches"
   }
 }
