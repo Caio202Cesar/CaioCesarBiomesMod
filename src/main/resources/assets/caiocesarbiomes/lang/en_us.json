@@ -100,6 +100,8 @@
   "block.caiocesarbiomes.blackwood_acacia_wood": "Blackwood Acacia Wood",
 
   "block.caiocesarbiomes.black_poplar_leaves": "Black Poplar Leaves",
+  "block.caiocesarbiomes.black_poplar_fall_leaves": "Black Poplar Leaves",
+  "block.caiocesarbiomes.black_poplar_branches": "Black Poplar Branches",
   "block.caiocesarbiomes.black_poplar_sapling": "Black Poplar Sapling",
 
   "block.caiocesarbiomes.cottonwood_log": "Cottonwood Log",
@@ -222,6 +224,8 @@
   "block.caiocesarbiomes.elderberry_flowering_leaves": "Elderberry Flowering Leaves",
   "block.caiocesarbiomes.elderberry_fruiting_leaves": "Elderberry Fruiting Leaves",
   "block.caiocesarbiomes.elderberry_fall_fruiting_leaves": "Elderberry Fruiting Leaves",
+  "block.caiocesarbiomes.elderberry_fall_leaves": "Elderberry Leaves",
+  "block.caiocesarbiomes.elderberry_branches": "Elderberry Branches",
   "block.caiocesarbiomes.elderberry_sapling": "Elderberry Sapling",
 
   "block.caiocesarbiomes.erythrina_log": "Erythrina Log",
@@ -238,6 +242,7 @@
   "block.caiocesarbiomes.fig_white_fall_leaves": "White Fig Leaves",
   "block.caiocesarbiomes.fig_white_branches": "White Fig Branches",
   "block.caiocesarbiomes.fig_sapling": "Fig Sapling",
+  "block.caiocesarbiomes.ficus_roots_plant": "Ficus Aerial Roots",
 
   "block.caiocesarbiomes.holm_oak_log": "Holm Oak Log",
   "block.caiocesarbiomes.stripped_holm_oak_log": "Holm Oak Log",
@@ -255,6 +260,7 @@
   "block.caiocesarbiomes.holly_sapling": "Holly Sapling",
 
   "block.caiocesarbiomes.indian_coral_leaves": "Indian Coral Leaves",
+  "block.caiocesarbiomes.indian_coral_branches": "Indian Coral Branches",
   "block.caiocesarbiomes.indian_coral_sapling": "Indian Coral Sapling",
 
   "block.caiocesarbiomes.indian_laurel_leaves": "Indian Laurel Leaves",
@@ -295,6 +301,7 @@
   "block.caiocesarbiomes.live_oak_fence_gate": "Live Oak Fence Gate",
   "block.caiocesarbiomes.live_oak_leaves": "Live Oak Leaves",
   "block.caiocesarbiomes.live_oak_sapling": "Live Oak Sapling",
+  "block.caiocesarbiomes.mossed_live_oak_sapling": "Live Oak Sapling with Spanish Moss",
 
   "block.caiocesarbiomes.loquat_leaves": "Loquat Leaves",
   "block.caiocesarbiomes.loquat_flowering_leaves": "Loquat Flowering Leaves",
@@ -316,6 +323,7 @@
   "block.caiocesarbiomes.mesquite_fence": "Mesquite Fence",
   "block.caiocesarbiomes.mesquite_fence_gate": "Mesquite Fence Gate",
   "block.caiocesarbiomes.mesquite_leaves": "Mesquite Leaves",
+  "block.caiocesarbiomes.mesquite_branches": "Mesquite Branches",
   "block.caiocesarbiomes.mesquite_sapling": "Mesquite Sapling",
 
   "block.caiocesarbiomes.monkey_puzzle_leaves": "Monkey Puzzle Leaves",
@@ -332,6 +340,8 @@
   "block.caiocesarbiomes.mulberry_fence_gate": "Mulberry Fence Gate",
   "block.caiocesarbiomes.mulberry_leaves": "Mulberry Leaves",
   "block.caiocesarbiomes.mulberry_fruiting_leaves": "Mulberry Fruiting Leaves",
+  "block.caiocesarbiomes.mulberry_fall_leaves": "Mulberry Leaves",
+  "block.caiocesarbiomes.mulberry_branches": "Mulberry Branches",
   "block.caiocesarbiomes.mulberry_sapling": "Mulberry Sapling",
 
   "block.caiocesarbiomes.nothofagus_log": "Nothofagus Log",
@@ -495,6 +505,9 @@
   "block.caiocesarbiomes.tropical_almond_log": "Tropical Almond Log",
   "block.caiocesarbiomes.tropical_almond_wood": "Tropical Almond Wood",
   "block.caiocesarbiomes.tropical_almond_leaves": "Tropical Almond Leaves",
+  "block.caiocesarbiomes.tropical_almond_fall_leaves": "Tropical Almond Leaves",
+  "block.caiocesarbiomes.tropical_almond_new_leaves": "Tropical Almond Leaves",
+  "block.caiocesarbiomes.tropical_almond_branches": "Tropical Almond Branches",
   "block.caiocesarbiomes.tropical_almond_sapling": "Tropical Almond Sapling",
 
   "block.caiocesarbiomes.weeping_fig_leaves": "Weeping Fig Leaves",
@@ -503,6 +516,8 @@
   "block.caiocesarbiomes.beech_log": "Beech Log",
   "block.caiocesarbiomes.beech_planks": "Beech Planks",
   "block.caiocesarbiomes.cooper_beech_leaves": "Cooper Beech Leaves",
+  "block.caiocesarbiomes.cooper_beech_fall_leaves": "Cooper Beech Leaves",
+  "block.caiocesarbiomes.cooper_beech_branches": "Cooper Beech Branches",
   "block.caiocesarbiomes.cooper_beech_sapling": "Cooper Beech Sapling",
 
   "block.caiocesarbiomes.western_hemlock_log": "Tsuga Log",
@@ -547,8 +562,7 @@
   "block.caiocesarbiomes.coconut_log": "Coconut Log",
   "block.caiocesarbiomes.coconut_sapling": "Coconut Sapling",
   "block.caiocesarbiomes.coconut_bunch": "Coconut Bunch",
-
-  "block.caiocesarbiomes.ficus_roots_plant": "Ficus Aerial Roots",
+  "block.caiocesarbiomes.coconut_inflorescence": "Coconut Inflorescence",
 
   "block.caiocesarbiomes.salt_block": "Salt Block",
 
@@ -625,14 +639,20 @@
   "block.caiocesarbiomes.sycamore_fig_sapling": "Sycamore Fig Sapling",
 
   "block.caiocesarbiomes.fir_log": "Fir Log",
+
   "block.caiocesarbiomes.subalpine_fir_leaves": "Sub-alpine Fir Leaves",
   "block.caiocesarbiomes.subalpine_fir_sapling": "Sub-alpine Fir Sapling",
+
   "block.caiocesarbiomes.white_fir_leaves": "White Fir Leaves",
   "block.caiocesarbiomes.white_fir_sapling": "White Fir Sapling",
 
   "block.caiocesarbiomes.hawthorn_leaves": "Hawthorn Leaves",
   "block.caiocesarbiomes.hawthorn_flowering_leaves": "Hawthorn Flowering Leaves",
   "block.caiocesarbiomes.hawthorn_fruiting_leaves": "Hawthorn Fruiting Leaves",
+  "block.caiocesarbiomes.hawthorn_fall_leaves": "Hawthorn Leaves",
+  "block.caiocesarbiomes.hawthorn_fall_fruiting_leaves": "Hawthorn Fruiting Leaves",
+  "block.caiocesarbiomes.hawthorn_branches": "Hawthorn Branches",
+  "block.caiocesarbiomes.hawthorn_fruiting_branches": "Hawthorn Fruiting Branches",
   "block.caiocesarbiomes.hawthorn_sapling": "Hawthorn Sapling",
 
   "block.caiocesarbiomes.hazelnut_log": "Hazelnut Log",
@@ -643,9 +663,6 @@
   "block.caiocesarbiomes.hazelnut_branches": "Hazelnut Leaves",
   "block.caiocesarbiomes.hazelnut_spring_bloom": "Hazelnut Blooming Leaves",
   "block.caiocesarbiomes.hazelnut_sapling": "Hazelnut Sapling",
-
-  "block.caiocesarbiomes.red_maple_leaves": "Red Maple Leaves",
-  "block.caiocesarbiomes.red_maple_sapling": "Red Maple Sapling",
 
   "block.caiocesarbiomes.juniper_leaves": "Juniper Leaves",
   "block.caiocesarbiomes.juniper_log": "Juniper Log",
@@ -670,6 +687,7 @@
   "block.caiocesarbiomes.marula_log": "Marula Log",
   "block.caiocesarbiomes.marula_sapling": "Marula Sapling",
   "block.caiocesarbiomes.marula_planks": "Marula Planks",
+  "block.caiocesarbiomes.marula_branches": "Marula Branches",
 
   "block.caiocesarbiomes.mugo_pine_leaves": "Mugo Pine Leaves",
   "block.caiocesarbiomes.mugo_pine_log": "Mugo Pine Log",
@@ -727,11 +745,6 @@
   "block.caiocesarbiomes.ponderosa_pine_log": "Ponderosa Pine Log",
   "block.caiocesarbiomes.ponderosa_pine_sapling": "Ponderosa Pine Sapling",
 
-  "block.caiocesarbiomes.rowan_leaves": "Rowan Leaves",
-  "block.caiocesarbiomes.rowan_flowering_leaves": "Rowan Flowering Leaves",
-  "block.caiocesarbiomes.rowan_fruiting_leaves": "Rowan Fruiting Leaves",
-  "block.caiocesarbiomes.rowan_sapling": "Rowan Sapling",
-
   "block.caiocesarbiomes.sausage_tree_leaves": "Sausage Tree Leaves",
   "block.caiocesarbiomes.sausage_tree_flowering_leaves": "Sausage Tree Flowering Leaves",
   "block.caiocesarbiomes.sausage_tree_fruiting_leaves": "Sausage Tree Fruiting Leaves",
@@ -756,10 +769,12 @@
   "block.caiocesarbiomes.walnut_fruiting_leaves": "Walnut Fruiting Leaves",
   "block.caiocesarbiomes.walnut_log": "Walnut Log",
   "block.caiocesarbiomes.walnut_sapling": "Walnut Sapling",
+  "block.caiocesarbiomes.walnut_planks": "Walnut Planks",
+  "block.caiocesarbiomes.walnut_fall_leaves": "Walnut Leaves",
+  "block.caiocesarbiomes.walnut_branches": "Walnut Branches",
 
   "block.caiocesarbiomes.black_walnut_log": "Black Walnut Log",
   "block.caiocesarbiomes.black_walnut_wood": "Black Walnut Wood",
-  "block.caiocesarbiomes.walnut_planks": "Walnut Planks",
 
   "block.caiocesarbiomes.mountain_hemlock_leaves": "Mountain Hemlock Leaves",
   "block.caiocesarbiomes.mountain_hemlock_sapling": "Mountain Hemlock Sapling",
@@ -775,86 +790,72 @@
   "block.caiocesarbiomes.sulphur_ore": "Sulphur Ore",
   "block.caiocesarbiomes.sulphur_nether_ore": "Sulphur Nether Ore",
 
-  "block.caiocesarbiomes.cooper_beech_fall_leaves": "Cooper Beech Leaves",
-  "block.caiocesarbiomes.cooper_beech_branches": "Cooper Beech Leaves",
-
-  "block.caiocesarbiomes.black_poplar_fall_leaves": "Black Poplar Leaves",
-  "block.caiocesarbiomes.black_poplar_branches": "Black Poplar Leaves",
-
-  "block.caiocesarbiomes.coconut_inflorescence": "Coconut Inflorescence",
-
-  "block.caiocesarbiomes.elderberry_fall_leaves": "Elderberry Leaves",
-  "block.caiocesarbiomes.elderberry_branches": "Elderberry Branches",
-  "block.caiocesarbiomes.indian_coral_branches": "Indian Coral Branches",
-
   "block.caiocesarbiomes.ginkgo_log": "Ginkgo Log",
   "block.caiocesarbiomes.ginkgo_leaves": "Ginkgo Leaves",
   "block.caiocesarbiomes.ginkgo_fall_leaves": "Ginkgo Leaves",
-  "block.caiocesarbiomes.ginkgo_branches": "Ginkgo Leaves",
+  "block.caiocesarbiomes.ginkgo_branches": "Ginkgo Branches",
   "block.caiocesarbiomes.ginkgo_sapling": "Ginkgo Sapling",
 
-  "block.caiocesarbiomes.hawthorn_fall_leaves": "Hawthorn Leaves",
-  "block.caiocesarbiomes.hawthorn_fall_fruiting_leaves": "Hawthorn Fruiting Leaves",
-  "block.caiocesarbiomes.hawthorn_branches": "Hawthorn Leaves",
-  "block.caiocesarbiomes.hawthorn_fruiting_branches": "Hawthorn Fruiting Leaves",
-
-  "block.caiocesarbiomes.mossed_live_oak_sapling": "Live Oak Sapling with Spanish Moss",
-
-  "block.caiocesarbiomes.marula_branches": "Marula Leaves",
-
-  "block.caiocesarbiomes.mesquite_branches": "Mesquite Leaves",
-
-  "block.caiocesarbiomes.mulberry_fall_leaves": "Mulberry Leaves",
-  "block.caiocesarbiomes.mulberry_branches": "Mulberry Leaves",
   "block.caiocesarbiomes.southern_beech_fall_leaves": "Southern Beech Leaves",
-  "block.caiocesarbiomes.southern_beech_branches": "Southern Beech Leaves",
+  "block.caiocesarbiomes.southern_beech_branches": "Southern Beech Branches",
+
   "block.caiocesarbiomes.pecan_fall_leaves": "Pecan Leaves",
-  "block.caiocesarbiomes.pecan_branches": "Pecan Leaves",
+  "block.caiocesarbiomes.pecan_branches": "Pecan Branches",
+
   "block.caiocesarbiomes.persimmon_fall_leaves": "Persimmon Leaves",
-  "block.caiocesarbiomes.persimmon_branches": "Persimmon Leaves",
+  "block.caiocesarbiomes.persimmon_branches": "Persimmon Branches",
   "block.caiocesarbiomes.persimmon_fall_fruiting_leaves": "Persimmon Fruiting Leaves",
-  "block.caiocesarbiomes.persimmon_fruiting_branches": "Persimmon Fruiting Leaves",
+  "block.caiocesarbiomes.persimmon_fruiting_branches": "Persimmon Fruiting Branches",
+
   "block.caiocesarbiomes.plane_fall_leaves": "Plane Leaves",
-  "block.caiocesarbiomes.plane_branches": "Plane Leaves",
+  "block.caiocesarbiomes.plane_branches": "Plane Branches",
+
   "block.caiocesarbiomes.pomegranate_fall_leaves": "Pomegranate Leaves",
   "block.caiocesarbiomes.pomegranate_fall_fruiting_leaves": "Pomegranate Fruiting Leaves",
-  "block.caiocesarbiomes.pomegranate_branches": "Pomegranate Leaves",
-  "block.caiocesarbiomes.pomegranate_fruiting_branches": "Pomegranate Fruiting Leaves",
+  "block.caiocesarbiomes.pomegranate_branches": "Pomegranate Branches",
+  "block.caiocesarbiomes.pomegranate_fruiting_branches": "Pomegranate Fruiting Branches",
+
   "block.caiocesarbiomes.cherry_plum_fall_leaves": "Cherry Plum Leaves",
-  "block.caiocesarbiomes.cherry_plum_branches": "Cherry Plum Leaves",
+  "block.caiocesarbiomes.cherry_plum_branches": "Cherry Plum Branches",
+
   "block.caiocesarbiomes.peach_leaves": "Peach Leaves",
   "block.caiocesarbiomes.peach_fall_leaves": "Peach Leaves",
-  "block.caiocesarbiomes.peach_branches": "Peach Leaves",
+  "block.caiocesarbiomes.peach_branches": "Peach Branches",
   "block.caiocesarbiomes.peach_sapling": "Peach Sapling",
   "block.caiocesarbiomes.peach_fruiting_leaves": "Peach Fruiting Leaves",
   "block.caiocesarbiomes.peach_blossom": "Peach Blossom",
-  "block.caiocesarbiomes.red_kapok_flowering_branches": "Red Kapok Flowering Leaves",
-  "block.caiocesarbiomes.red_kapok_branches": "Red Kapok Leaves",
+
+  "block.caiocesarbiomes.red_kapok_flowering_branches": "Red Kapok Flowering Branches",
+  "block.caiocesarbiomes.red_kapok_branches": "Red Kapok Branches",
+
   "block.caiocesarbiomes.red_oak_fall_leaves": "Red Oak Leaves",
-  "block.caiocesarbiomes.red_oak_branches": "Red Oak Leaves",
+  "block.caiocesarbiomes.red_oak_branches": "Red Oak Branches",
+
+  "block.caiocesarbiomes.red_maple_leaves": "Red Maple Leaves",
   "block.caiocesarbiomes.red_maple_fall_leaves": "Red Maple Leaves",
-  "block.caiocesarbiomes.red_maple_branches": "Red Maple Leaves",
+  "block.caiocesarbiomes.red_maple_branches": "Red Maple Branches",
+  "block.caiocesarbiomes.red_maple_sapling": "Red Maple Sapling",
+
+  "block.caiocesarbiomes.rowan_leaves": "Rowan Leaves",
+  "block.caiocesarbiomes.rowan_flowering_leaves": "Rowan Flowering Leaves",
+  "block.caiocesarbiomes.rowan_fruiting_leaves": "Rowan Fruiting Leaves",
   "block.caiocesarbiomes.rowan_fall_leaves": "Rowan Leaves",
   "block.caiocesarbiomes.rowan_fall_fruiting_leaves": "Rowan Fruiting Leaves",
-  "block.caiocesarbiomes.rowan_branches": "Rowan Leaves",
-  "block.caiocesarbiomes.rowan_fruiting_branches": "Rowan Fruiting Leaves",
-
-
-  "block.caiocesarbiomes.tropical_almond_fall_leaves": "Tropical Almond Leaves",
-  "block.caiocesarbiomes.tropical_almond_new_leaves": "Tropical Almond Leaves",
-  "block.caiocesarbiomes.tropical_almond_branches": "Tropical Almond Leaves",
-  "block.caiocesarbiomes.walnut_fall_leaves": "Walnut Leaves",
-  "block.caiocesarbiomes.walnut_branches": "Walnut Leaves",
+  "block.caiocesarbiomes.rowan_branches": "Rowan Branches",
+  "block.caiocesarbiomes.rowan_fruiting_branches": "Rowan Fruiting Branches",
+  "block.caiocesarbiomes.rowan_sapling": "Rowan Sapling",
 
   "block.caiocesarbiomes.almond_leaves": "Almond Leaves",
   "block.caiocesarbiomes.almond_fall_leaves": "Almond Leaves",
-  "block.caiocesarbiomes.almond_branches": "Almond Leaves",
+  "block.caiocesarbiomes.almond_branches": "Almond Branches",
   "block.caiocesarbiomes.almond_sapling": "Almond Sapling",
   "block.caiocesarbiomes.almond_fruiting_leaves": "Almond Fruiting Leaves",
   "block.caiocesarbiomes.almond_ripe_fruiting_leaves": "Almond Ripe Fruiting Leaves",
   "block.caiocesarbiomes.almond_blossom": "Almond Blossom",
+
   "block.caiocesarbiomes.loblolly_pine_leaves": "Loblolly Pine Leaves",
   "block.caiocesarbiomes.loblolly_pine_sapling": "Loblolly Pine Sapling",
+
   "block.caiocesarbiomes.plumeria_log": "Plumeria Log",
   "block.caiocesarbiomes.plumeria_red_leaves": "Red Frangipani Leaves",
   "block.caiocesarbiomes.plumeria_red_branches": "Red Frangipani Branches",
@@ -871,43 +872,51 @@
   "block.caiocesarbiomes.plumeria_orange_leaves": "Orange Frangipani Leaves",
   "block.caiocesarbiomes.plumeria_orange_branches": "Orange Frangipani Branches",
   "block.caiocesarbiomes.plumeria_orange_sapling": "Orange Frangipani Sapling",
+
   "block.caiocesarbiomes.pink_ivory_log": "Pink Ivory Log",
   "block.caiocesarbiomes.pink_ivory_leaves": "Pink Ivory Leaves",
   "block.caiocesarbiomes.pink_ivory_fall_leaves": "Pink Ivory Leaves",
   "block.caiocesarbiomes.pink_ivory_fruiting_leaves": "Pink Ivory Fruiting Leaves",
-  "block.caiocesarbiomes.pink_ivory_branches": "Pink Ivory Leaves",
+  "block.caiocesarbiomes.pink_ivory_branches": "Pink Ivory Branches",
   "block.caiocesarbiomes.pink_ivory_sapling": "Pink Ivory Sapling",
+  "block.caiocesarbiomes.pink_ivory_planks": "Pink Ivory Planks",
+
   "block.caiocesarbiomes.orchid_tree_log": "Orchid Tree Log",
   "block.caiocesarbiomes.orchid_tree_leaves": "Orchid Tree Leaves",
-  "block.caiocesarbiomes.orchid_tree_flowering_branches": "Orchid Tree Flowering Leaves",
-  "block.caiocesarbiomes.orchid_tree_branches": "Orchid Tree Leaves",
+  "block.caiocesarbiomes.orchid_tree_flowering_branches": "Orchid Tree Blossom",
+  "block.caiocesarbiomes.orchid_tree_branches": "Orchid Tree Branches",
   "block.caiocesarbiomes.orchid_tree_sapling": "Orchid Tree Sapling",
+
   "block.caiocesarbiomes.yellow_oleander_leaves": "Yellow Oleander Leaves",
   "block.caiocesarbiomes.yellow_oleander_sapling": "Yellow Oleander Sapling",
   "block.caiocesarbiomes.orange_oleander_leaves": "Orange Oleander Leaves",
   "block.caiocesarbiomes.orange_oleander_sapling": "Orange Oleander Sapling",
+
   "block.caiocesarbiomes.teak_log": "Teak Log",
   "block.caiocesarbiomes.teak_leaves": "Teak Leaves",
   "block.caiocesarbiomes.teak_fall_leaves": "Teak Leaves",
   "block.caiocesarbiomes.teak_flowering_leaves": "Teak Flowering Leaves",
   "block.caiocesarbiomes.teak_fruiting_leaves": "Teak Fruiting Leaves",
-  "block.caiocesarbiomes.teak_branches": "Teak Leaves",
+  "block.caiocesarbiomes.teak_branches": "Teak Branches",
   "block.caiocesarbiomes.teak_sapling": "Teak Sapling",
+
   "block.caiocesarbiomes.acerola_log": "Acerola Log",
   "block.caiocesarbiomes.acerola_leaves": "Acerola Leaves",
   "block.caiocesarbiomes.acerola_flowering_leaves": "Acerola Flowering Leaves",
   "block.caiocesarbiomes.acerola_fruiting_leaves": "Acerola Fruiting Leaves",
   "block.caiocesarbiomes.acerola_sapling": "Acerola Sapling",
-  "block.caiocesarbiomes.pink_ivory_planks": "Pink Ivory Planks",
-  "block.caiocesarbiomes.acerola_planks": "Acerola Planks",
-  "block.caiocesarbiomes.plumeria_planks": "Plumeria Planks",
+
   "block.caiocesarbiomes.rubber_tree_leaves": "Rubber Tree Leaves",
   "block.caiocesarbiomes.rubber_tree_sapling": "Rubber Tree Sapling",
-  "block.caiocesarbiomes.weeping_willow_log": "Willow Log",
+
+  "block.caiocesarbiomes.willow_log": "Willow Log",
+  "block.caiocesarbiomes.willow_wood": "Willow Wood",
+
   "block.caiocesarbiomes.weeping_willow_leaves": "Weeping Willow Leaves",
   "block.caiocesarbiomes.weeping_willow_fall_leaves": "Weeping Willow Fall Leaves",
   "block.caiocesarbiomes.weeping_willow_branches": "Weeping Willow Leaves",
   "block.caiocesarbiomes.weeping_willow_sapling": "Weeping Willow Sapling",
+
   "block.caiocesarbiomes.saltpeter_ore": "Saltpeter Ore",
   "block.caiocesarbiomes.saltpeter_block": "Saltpeter Block",
   "block.caiocesarbiomes.sulphur_block": "Sulphur Block",

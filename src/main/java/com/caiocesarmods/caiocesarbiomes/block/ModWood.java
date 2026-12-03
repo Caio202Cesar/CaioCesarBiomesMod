@@ -339,6 +339,11 @@ public class ModWood {
             SuculentTreeLog::new);
     public static final RegistryObject<Block> FIG_WOOD = registerBlock("fig_wood",
             SuculentTreeLog::new);
+    //Acerola
+    public static final RegistryObject<Block> ACEROLA_LOG = registerBlock("acerola_log",
+            ModLogs::new);
+    public static final RegistryObject<Block> ACEROLA_WOOD = registerBlock("acerola_wood",
+            ModLogs::new);
     //Stripped
     public static final RegistryObject<Block> STRIPPED_LIGHTWOOD_LOG = registerBlock("stripped_lightwood_log",
             ModLogs::new);
@@ -735,11 +740,7 @@ public class ModWood {
             ModPlanks::new);
 
 
-    /// Acerols
-    public static final RegistryObject<Block> ACEROLA_LOG = registerBlock("acerola_log",
-            ModLogs::new);
-    public static final RegistryObject<Block> ACEROLA_PLANKS = registerBlock("acerola_planks",
-            ModPlanks::new);
+
 
 
     /// Lychee
