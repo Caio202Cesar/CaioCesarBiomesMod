@@ -272,6 +272,7 @@
   "block.caiocesarbiomes.maple_fence_gate": "Maple Fence Gate",
 
   "block.caiocesarbiomes.japanese_maple_leaves": "Japanese Maple Leaves",
+  "block.caiocesarbiomes.japanese_maple_branches": "Japanese Maple Leaves",
   "block.caiocesarbiomes.japanese_maple_sapling": "Japanese Maple Sapling",
 
   "block.caiocesarbiomes.lemon_leaves": "Lemon Leaves",
@@ -336,12 +337,16 @@
   "block.caiocesarbiomes.ocotea_leaves": "Ocotea Leaves",
 
   "block.caiocesarbiomes.oleander_dark_pink_leaves": "Dark Pink Oleander Leaves",
+  "block.caiocesarbiomes.oleander_dark_pink_dieback_leaves": "Dark Pink Oleander Dieback Leaves",
   "block.caiocesarbiomes.oleander_dark_pink_sapling": "Dark Pink Oleander Sapling",
   "block.caiocesarbiomes.oleander_pink_leaves": "Pink Oleander Leaves",
+  "block.caiocesarbiomes.oleander_pink_dieback_leaves": "Pink Oleander Dieback Leaves",
   "block.caiocesarbiomes.oleander_pink_sapling": "Pink Oleander Sapling",
   "block.caiocesarbiomes.oleander_red_leaves": "Red Oleander Leaves",
+  "block.caiocesarbiomes.oleander_red_dieback_leaves": "Red Oleander Dieback Leaves",
   "block.caiocesarbiomes.oleander_red_sapling": "Red Oleander Sapling",
   "block.caiocesarbiomes.oleander_white_leaves": "White Oleander Leaves",
+  "block.caiocesarbiomes.oleander_white_dieback_leaves": "White Oleander Dieback Leaves",
   "block.caiocesarbiomes.oleander_white_sapling": "White Oleander Sapling",
 
   "block.caiocesarbiomes.olive_log": "Olive Log",
@@ -620,6 +625,9 @@
   "block.caiocesarbiomes.hazelnut_leaves": "Hazelnut Leaves",
   "block.caiocesarbiomes.hazelnut_flowering_leaves": "Hazelnut Flowering Leaves",
   "block.caiocesarbiomes.hazelnut_fruiting_leaves": "Hazelnut Fruiting Leaves",
+  "block.caiocesarbiomes.hazelnut_fall_leaves": "Hazelnut Leaves",
+  "block.caiocesarbiomes.hazelnut_branches": "Hazelnut Leaves",
+  "block.caiocesarbiomes.hazelnut_spring_bloom": "Hazelnut Blooming Leaves",
   "block.caiocesarbiomes.hazelnut_sapling": "Hazelnut Sapling",
 
   "block.caiocesarbiomes.red_maple_leaves": "Red Maple Leaves",
@@ -783,14 +791,12 @@
   "block.caiocesarbiomes.hawthorn_branches": "Hawthorn Leaves",
   "block.caiocesarbiomes.hawthorn_fruiting_branches": "Hawthorn Fruiting Leaves",
 
-  "block.caiocesarbiomes.hazelnut_fall_leaves": "Hazelnut Leaves",
-  "block.caiocesarbiomes.hazelnut_branches": "Hazelnut Leaves",
-  "block.caiocesarbiomes.hazelnut_spring_bloom": "Hazelnut Blooming Leaves",
-  "block.caiocesarbiomes.japanese_maple_branches": "Japanese Maple Leaves",
   "block.caiocesarbiomes.mossed_live_oak_sapling": "Live Oak Sapling with Spanish Moss",
 
   "block.caiocesarbiomes.marula_branches": "Marula Leaves",
+
   "block.caiocesarbiomes.mesquite_branches": "Mesquite Leaves",
+
   "block.caiocesarbiomes.mulberry_fall_leaves": "Mulberry Leaves",
   "block.caiocesarbiomes.mulberry_branches": "Mulberry Leaves",
   "block.caiocesarbiomes.southern_beech_fall_leaves": "Southern Beech Leaves",
