@@ -55,14 +55,9 @@ public class TropicalSeasonalForestBiome {
       DefaultBiomeFeatures.withSavannaGrass(biomegenerationsettings$builder);
       DefaultBiomeFeatures.withTallGrass(biomegenerationsettings$builder);
       DefaultBiomeFeatures.withMelonPatchesAndVines(biomegenerationsettings$builder);
-      ModDefaultBiomeFeatures.withCrapeMyrtles(biomegenerationsettings$builder);
-      ModDefaultBiomeFeatures.withIndianCoralTrees(biomegenerationsettings$builder);
       ModDefaultBiomeFeatures.withTropicalForestDeciduousTrees(biomegenerationsettings$builder);
       ModDefaultBiomeFeatures.withTropicalPlants(biomegenerationsettings$builder);
       ModDefaultBiomeFeatures.withTropicalTallPlants(biomegenerationsettings$builder);
-      ModDefaultBiomeFeatures.withTropicalCitrusTrees(biomegenerationsettings$builder);
-      ModDefaultBiomeFeatures.withPlumeriaTrees(biomegenerationsettings$builder);
-      ModDefaultBiomeFeatures.withTeakTrees(biomegenerationsettings$builder);
 
       biomegenerationsettings$builder.withFeature(GenerationStage.Decoration.LAKES, Features.LAKE_LAVA);
 

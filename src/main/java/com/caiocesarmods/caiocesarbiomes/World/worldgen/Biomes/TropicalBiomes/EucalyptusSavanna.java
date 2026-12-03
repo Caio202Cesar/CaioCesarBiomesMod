@@ -62,7 +62,7 @@ public class EucalyptusSavanna {
         DefaultBiomeFeatures.withFrozenTopLayer(biomegenerationsettings$builder);
 
         return (new Biome.Builder()).precipitation(Biome.RainType.NONE).category(Biome.Category.SAVANNA).depth(depth).scale(scale)
-                .temperature(1.0F).downfall(0.0F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4159204)
+                .temperature(1.0F).downfall(0.5F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4159204)
                         .setWaterFogColor(329011).withSkyColor(7907327).withFoliageColor(9218863)
                         .withGrassColor(12564309).setFogColor(12638463)
                         .setAmbientSound(SoundEvents.MUSIC_CREATIVE)

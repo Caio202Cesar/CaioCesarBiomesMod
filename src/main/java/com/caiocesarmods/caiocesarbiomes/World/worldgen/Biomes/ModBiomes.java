@@ -71,14 +71,12 @@ public class ModBiomes {
     public static final ResourceLocation SAHEL_RIVER =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "sahel_river");
 
-    //Tropical domain
+    ///Tropical domain
+    //Humid Tropical
     public static final ResourceLocation TROPICAL_BAMBOO_MARSH =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "tropical_bamboo_marsh"); //Add mangrove as its beach biome
     public static final ResourceLocation TROPICAL_BAMBOO_MARSH_RIVER =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "tropical_bamboo_marsh_river");
-
-    public static final ResourceLocation TROPICAL_SEASONAL_FOREST =
-            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "tropical_seasonal_forest");
 
     public static final ResourceLocation TROPICAL_PINE_ISLAND =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "tropical_pine_island");
@@ -92,8 +90,6 @@ public class ModBiomes {
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "tropical_beach");
     public static final ResourceLocation BAMBOO_TROPICAL_WET_BEACH =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "tropical_bamboo_beach");
-    public static final ResourceLocation TROPICAL_SAVANNA_BEACH =
-            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "dry_tropical_beach");
 
     public static final ResourceLocation JUNGLE_HIGHLAND =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "jungle_highland");
@@ -102,8 +98,20 @@ public class ModBiomes {
 
     public static final ResourceLocation JUNGLE_RIVER =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "jungle_river");
+
+    //Jungle edge
     public static final ResourceLocation JUNGLE_EDGE_RIVER =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "jungle_edge_river");
+
+    //Savanna
+    public static final ResourceLocation TROPICAL_SEASONAL_FOREST =
+            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "tropical_seasonal_forest");
+
+    public static final ResourceLocation SAVANNA_RIVER =
+            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "savanna_river");
+    public static final ResourceLocation TROPICAL_SAVANNA_BEACH =
+            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "dry_tropical_beach");
+
 
     /// Tundra
     //Tussock tundra

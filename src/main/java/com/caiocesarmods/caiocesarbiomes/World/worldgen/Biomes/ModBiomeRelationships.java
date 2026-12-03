@@ -108,23 +108,37 @@ public class ModBiomeRelationships {
         BiomeRelationshipRegistry.registerBeach(
                 ModBiomes.TROPICAL_SEASONAL_FOREST,
                 ModBiomes.TROPICAL_SAVANNA_BEACH);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.TROPICAL_SEASONAL_FOREST,
+                ModBiomes.SAVANNA_RIVER);
 
         //Savanna
         BiomeRelationshipRegistry.registerBeach(
                 Biomes.SAVANNA,
                 ModBiomes.TROPICAL_SAVANNA_BEACH);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.SAVANNA,
+                ModBiomes.SAVANNA_RIVER);
         BiomeRelationshipRegistry.registerBeach(
                 Biomes.SAVANNA_PLATEAU,
                 ModBiomes.TROPICAL_SAVANNA_BEACH);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.SAVANNA_PLATEAU,
+                ModBiomes.SAVANNA_RIVER);
         BiomeRelationshipRegistry.registerBeach(
                 Biomes.SHATTERED_SAVANNA,
                 ModBiomes.TROPICAL_SAVANNA_BEACH);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.SHATTERED_SAVANNA,
+                ModBiomes.SAVANNA_RIVER);
         BiomeRelationshipRegistry.registerBeach(
                 Biomes.SHATTERED_SAVANNA_PLATEAU,
                 ModBiomes.TROPICAL_SAVANNA_BEACH);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.SHATTERED_SAVANNA_PLATEAU,
+                ModBiomes.SAVANNA_RIVER);
 
         //Jungle
-
         BiomeRelationshipRegistry.registerBeach(
                 Biomes.JUNGLE,
                 ModBiomes.TROPICAL_WET_BEACH);
