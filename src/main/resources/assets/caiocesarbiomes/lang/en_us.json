@@ -124,6 +124,9 @@
   "block.caiocesarbiomes.tea_leaves": "Tea Leaves",
   "block.caiocesarbiomes.tea_sapling": "Tea Sapling",
 
+  "block.caiocesarbiomes.callistemon_leaves": "Callistemon Leaves",
+  "block.caiocesarbiomes.callistemon_sapling": "Callistemon Sapling",
+
   "block.caiocesarbiomes.canary_date_leaves": "Canary Island Date Leaves",
   "block.caiocesarbiomes.canary_date_sapling": "Canary Island Date Sapling",
 
@@ -384,6 +387,11 @@
   "block.caiocesarbiomes.royal_poinciana_wood": "Royal Poinciana Wood",
   "block.caiocesarbiomes.royal_poinciana_leaves": "Royal Poinciana Leaves",
   "block.caiocesarbiomes.royal_poinciana_sapling": "Royal Poinciana Sapling",
+
+  "block.caiocesarbiomes.rusty_gum_log": "Rusty Gum Log",
+  "block.caiocesarbiomes.rusty_gum_wood": "Rusty Gum Wood",
+  "block.caiocesarbiomes.rusty_gum_leaves": "Rusty Gum Leaves",
+  "block.caiocesarbiomes.rusty_gum_sapling": "Rusty Gum Sapling",
 
   "block.caiocesarbiomes.sweetbay_magnolia_log": "Sweetbay Magnolia Log",
   "block.caiocesarbiomes.sweetbay_magnolia_wood": "Sweetbay Magnolia Wood",
