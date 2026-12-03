@@ -245,5 +245,6 @@ public class CaiocesarbiomesModBlocks$BlocksClientSideHandler {
         KermesOakSapling.registerRenderLayer();
         MasticSapling.registerRenderLayer();
         TerebinthSapling.registerRenderLayer();
+        RustyGumSapling.registerRenderLayer();
     }
 }

@@ -266,9 +266,9 @@ public class TreeBlocks {
             () -> new FlowerPotBlock(TreeBlocks.EUCALYPTUS_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
     public static final RegistryObject<Block> RUSTY_GUM_LEAVES = registerBlock("rusty_gum_leaves",
-            EucalyptusLeaves::new);
+            ModLeaves::new);
     public static final RegistryObject<Block> RUSTY_GUM_SAPLING = registerBlock("rusty_gum_sapling",
-            EucalyptusSapling::new);
+            RustyGumSapling::new);
 
     ///Milkwood = Apocynaceae
     //Plumeria
