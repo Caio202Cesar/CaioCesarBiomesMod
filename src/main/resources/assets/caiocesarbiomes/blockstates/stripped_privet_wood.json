@@ -1,15 +1,15 @@
 {
   "variants": {
     "axis=x": {
-      "model": "caiocesarbiomes:block/stripped_privet_wood",
+      "model": "caiocesarbiomes:block/stripped_lightwood_wood",
       "x": 90,
       "y": 90
     },
     "axis=y": {
-      "model": "caiocesarbiomes:block/stripped_privet_wood"
+      "model": "caiocesarbiomes:block/stripped_lightwood_wood"
     },
     "axis=z": {
-      "model": "caiocesarbiomes:block/stripped_privet_wood",
+      "model": "caiocesarbiomes:block/stripped_lightwood_wood",
       "x": 90
     }
   }
