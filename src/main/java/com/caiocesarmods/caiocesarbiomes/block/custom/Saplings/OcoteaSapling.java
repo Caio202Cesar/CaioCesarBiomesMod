@@ -33,7 +33,7 @@ public class OcoteaSapling extends SaplingBlock {
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.OCOTEA_FOREST_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(TreeBlocks.OCOTEA_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_OCOTEA_FOREST_SAPLING.get(), RenderType.getCutout());
 
     }

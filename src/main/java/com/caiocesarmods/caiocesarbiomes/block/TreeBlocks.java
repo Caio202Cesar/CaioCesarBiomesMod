@@ -429,11 +429,11 @@ public class TreeBlocks {
     //Ocotea
     public static final RegistryObject<Block> OCOTEA_LEAVES = registerBlock("ocotea_leaves",
             ModLeaves::new);
-    public static final RegistryObject<Block> OCOTEA_FOREST_SAPLING = registerBlock("ocotea_forest_sapling",
+    public static final RegistryObject<Block> OCOTEA_SAPLING = registerBlock("ocotea_sapling",
             OcoteaSapling::new);
     @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_OCOTEA_FOREST_SAPLING = BLOCKS.register("potted_ocotea_forest_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.OCOTEA_FOREST_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+    public static final RegistryObject<Block> POTTED_OCOTEA_SAPLING = BLOCKS.register("potted_ocotea_sapling",
+            () -> new FlowerPotBlock(TreeBlocks.OCOTEA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
     //Machillus
     public static final RegistryObject<Block> MACHILLUS_LEAVES = registerBlock("machillus_leaves",
