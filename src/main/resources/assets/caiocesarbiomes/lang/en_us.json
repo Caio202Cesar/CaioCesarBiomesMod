@@ -263,6 +263,7 @@
   "block.caiocesarbiomes.indian_coral_branches": "Indian Coral Branches",
   "block.caiocesarbiomes.indian_coral_sapling": "Indian Coral Sapling",
 
+
   "block.caiocesarbiomes.indian_laurel_leaves": "Indian Laurel Leaves",
   "block.caiocesarbiomes.indian_laurel_sapling": "Indian Laurel Sapling",
 
@@ -270,6 +271,11 @@
   "block.caiocesarbiomes.italian_cypress_wood": "Italian Cypress Wood",
   "block.caiocesarbiomes.italian_cypress_leaves": "Italian Cypress Leaves",
   "block.caiocesarbiomes.italian_cypress_sapling": "Italian Cypress Sapling",
+
+  "block.caiocesarbiomes.patagonian_cypress_log": "Patagonian Cypress Log",
+  "block.caiocesarbiomes.patagonian_cypress_wood": "Patagonian Cypress Wood",
+  "block.caiocesarbiomes.patagonian_cypress_leaves": "Patagonian Cypress Leaves",
+  "block.caiocesarbiomes.patagonian_cypress_sapling": "Patagonian Cypress Sapling",
 
   "block.caiocesarbiomes.maple_log": "Maple Log",
   "block.caiocesarbiomes.stripped_maple_log": "Stripped Maple Log",
@@ -282,7 +288,7 @@
   "block.caiocesarbiomes.maple_fence_gate": "Maple Fence Gate",
 
   "block.caiocesarbiomes.japanese_maple_leaves": "Japanese Maple Leaves",
-  "block.caiocesarbiomes.japanese_maple_branches": "Japanese Maple Leaves",
+  "block.caiocesarbiomes.japanese_maple_branches": "Japanese Maple Branches",
   "block.caiocesarbiomes.japanese_maple_sapling": "Japanese Maple Sapling",
 
   "block.caiocesarbiomes.lemon_leaves": "Lemon Leaves",
@@ -908,6 +914,9 @@
 
   "block.caiocesarbiomes.rubber_tree_leaves": "Rubber Tree Leaves",
   "block.caiocesarbiomes.rubber_tree_sapling": "Rubber Tree Sapling",
+
+  "block.caiocesarbiomes.hoop_pine_leaves": "Hoop Pine Leaves",
+  "block.caiocesarbiomes.hoop_pine_sapling": "Hoop Pine Sapling",
 
   "block.caiocesarbiomes.willow_log": "Willow Log",
   "block.caiocesarbiomes.willow_wood": "Willow Wood",
