@@ -922,6 +922,12 @@
 
   "block.caiocesarbiomes.sulphur_block": "Sulphur Block",
 
+  "block.caiocesarbiomes.limestone": "Limestone",
+  "block.caiocesarbiomes.lime_cobblestone": "Lime cobblestone",
+  "block.caiocesarbiomes.limestone_bricks": "Limestone Bricks",
+  "block.caiocesarbiomes.smooth_limestone": "Smooth Limestone",
+  "block.caiocesarbiomes.chiseled_limestone_bricks": "Chiseled Limestone Bricks",
+
   "block.caiocesarbiomes.baobab_leaves": "Baobab Leaves",
   "block.caiocesarbiomes.baobab_branches": "Baobab Branches",
   "block.caiocesarbiomes.baobab_log": "Baobab Log",

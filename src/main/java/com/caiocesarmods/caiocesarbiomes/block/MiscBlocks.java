@@ -35,15 +35,39 @@ public class MiscBlocks {
     public static final RegistryObject<Block> LIMESTONE = registerBlock("limestone",
             () -> new Block(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND).
                     setRequiresTool().hardnessAndResistance(0.4F).sound(SoundType.STONE)));
+    public static final RegistryObject<Block> LIMESTONE_WALL = registerBlock("limestone_wall",
+            () -> new WallBlock(AbstractBlock.Properties.from(MiscBlocks.LIMESTONE.get())));
+    public static final RegistryObject<Block> LIMESTONE_SLAB = registerBlock("limestone_slab",
+            () -> new SlabBlock(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND)
+                    .setRequiresTool().hardnessAndResistance(2.0F, 6.0F)));
+    public static final RegistryObject<Block> LIMESTONE_STAIRS = registerBlock("limestone_stairs",
+            () -> new StairsBlock(MiscBlocks.LIMESTONE.get().getDefaultState(), AbstractBlock.Properties.from(MiscBlocks.LIMESTONE.get())));
+
     public static final RegistryObject<Block> LIME_COBBLESTONE = registerBlock("lime_cobblestone",
             () -> new Block(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND).
                     setRequiresTool().hardnessAndResistance(0.4F).sound(SoundType.STONE)));
+    public static final RegistryObject<Block> LIME_COBBLESTONE_BRICK_WALL = registerBlock("lime_cobblestone_wall",
+            () -> new WallBlock(AbstractBlock.Properties.from(MiscBlocks.LIMESTONE_BRICKS.get())));
+    public static final RegistryObject<Block> LIME_COBBLESTONE_SLAB = registerBlock("lime_cobblestone_slab",
+            () -> new SlabBlock(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND)
+                    .setRequiresTool().hardnessAndResistance(2.0F, 6.0F)));
+
     public static final RegistryObject<Block> LIMESTONE_BRICKS = registerBlock("limestone_bricks",
             () -> new Block(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND).setRequiresTool()
                     .hardnessAndResistance(1.5F, 6.0F)));
+    public static final RegistryObject<Block> LIMESTONE_BRICK_WALL = registerBlock("limestone_brick_wall",
+            () -> new WallBlock(AbstractBlock.Properties.from(MiscBlocks.LIMESTONE_BRICKS.get())));
+    public static final RegistryObject<Block> LIMESTONE_BRICK_SLAB = registerBlock("limestone_brick_slab",
+            () -> new SlabBlock(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND)
+                    .setRequiresTool().hardnessAndResistance(2.0F, 6.0F)));
+
     public static final RegistryObject<Block> SMOOTH_LIMESTONE = registerBlock("smooth_limestone",
             () -> new Block(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND).setRequiresTool()
                     .hardnessAndResistance(2.0F, 6.0F)));
+    public static final RegistryObject<Block> SMOOTH_LIMESTONE_SLAB = registerBlock("smooth_limestone_slab",
+            () -> new SlabBlock(AbstractBlock.Properties.create(Material.ROCK, MaterialColor.SAND)
+                    .setRequiresTool().hardnessAndResistance(2.0F, 6.0F)));
+
     public static final RegistryObject<Block> CHISELED_LIMESTONE_BRICKS = registerBlock("chiseled_limestone_bricks",
             () -> new Block(AbstractBlock.Properties.create(Material.ROCK).setRequiresTool()
                     .hardnessAndResistance(1.5F, 6.0F)));
