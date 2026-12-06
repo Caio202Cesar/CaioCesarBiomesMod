@@ -90,6 +90,22 @@ public enum RelationshipLayer implements ICastleTransformer {
             return subBiome;
         }
 
+        // TUNDRA SUB BIOME
+        Integer tundra = applyRelationship(
+                RelationshipType.TUNDRA,
+                id,
+                random,
+                north,
+                west,
+                south,
+                east,
+                center);
+
+        if (tundra != null) {
+            System.out.println("[RelationshipLayer] SUB -> " + tundra);
+            return tundra;
+        }
+
         return center;
 
     }

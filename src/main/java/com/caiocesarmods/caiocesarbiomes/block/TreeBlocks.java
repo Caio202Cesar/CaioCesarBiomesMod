@@ -14,6 +14,7 @@ import com.caiocesarmods.caiocesarbiomes.block.custom.plants.BaldCypressAerialRo
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Seasons.FruitSeason;
+import com.caiocesarmods.caioclimates.block.ModBlocks;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.*;
 import net.minecraft.block.*;
 import net.minecraft.block.material.Material;
@@ -77,7 +78,8 @@ public class TreeBlocks {
                     .zeroHardnessAndResistance().notSolid()));
     //Monkey Puzzle
     public static final RegistryObject<Block> MONKEY_PUZZLE_LEAVES = registerBlock("monkey_puzzle_leaves",
-            ModLeaves::new);
+            () -> new MonkeyPuzzleLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), ModBlocks.SCORCHED_MONKEY_PUZZLE_LEAVES));
     public static final RegistryObject<Block> MONKEY_PUZZLE_SAPLING = registerBlock("monkey_puzzle_sapling",
             MonkeyPuzzleSapling::new);
     @SuppressWarnings("deprecation")
