@@ -2,9 +2,9 @@
   "variants":{
     "":[
       {"model": "caiocesarbiomes:block/plumeria_pink_branches",
-        "weight": 5},
+        "weight": 1},
       {"model": "caiocesarbiomes:block/plumeria_branches",
-        "weight": 3}
+        "weight": 4}
     ]
   }
 }
