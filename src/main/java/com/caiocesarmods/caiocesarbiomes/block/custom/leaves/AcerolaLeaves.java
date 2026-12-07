@@ -51,7 +51,7 @@ public class AcerolaLeaves extends LeavesBlock implements IForgeShearable {
         }
 
         //Frost burn
-        if (temp < 0.84F && "WINTER".equals(currentSeason) && random.nextInt(5) == 0) {
+        if (temp < 0.84F && "WINTER".equals(currentSeason) && random.nextInt(35) == 0) {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
