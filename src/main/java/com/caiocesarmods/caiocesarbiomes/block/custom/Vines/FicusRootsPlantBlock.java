@@ -42,6 +42,11 @@ public class FicusRootsPlantBlock extends Block implements IGrowable {
 
         }
 
+        if (temp < 0.8F || temp < 0.9F && droughtPattern == DroughtPattern.DRY_SUMMER) {
+            world.destroyBlock(pos, false);
+        }
+
+
         if (random.nextFloat() < 0.78f) {
             BlockPos belowPos = pos.down();
             BlockState belowState = world.getBlockState(belowPos);

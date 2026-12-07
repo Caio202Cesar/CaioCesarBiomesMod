@@ -45,12 +45,9 @@ public class BaobabFlowerBlock extends Block {
             world.setBlockState(pos, TreeBlocks.BAOBAB_FRUIT.get().getDefaultState());
         }
 
-        //Frost burn
+        //Frost kill buds
         if (temp < 0.84F && "WINTER".equals(currentSeason) && random.nextInt(5) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            setDefaultState();destroy;
+            world.destroyBlock(pos, false);
         }
     }
 
