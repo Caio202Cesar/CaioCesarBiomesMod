@@ -1,10 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import net.minecraft.block.Block;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.SoundType;
+import com.caiocesarmods.caioclimates.block.ModBlocks;
+import net.minecraft.block.*;
 import net.minecraft.block.material.PushReaction;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
@@ -45,6 +43,14 @@ public class BaobabFlowerBlock extends Block {
 
         if (temp <= 0.89F && "FALL".equals(currentSeason) && random.nextInt(15) == 0) {
             world.setBlockState(pos, TreeBlocks.BAOBAB_FRUIT.get().getDefaultState());
+        }
+
+        //Frost burn
+        if (temp < 0.84F && "WINTER".equals(currentSeason) && random.nextInt(5) == 0) {
+            int distance = state.get(LeavesBlock.DISTANCE);
+            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
+            setDefaultState();destroy;
         }
     }
 
