@@ -26,6 +26,7 @@ public class FicusRootsPlantBlock extends Block implements IGrowable {
         super(properties);
     }
 
+    //Lower the biome's downfall = lower the growth rate (in case of dry biomes, use the MoisturePattern).
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         BlockPos down = pos.down();

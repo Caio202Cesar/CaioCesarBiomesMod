@@ -62,7 +62,7 @@ public class SavannaRiver {
                 ModFeatures.TROPICAL_PLANTS);
 
         return (new Biome.Builder()).precipitation(Biome.RainType.NONE).category(Biome.Category.RIVER).depth(depth).scale(scale)
-                .temperature(1.0F).downfall(1.0F).setEffects((new BiomeAmbience.Builder())
+                .temperature(1.0F).downfall(0.0F).setEffects((new BiomeAmbience.Builder())
                         .setWaterColor(4159204)
                         .setWaterFogColor(329011).withSkyColor(7907327).withFoliageColor(9218863)
                         .withGrassColor(12564309).setFogColor(12638463)
