@@ -61,7 +61,7 @@ public class MagellanicSubpolarForestBiome {
 
         //Hardiness zone 7: 0.7F - 0.75F
         return (new Biome.Builder()).precipitation(Biome.RainType.RAIN).category(Biome.Category.FOREST).depth(depth).scale(scale)
-                .temperature(0.75F).downfall(1.0F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4159204)
+                .temperature(0.75F).downfall(0.7F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4159204)
                         .setWaterFogColor(4159204).withSkyColor(7972607).withFoliageColor(6857828)
                         .withGrassColor(11437360).setFogColor(14807295)
                         .setAmbientSound(SoundEvents.MUSIC_CREATIVE)

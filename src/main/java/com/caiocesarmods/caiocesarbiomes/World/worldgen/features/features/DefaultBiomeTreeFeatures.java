@@ -421,7 +421,7 @@ public class DefaultBiomeTreeFeatures {
                             OAK_TREE_WITH_IVY.withChance(0.2F), FANCY_OAK_TREE_WITH_IVY.withChance(0.2F), LAUREL_OAK_TREE.withChance(0.2F),
                             CASTANOPSIS_FANCY_TREE.withChance(0.2F), CASTANOPSIS_TREE.withChance(0.2F)),
                             OAK_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
-                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(45, 0.1F, 1))));
+                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(45, 0.5F, 7))));
 
     public static final ConfiguredFeature<?, ?> WESTERN_HEMLOCK_TREES = register("western_hemlock_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(GIANT_WESTERN_HEMLOCK_TREE.withChance(0.3F)),

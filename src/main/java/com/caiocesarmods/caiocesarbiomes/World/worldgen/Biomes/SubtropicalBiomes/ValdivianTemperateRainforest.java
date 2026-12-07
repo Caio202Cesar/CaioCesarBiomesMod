@@ -67,7 +67,7 @@ public class ValdivianTemperateRainforest {
 
         //Hardiness zone 9: 0.8F - 0.84F (Altitude should put in in a colder zone).
         return (new Biome.Builder()).precipitation(Biome.RainType.RAIN).category(Biome.Category.FOREST).depth(depth).scale(scale)
-                .temperature(0.84F).downfall(1.0F).setEffects((new BiomeAmbience.Builder()).setWaterColor(993300)
+                .temperature(0.84F).downfall(0.85F).setEffects((new BiomeAmbience.Builder()).setWaterColor(993300)
                         .setWaterFogColor(993300).withSkyColor(12966647).withFoliageColor(560646)
                         .withGrassColor(5017094).setFogColor(14807295)
                         .setAmbientSound(ModSoundEvents.LAURISSILVA_AMBIENCE.get())
