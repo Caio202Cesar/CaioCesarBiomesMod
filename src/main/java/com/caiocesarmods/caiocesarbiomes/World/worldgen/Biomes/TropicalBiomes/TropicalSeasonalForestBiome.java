@@ -63,8 +63,8 @@ public class TropicalSeasonalForestBiome {
 
       return (new Biome.Builder()).precipitation(Biome.RainType.NONE).category(Biome.Category.SAVANNA).depth(depth).scale(scale)
               .temperature(1.0F).downfall(0.0F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4159204)
-                      .setWaterFogColor(4159204).withSkyColor(7842047).withFoliageColor(6862863)
-                      .withGrassColor(8832831).setFogColor(7907327)
+                      .setWaterFogColor(4159204).withSkyColor(7842047).withFoliageColor(7441937)
+                      .withGrassColor(12564309).setFogColor(7907327)
                       .setAmbientSound(SoundEvents.MUSIC_CREATIVE)
                       .setMusic(BackgroundMusicTracks.getDefaultBackgroundMusicSelector(SoundEvents.MUSIC_CREATIVE))
                       .build())
