@@ -49,7 +49,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> ASPEN_BRANCHES = registerBlock("aspen_branches",
             () -> new AspenWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.ASPEN_LEAVES));
-    public static final RegistryObject<Block> ASPEN_SAPLING = registerBlock("aspen_sapling",
+    public static final RegistryObject<Block> ASPEN_SAPLING = BLOCKS.register("aspen_sapling",
             AspenSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_ASPEN_SAPLING = BLOCKS.register("potted_aspen_sapling",

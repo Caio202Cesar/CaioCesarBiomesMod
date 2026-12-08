@@ -2,14 +2,14 @@ package com.caiocesarmods.caiocesarbiomes.item;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
+import com.caiocesarmods.caiocesarbiomes.block.ModWood;
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.AspenSapling;
 import com.caiocesarmods.caiocesarbiomes.block.custom.crops.CalabashCropBlock;
 import com.caiocesarmods.caiocesarbiomes.entity.ModEntityTypes;
 import com.caiocesarmods.caiocesarbiomes.item.custom.*;
 import com.caiocesarmods.caioclimates.item.ThermalFoodItem;
-import net.minecraft.block.AbstractBlock;
-import net.minecraft.block.Block;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.SoundType;
+import net.minecraft.block.*;
 import net.minecraft.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.RegistryObject;
@@ -738,6 +738,15 @@ public class ModItems {
             () -> new ModSpawnEgg(ModEntityTypes.DESERT_MERCHANT, 0x555555, 0xb38e65,
                     new Item.Properties().group(ItemGroup.MISC))); //arid regions, including sahel
 
+    //Wood
+    public static final RegistryObject<Item> LIGHTWOOD_SIGN = ITEMS.register("lightwood_sign",
+            () -> new SignItem(new Item.Properties().maxStackSize(16).group(ModItemGroup.WOOD),
+                    ModWood.LIGHTWOOD_SIGN.get(), ModWood.LIGHTWOOD_WALL_SIGN.get()));
+
+    //Saplings and Plants
+    public static final RegistryObject<Item> ASPEN_SAPLING_ITEM =
+            ITEMS.register("aspen_sapling", () -> new BlockItem(TreeBlocks.ASPEN_SAPLING.get(),
+                    new Item.Properties().group(ModItemGroup.TREES)));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
