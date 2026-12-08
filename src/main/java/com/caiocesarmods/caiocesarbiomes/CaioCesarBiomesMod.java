@@ -19,10 +19,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.ModBiomeRelations
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.ModFoliagePlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.ModTreeDecorators;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.gen.ModBiomeGeneration;
-import com.caiocesarmods.caiocesarbiomes.block.MiscBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
-import com.caiocesarmods.caiocesarbiomes.block.ModWood;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.*;
 import com.caiocesarmods.caiocesarbiomes.client.renderer.entity.DesertMerchantRenderer;
 import com.caiocesarmods.caiocesarbiomes.client.renderer.entity.MediterraneanMerchantRenderer;
 import com.caiocesarmods.caiocesarbiomes.container.ModContainers;
@@ -36,7 +33,9 @@ import com.caiocesarmods.caiocesarbiomes.tileentity.ModTileEntities;
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
+import net.minecraft.block.WoodType;
 import net.minecraft.client.gui.ScreenManager;
+import net.minecraft.client.renderer.Atlases;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraft.item.AxeItem;
@@ -375,6 +374,8 @@ public class CaioCesarBiomesMod
             ModBiomeGeneration.generateBiomes();
             ModBiomeRelationships.register();
 
+            WoodType.register(ModWoodTypes.LIGHTWOOD);
+
         });
     }
 
@@ -387,6 +388,7 @@ public class CaioCesarBiomesMod
 
             ScreenManager.registerFactory(ModContainers.BUTTER_MIXER_CONTAINER.get(), ButterMixerScreen::new);
 
+            Atlases.addWoodType(ModWoodTypes.LIGHTWOOD);
         });
 
         RenderingRegistry.registerEntityRenderingHandler(ModEntityTypes.MEDITERRANEAN_MERCHANT.get(), MediterraneanMerchantRenderer::new);

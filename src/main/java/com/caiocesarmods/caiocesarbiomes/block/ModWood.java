@@ -1,6 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
+import com.caiocesarmods.caiocesarbiomes.block.custom.ModStandingSignBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.ModWallSignBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.logs.EucalyptusLog;
 import com.caiocesarmods.caiocesarbiomes.block.custom.logs.ModLogs;
 import com.caiocesarmods.caiocesarbiomes.block.custom.logs.SuculentTreeLog;
@@ -363,7 +365,10 @@ public class ModWood {
     public static final RegistryObject<Block> LIGHTWOOD_FENCE_GATE = registerBlock("lightwood_fence_gate",
             () -> new FenceGateBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
                     .hardnessAndResistance(3f)));
-
+    public static final RegistryObject<Block> LIGHTWOOD_SIGN = BLOCKS.register("lightwood_sign",
+            () -> new ModStandingSignBlock(AbstractBlock.Properties.create(Material.IRON), ModWoodTypes.LIGHTWOOD));
+    public static final RegistryObject<Block> LIGHTWOOD_WALL_SIGN = BLOCKS.register("lightwood_wall_sign",
+            () -> new ModWallSignBlock(AbstractBlock.Properties.create(Material.IRON), ModWoodTypes.LIGHTWOOD));
 
     /// Strawberry Tree
     public static final RegistryObject<Block> STRAWBERRY_TREE_LOG = registerBlock("strawberry_tree_log",
