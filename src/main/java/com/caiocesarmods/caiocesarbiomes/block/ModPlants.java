@@ -251,13 +251,12 @@ public class ModPlants {
     public static final RegistryObject<Block> BUNCHBERRY_FLOWERING_PLANT = registerBlock("bunchberry_flowering_plant",
             BunchberryFloweringPlant::new);
     public static final RegistryObject<Block> BUNCHBERRY_FRUITING_PLANT = registerBlock("bunchberry_fruiting_plant",
-            BunchberryFruitingPlant::new);
-    /*
+            BunchberryFruitingPlant::new);/*
     public static final RegistryObject<Block> BUNCHBERRY_FALL_PLANT = registerBlock("bunchberry_fall_plant",
             BunchberryFallPlant::new);
     public static final RegistryObject<Block> BUNCHBERRY_FRUITING_FALL_PLANT = registerBlock("bunchberry_fruiting_fall_plant",
-            BunchberryFruitingFallPlant::new);
-     */
+            BunchberryFruitingFallPlant::new);*/
+
 
     public static final RegistryObject<Block> CALAFATE_BUSH = registerBlock("calafate_bush",
             CalafateBush::new);
@@ -336,10 +335,10 @@ public class ModPlants {
 
     public static final RegistryObject<Block> RESURRECTION_FERN = registerBlock("resurrection_fern",
             () -> new ResurrectionFernBlock(AbstractBlock.Properties.create(Material.PLANTS, MaterialColor.GREEN)
-                    .setRequiresTool().notSolid().doesNotBlockMovement().zeroHardnessAndResistance()));
+                    .setRequiresTool().notSolid().doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.PLANT)));
     public static final RegistryObject<Block> RESURRECTION_FERN_DORMANT = registerBlock("resurrection_fern_dormant",
             () -> new ResurrectionFernDormantBlock(AbstractBlock.Properties.create(Material.PLANTS, MaterialColor.BROWN)
-                    .setRequiresTool().notSolid().doesNotBlockMovement().zeroHardnessAndResistance()));
+                    .setRequiresTool().notSolid().doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.PLANT)));
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);

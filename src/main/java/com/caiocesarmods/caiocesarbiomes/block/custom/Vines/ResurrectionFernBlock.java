@@ -1,10 +1,14 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.Vines;
 
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
+import net.minecraft.block.LeavesBlock;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraft.item.BlockItemUseContext;
@@ -223,18 +227,27 @@ public class ResurrectionFernBlock extends Block implements IForgeShearable {
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
+        String phase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        boolean hasRain = biome.getPrecipitation() != Biome.RainType.NONE;
+        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
 
-        boolean goDormant = ("SUMMER".equals(currentSeason) || "FALL".equals(currentSeason)) && !hasRain;
+        if (pattern == null) {
+            return;
+        }
+
+        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(phase));
+        float dryness = 1.0F - rainChance;
+
+        boolean goWarmClimatesDrySeasonDormant = (temp > 0.75F && dryness > 0.85F && random.nextFloat() < dryness);
+        boolean goTemperateWinterDormant = (temp < 0.74F && "WINTER".equals(currentSeason));
 
         BlockState newState = state;
 
         // Mediterranean and tropical summer/fall drought
-        if (goDormant && random.nextInt(15) == 0) {
+        if (goWarmClimatesDrySeasonDormant || goTemperateWinterDormant) {
 
             newState = ModPlants.RESURRECTION_FERN_DORMANT.get()
                     .getDefaultState();

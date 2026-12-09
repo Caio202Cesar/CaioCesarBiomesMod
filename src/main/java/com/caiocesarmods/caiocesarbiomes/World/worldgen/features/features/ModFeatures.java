@@ -185,7 +185,7 @@ public class ModFeatures implements IFeatureConfig {
 
     public static final ConfiguredFeature<?, ?> PLAINS_BEACH_TALL_VEGETATION = register("plains_beach_tall_vegetation",
             Feature.SIMPLE_RANDOM_SELECTOR.withConfiguration(new SingleRandomFeature(SEA_OAT_PATCH)).countSpread(FeatureSpread.create(-3, 4))
-                    .withPlacement(Features.Placements.VEGETATION_PLACEMENT).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(5));
+                    .withPlacement(Features.Placements.VEGETATION_PLACEMENT).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(15));
 
     public static final ConfiguredFeature<?, ?> TEMPERATE_TALL_PLANTS_VEGETATION = register("temperate_tall_plants_vegetation",
             Feature.SIMPLE_RANDOM_SELECTOR.withConfiguration(new SingleRandomFeature(TEMPERATE_TALL_PLANTS_LIST)).countSpread(FeatureSpread.create(-3, 4))
