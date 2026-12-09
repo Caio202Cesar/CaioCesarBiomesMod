@@ -506,7 +506,8 @@
   "block.caiocesarbiomes.lightwood_slab": "Lightwood Slab",
   "block.caiocesarbiomes.lightwood_stairs": "Lightwood Stairs",
   "block.caiocesarbiomes.lightwood_fence": "Lightwood Fence",
-  "block.caiocesarbiomes.lightwood_fence_gate": "Lightwood Fence Gate",
+  "block.caiocesarbiomes.lightwood_sign": "Lightwood Sign",
+  "block.caiocesarbiomes.lightwood_wall_sign": "Lightwood Wall Sign",
 
   "block.caiocesarbiomes.tropical_almond_log": "Tropical Almond Log",
   "block.caiocesarbiomes.tropical_almond_wood": "Tropical Almond Wood",
@@ -1266,7 +1267,10 @@
   "item.caiocesarbiomes.diamond_poisoned_sword": "Diamond Poisoned Sword",
   "item.caiocesarbiomes.netherite_poisoned_sword": "Netherite Poisoned Sword",
 
+  "item.caiocesarbiomes.lightwood_sign": "Lightwood Sign",
+
   "biome.caiocesarbiomes.aspen_forest": "Aspen Forest",
+
   "biome.caiocesarbiomes.bamboo_subtropical_extreme_hills": "Bamboo Subtropical Extreme Hills",
   "biome.caiocesarbiomes.bamboo_subtropical_laurel_jungle": "Bamboo Laurel Subtropical Rainforest",
   "biome.caiocesarbiomes.cork_oak_beach": "Cork Oak Savanna Beach",
