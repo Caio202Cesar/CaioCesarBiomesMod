@@ -1,6 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.Vines;
 
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -222,18 +225,27 @@ public class ResurrectionFernDormantBlock extends Block implements IForgeShearab
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
+        String phase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        boolean hasRain = biome.getPrecipitation() != Biome.RainType.NONE;
+        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
 
-        boolean goGreen = ("WINTER".equals(currentSeason) || "SPRING".equals(currentSeason)) && !hasRain;
+        if (pattern == null) {
+            return;
+        }
+
+        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(phase));
+
+        boolean goWarmClimatesWetSeasonGreen = (temp > 0.75F && rainChance > 0.29F && random.nextFloat() < rainChance);
+        boolean goTemperateWarmerSeasonsGreen = (temp < 0.74F && "SPRING".equals(currentSeason)
+                || temp < 0.74F && "SUMMER".equals(currentSeason)
+                || temp < 0.74F && "FALL".equals(currentSeason));
 
         BlockState newState = state;
 
-        // Mediterranean and tropical summer/fall drought
-        if (goGreen && random.nextInt(15) == 0) {
+        if (goWarmClimatesWetSeasonGreen || goTemperateWarmerSeasonsGreen) {
 
             newState = ModPlants.RESURRECTION_FERN.get()
                     .getDefaultState();

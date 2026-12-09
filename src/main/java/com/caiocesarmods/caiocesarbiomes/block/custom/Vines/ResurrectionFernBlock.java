@@ -246,7 +246,6 @@ public class ResurrectionFernBlock extends Block implements IForgeShearable {
 
         BlockState newState = state;
 
-        // Mediterranean and tropical summer/fall drought
         if (goWarmClimatesDrySeasonDormant || goTemperateWinterDormant) {
 
             newState = ModPlants.RESURRECTION_FERN_DORMANT.get()
