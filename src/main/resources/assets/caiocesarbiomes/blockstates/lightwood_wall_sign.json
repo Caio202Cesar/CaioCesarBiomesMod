@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "caiocesarbiomes:block/lightwood_wall_sign"
+      "model": "caiocesarbiomes:block/lightwood_sign"
     }
   }
 }
