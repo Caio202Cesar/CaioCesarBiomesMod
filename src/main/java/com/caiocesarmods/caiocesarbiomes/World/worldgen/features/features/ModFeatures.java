@@ -167,6 +167,10 @@ public class ModFeatures implements IFeatureConfig {
             Feature.FLOWER.withConfiguration(Configs.STEPPE_GRASS_CONFIG).withPlacement(Features.Placements.VEGETATION_PLACEMENT)
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(100));
 
+    public static final ConfiguredFeature<?, ?> BAYHOPS_PATCH = register("bayhops_patch",
+            Feature.FLOWER.withConfiguration(ModFeatures.Configs.BAYHOPS_CONFIG).withPlacement(Features.Placements.VEGETATION_PLACEMENT)
+                    .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(7));
+
     public static final ConfiguredFeature<?, ?> SUBTROPICAL_TALL_PLANT_VEGETATION = register("subtropical_tall_plant_vegetation",
             Feature.SIMPLE_RANDOM_SELECTOR.withConfiguration(new SingleRandomFeature(SUBTROPICAL_TALL_PLANT_VEGETATION_LIST)).countSpread(FeatureSpread.create(-3, 4))
                     .withPlacement(Features.Placements.VEGETATION_PLACEMENT).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).count(5));
@@ -362,6 +366,11 @@ public class ModFeatures implements IFeatureConfig {
                         .addWeightedBlockstate(States.STUART_DESERT_PEA, 1)
                         .addWeightedBlockstate(States.BARREL_CACTUS, 5),
                         SimpleBlockPlacer.PLACER)).tries(64).build();
+
+        public static final BlockClusterFeatureConfig BAYHOPS_CONFIG =
+                (new BlockClusterFeatureConfig.Builder((new WeightedBlockStateProvider())
+                        .addWeightedBlockstate(States.BAYHOPS, 3),
+                        SimpleBlockPlacer.PLACER)).tries(64).build();
     }
 
     public static final class Placements {
@@ -474,6 +483,7 @@ public class ModFeatures implements IFeatureConfig {
         protected static final BlockState HARDY_FURSCHIA = ModPlants.HARDY_FURSCHIA.get().getDefaultState();
         protected static final BlockState LARGE_FERN = Blocks.LARGE_FERN.getDefaultState();
         protected static final BlockState SEA_OAT = ModPlants.SEA_OAT.get().getDefaultState();
+        protected static final BlockState BAYHOPS = ModPlants.BAYHOPS.get().getDefaultState();
 
     }
 }
