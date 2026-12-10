@@ -548,7 +548,7 @@ public class DefaultBiomeTreeFeatures {
                             BIG_INDIAN_LAUREL_TREE.withChance(0.2F), BANANA_TREE.withChance(0.2F), INDIAN_LAUREL_FANCY_TREE.withChance(0.2F),
                             WEEPING_FIG_FANCY_TREE.withChance(0.2F),
                             GLORIOSA_JUNGLE_TREE.withChance(0.2F), STARFRUIT_TREE.withChance(0.2F),
-                            TROPICAL_ALMOND_FANCY_TREE.withChance(0.2F), INDIAN_CORAL_TREE.withChance(0.2F), INDIAN_CORAL_FANCY_TREE.withChance(0.2F),
+                            TROPICAL_ALMOND_FANCY_TREE.withChance(0.2F), DRY_INDIAN_CORAL_TREE.withChance(0.2F), DRY_INDIAN_CORAL_FANCY_TREE.withChance(0.2F),
                             RED_KAPOK_TREE.withChance(0.2F), TROPICAL_ALMOND_TREE.withChance(0.2F),
                             RAINBOW_EUCALYPTUS_TREE.withChance(0.2F), TROPICAL_ALMOND_BIG_TREE.withChance(0.2F),
                             ORCHID_TREE1.withChance(0.2F), ORCHID_TREE2.withChance(0.23F), RUBBER_TREE.withChance(0.2F),
@@ -557,8 +557,8 @@ public class DefaultBiomeTreeFeatures {
 
     public static final ConfiguredFeature<?, ?> SAVANNA_EXTRA_VEGETATION = register("savanna_extra_vegetation",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(
-                            SAUSAGE_TREE1.withChance(0.13F), SAUSAGE_TREE2.withChance(0.13F), INDIAN_CORAL_FANCY_TREE.withChance(0.19F),
-                            INDIAN_CORAL_TREE.withChance(0.089F), TAMARIND_TREE.withChance(0.19F), MARULA_TREE.withChance(0.24F),
+                            SAUSAGE_TREE1.withChance(0.13F), SAUSAGE_TREE2.withChance(0.13F), DRY_INDIAN_CORAL_FANCY_TREE.withChance(0.19F),
+                            DRY_INDIAN_CORAL_TREE.withChance(0.089F), TAMARIND_TREE.withChance(0.19F), MARULA_TREE.withChance(0.24F),
                             TALL_BISMARCK_PALM.withChance(0.32F), ACACIA_TREE_WITH_GLORIOSA.withChance(0.08F),
                             BISMARCK_PALM.withChance(0.3F), JACKALBERRY_TREE.withChance(0.3F), PLUMERIA_ORANGE_TREE.withChance(0.071F),
                             ROYAL_POINCIANA_TREE.withChance(0.19F), ROYAL_POINCIANA_BIG_TREE.withChance(0.12F),
