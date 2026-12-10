@@ -340,6 +340,7 @@
 
   "block.caiocesarbiomes.monkey_puzzle_leaves": "Folhas de araucaria-chilena",
   "block.caiocesarbiomes.monkey_puzzle_sapling": "Muda de araucaria-chilena",
+
   "block.caiocesarbiomes.mulberry_leaves": "Folhas de amoreira",
   "block.caiocesarbiomes.mulberry_fruiting_leaves": "Folhas de amoreira com frutos",
   "block.caiocesarbiomes.mulberry_log": "Tronco de amoreira",
@@ -349,9 +350,12 @@
   "block.caiocesarbiomes.myrtaceae_log": "Tronco de mirtácea",
   "block.caiocesarbiomes.myrtaceae_wood": "Madeira de mirtácea",
   "block.caiocesarbiomes.stripped_myrtaceae_log": "Tronco de mirtácea descascado",
-  "block.caiocesarbiomes.stripped_myrtaceae_wood": "Madeira de mirtáceae descascada",
+  "block.caiocesarbiomes.stripped_myrtaceae_wood": "Madeira de mirtácea descascada",
   "block.caiocesarbiomes.myrtaceae_planks": "Tábuas de mirtácea",
-
+  "block.caiocesarbiomes.myrtaceae_slab": "Laje de mirtácea",
+  "block.caiocesarbiomes.myrtaceae_stairs": "Escadas de mirtácea",
+  "block.caiocesarbiomes.myrtaceae_fence": "Cerca de mirtácea",
+  "block.caiocesarbiomes.myrtaceae_fence_gate": "Portão de mirtáceae",
 
   "block.caiocesarbiomes.nothofagus_log": "Tronco de faia-do-sul",
   "block.caiocesarbiomes.nothofagus_planks": "Tábuas de faia-do-sul",
