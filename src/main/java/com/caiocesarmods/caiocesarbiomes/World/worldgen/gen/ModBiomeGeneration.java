@@ -12,6 +12,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TemperateBiomes.M
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.DesertBiomes.TemperateDesert;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TemperateBiomes.TemperateRainforest;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.*;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.Jungle.JungleHighland;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.GravelTundraBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.LushSouthernTundraBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.TussockTundraBiome;
