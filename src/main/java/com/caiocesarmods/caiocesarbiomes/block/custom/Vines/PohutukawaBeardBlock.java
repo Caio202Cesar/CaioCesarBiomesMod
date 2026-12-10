@@ -57,7 +57,6 @@ public class PohutukawaBeardBlock extends Block implements IGrowable {
 
         return above.getBlock() == TreeBlocks.POHUTUKAWA_LEAVES.get()
                 || above.getBlock() == TreeBlocks.POHUTUKAWA_FLOWERING_LEAVES.get()
-                || above.getBlock() == TreeBlocks.POHUTUKAWA_SPARSE_FLOWERING_LEAVES.get()
                 || above.getBlock() == TreeBlocks.POHUTUKAWA_BEARD.get();
     }
 
