@@ -11,6 +11,8 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.SpecialBiomes.Vol
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.SubtropicalBiomes.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TemperateBiomes.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.*;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.TropicalBeach.DryTropicalBeachBiome;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.TropicalBeach.TropicalBeachBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.GravelTundraBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.LushSouthernTundraBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.TussockTundraBeach;
