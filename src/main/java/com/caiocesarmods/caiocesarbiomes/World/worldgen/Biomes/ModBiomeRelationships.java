@@ -104,6 +104,17 @@ public class ModBiomeRelationships {
                 ModBiomes.TROPICAL_BAMBOO_MARSH,
                 ModBiomes.BAMBOO_TROPICAL_WET_BEACH);
 
+        //Tropical Beaches
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.TROPICAL_SAVANNA_BEACH,
+                ModBiomes.SAVANNA_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.TROPICAL_WET_BEACH,
+                ModBiomes.JUNGLE_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.BAMBOO_TROPICAL_WET_BEACH,
+                ModBiomes.TROPICAL_BAMBOO_MARSH_RIVER);
+
         //Tropical Seasonal Forest
         BiomeRelationshipRegistry.registerBeach(
                 ModBiomes.TROPICAL_SEASONAL_FOREST,
@@ -227,6 +238,7 @@ public class ModBiomeRelationships {
         BiomeRelationshipRegistry.registerBeach(
                 ModBiomes.TROPICAL_PINE_ISLAND,
                 ModBiomes.TROPICAL_WET_BEACH);
+
         BiomeRelationshipRegistry.registerBeach(
                 ModBiomes.TROPICAL_ISLAND,
                 ModBiomes.TROPICAL_WET_BEACH);
