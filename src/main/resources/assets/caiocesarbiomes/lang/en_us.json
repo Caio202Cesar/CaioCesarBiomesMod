@@ -1299,7 +1299,6 @@
 
   "biome.caiocesarbiomes.bamboo_subtropical_extreme_hills": "Bamboo Subtropical Extreme Hills",
   "biome.caiocesarbiomes.bamboo_subtropical_laurel_jungle": "Bamboo Laurel Subtropical Rainforest",
-  "biome.caiocesarbiomes.cork_oak_beach": "Cork Oak Savanna Beach",
 
   "biome.caiocesarbiomes.eucalyptus_plains": "Eucalyptus Plains",
   "biome.caiocesarbiomes.eucalyptus_plains_beach": "Eucalyptus Plains Beach",
@@ -1311,7 +1310,12 @@
   "biome.caiocesarbiomes.hot_laurel_forest_beach": "Beach",
 
   "biome.caiocesarbiomes.mediterranean_conifer_savanna": "Mediterranean Coniferous Savanna",
+  "biome.caiocesarbiomes.mediterranean_conifer_savanna_beach": "Mediterranean Coniferous Savanna Beach",
+  "biome.caiocesarbiomes.mediterranean_pine_forest": "Mediterranean Pine Forest",
+
   "biome.caiocesarbiomes.cork_oak_savanna": "Cork Oak Savanna",
+  "biome.caiocesarbiomes.cork_oak_beach": "Cork Oak Savanna Beach",
+
   "biome.caiocesarbiomes.mediterranean_scrubland": "Mediterranean Scrubland",
   "biome.caiocesarbiomes.mediterranean_oak_woodland": "Mediterranean Dense Oak Woodland",
   "biome.caiocesarbiomes.mediterranean_oak_sparse_woodland": "Mediterranean Open Oak Woodland",
@@ -1319,8 +1323,11 @@
   "biome.caiocesarbiomes.subtropical_laurel_forest": "Subtropical Evergreen Laurel Forest",
   "biome.caiocesarbiomes.subtropical_laurel_jungle": "Laurel Subtropical Rainforest",
   "biome.caiocesarbiomes.temperate_rainforest": "Temperate Coniferous Rainforest",
-  "biome.caiocesarbiomes.subtropical_seasonal_forest": "Subtropical Lucidophyllous Oak Forest",
-  "biome.caiocesarbiomes.subtropical_seasonal_forest_hills": "Subtropical Lucidophyllous Oak Forest Hills",
+
+  "biome.caiocesarbiomes.subtropical_evergreen_oak_forest": "Subtropical Evergreen Oak Forest",
+  "biome.caiocesarbiomes.subtropical_evergreen_oak_forest_beach": "Subtropical Evergreen Oak Forest Beach",
+  "biome.caiocesarbiomes.subtropical_evergreen_oak_forest_river": "Subtropical Evergreen Oak Forest River",
+
   "biome.caiocesarbiomes.oleander_gardens": "Oleander Gardens",
   "biome.caiocesarbiomes.tropical_seasonal_forest": "Tropical Seasonal Forest",
   "biome.caiocesarbiomes.tropical_desert": "Tropical Desert",
@@ -1353,8 +1360,7 @@
   "biome.caiocesarbiomes.volcanic_site": "Volcanic Site",
   "biome.caiocesarbiomes.eucalyptus_savanna": "Eucalyptus Savanna",
   "biome.caiocesarbiomes.inactive_volcanic_site": "Inactive Volcanic Site",
-  "biome.caiocesarbiomes.mediterranean_pine_forest": "Mediterranean Pine Forest",
-  "biome.caiocesarbiomes.mediterranean_conifer_savanna_beach": "Mediterranean Coniferous Savanna Stony Shore",
+
   "biome.caiocesarbiomes.temperate_desert": "Temperate Desert",
   "biome.caiocesarbiomes.humid_subtropical_pine_forest": "Humid Subtropical Pine Forest",
   "biome.caiocesarbiomes.tropical_island": "Tropical Island",

@@ -343,9 +343,18 @@
 
   "block.caiocesarbiomes.mulberry_leaves": "Folhas de amoreira",
   "block.caiocesarbiomes.mulberry_fruiting_leaves": "Folhas de amoreira com frutos",
-  "block.caiocesarbiomes.mulberry_log": "Tronco de amoreira",
+  "block.caiocesarbiomes.mulberry_fall_leaves": "Folhas de amoreira",
+  "block.caiocesarbiomes.mulberry_branches": "Galhos de amoreira",
   "block.caiocesarbiomes.mulberry_sapling": "Muda de amoreira",
+  "block.caiocesarbiomes.mulberry_log": "Tronco de amoreira",
+  "block.caiocesarbiomes.mulberry_wood": "Madeira de amoreira",
+  "block.caiocesarbiomes.stripped_mulberry_log": "Tronco de amoreira descascado",
+  "block.caiocesarbiomes.stripped_mulberry_wood": "Madeira de amoreira descascada",
   "block.caiocesarbiomes.mulberry_planks": "Tábuas de amoreira",
+  "block.caiocesarbiomes.mulberry_slab": "Mulberry Slab",
+  "block.caiocesarbiomes.mulberry_stairs": "Mulberry Stairs",
+  "block.caiocesarbiomes.mulberry_fence": "Mulberry Fence",
+  "block.caiocesarbiomes.mulberry_fence_gate": "Mulberry Fence Gate",
 
   "block.caiocesarbiomes.myrtaceae_log": "Tronco de mirtácea",
   "block.caiocesarbiomes.myrtaceae_wood": "Madeira de mirtácea",
@@ -884,8 +893,13 @@
   "item.caiocesarbiomes.diamond_poisoned_sword": "Espada de diamante envenenada",
   "item.caiocesarbiomes.netherite_poisoned_sword": "Espada de netherita envenenada",
 
-  "biome.caiocesarbiomes.mediterranean_conifer_savanna": "Savana mediterrânica de coníferas",
+  "biome.caiocesarbiomes.mediterranean_conifer_savanna": "Savana de coníferas mediterrânica",
+  "biome.caiocesarbiomes.mediterranean_pine_forest": "Floresta de pinheiros mediterrânica",
+  "biome.caiocesarbiomes.mediterranean_conifer_savanna_beach": "Praia da savana de coníferas mediterrânica",
+
   "biome.caiocesarbiomes.cork_oak_savanna": "Montado (savana de sobreiros)",
+  "biome.caiocesarbiomes.cork_oak_beach": "Praia do montado",
+
   "biome.caiocesarbiomes.mediterranean_scrubland": "Matagal mediterrânico",
   "biome.caiocesarbiomes.mediterranean_oak_woodland": "Mata densa de carvalhos mediterrânica",
   "biome.caiocesarbiomes.mediterranean_oak_sparse_woodland": "Bosque aberto de carvalhos mediterrânica",
@@ -894,8 +908,11 @@
   "biome.caiocesarbiomes.subtropical_laurel_jungle": "Selva subtropical laurissilva",
   "biome.caiocesarbiomes.temperate_rainforest": "Selva temperada de coníferas",
   "biome.caiocesarbiomes.bamboo_subtropical_laurel_jungle": "Selva subtropical laurissilva de bambus",
-  "biome.caiocesarbiomes.subtropical_seasonal_forest": "Floresta subtropical de carvalhos",
-  "biome.caiocesarbiomes.subtropical_seasonal_forest_hills": "Colinas de floresta subtropical de carvalhos",
+
+  "biome.caiocesarbiomes.subtropical_evergreen_oak_forest": "Floresta subtropical de carvalho perene",
+  "biome.caiocesarbiomes.subtropical_evergreen_oak_forest_beach": "Praia da floresta subtropical de carvalho perene",
+  "biome.caiocesarbiomes.subtropical_evergreen_oak_forest_river": "Rio da floresta subtropical de carvalho perene",
+
   "biome.caiocesarbiomes.oleander_gardens": "Jardim de Oleandros",
   "biome.caiocesarbiomes.tropical_seasonal_forest": "Floresta sazonal tropical",
   "biome.caiocesarbiomes.tropical_desert": "Deserto tropical",
@@ -930,8 +947,7 @@
   "biome.caiocesarbiomes.volcanic_site": "Terreno vulcânico",
   "biome.caiocesarbiomes.eucalyptus_savanna": "Savana com eucaliptos",
   "biome.caiocesarbiomes.inactive_volcanic_site": "Terreno vulcânico inativo",
-  "biome.caiocesarbiomes.mediterranean_pine_forest": "Floresta de pinheiros mediterrânica",
-  "biome.caiocesarbiomes.mediterranean_conifer_savanna_beach": "Praia de savana mediterrânica de coníferas",
+
   "biome.caiocesarbiomes.ginkgo_forest": "Floresta de ginkgo",
   "biome.caiocesarbiomes.temperate_desert": "Deserto temperado",
   "biome.caiocesarbiomes.humid_subtropical_pine_forest": "Floresta de pinheiros subtropical",
@@ -978,8 +994,9 @@
   "block.caiocesarbiomes.larch_fall_leaves": "Folhas de lariço",
   "block.caiocesarbiomes.larch_leaves": "Folhas de lariço",
   "block.caiocesarbiomes.marula_branches": "Galhos de marula",
-  "block.caiocesarbiomes.mulberry_fall_leaves": "Folhas de amoreira",
-  "block.caiocesarbiomes.mulberry_branches": "Galhos de amoreira",
+
+
+
   "block.caiocesarbiomes.southern_beech_fall_leaves": "Folhas de faia-antártica",
   "block.caiocesarbiomes.southern_beech_branches": "Galhos de faia-antártica",
   "block.caiocesarbiomes.pecan_fall_leaves": "Folhas de nogueira-pecã",
@@ -1268,13 +1285,7 @@
 
 
 
-  "block.caiocesarbiomes.stripped_mulberry_log": "Stripped Mulberry Log",
-  "block.caiocesarbiomes.mulberry_wood": "Mulberry Wood",
-  "block.caiocesarbiomes.stripped_mulberry_wood": "Stripped Mulberry Wood",
-  "block.caiocesarbiomes.mulberry_slab": "Mulberry Slab",
-  "block.caiocesarbiomes.mulberry_stairs": "Mulberry Stairs",
-  "block.caiocesarbiomes.mulberry_fence": "Mulberry Fence",
-  "block.caiocesarbiomes.mulberry_fence_gate": "Mulberry Fence Gate",
+
   "block.caiocesarbiomes.oleander_dark_pink_dieback_leaves": "Dark Pink Oleander Dieback Leaves",
   "block.caiocesarbiomes.oleander_pink_dieback_leaves": "Pink Oleander Dieback Leaves",
   "block.caiocesarbiomes.oleander_red_dieback_leaves": "Red Oleander Dieback Leaves",
@@ -1382,10 +1393,8 @@
   "item.caiocesarbiomes.lightwood_sign": "Lightwood Sign",
   "biome.caiocesarbiomes.aspen_forest": "Aspen Forest",
   "biome.caiocesarbiomes.bamboo_subtropical_extreme_hills": "Bamboo Subtropical Extreme Hills",
-  "biome.caiocesarbiomes.cork_oak_beach": "Cork Oak Savanna Beach",
   "biome.caiocesarbiomes.eucalyptus_plains_beach": "Eucalyptus Plains Beach",
   "biome.caiocesarbiomes.eucalyptus_plains_river": "Eucalyptus Plains River",
-  "biome.caiocesarbiomes.ficus_jungle": "Ficus Jungle",
   "biome.caiocesarbiomes.giant_ginkgo_forest": "Mega Ginkgo Forest",
   "biome.caiocesarbiomes.hot_laurel_forest_beach": "Beach"
 }
