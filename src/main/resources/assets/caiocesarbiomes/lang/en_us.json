@@ -112,6 +112,7 @@
 
   "block.caiocesarbiomes.blackwood_acacia_log": "Blackwood Acacia Log",
   "block.caiocesarbiomes.blackwood_acacia_wood": "Blackwood Acacia Wood",
+  "block.caiocesarbiomes.blackwood_acacia_leaves": "Blackwood Acacia Leaves",
 
   "block.caiocesarbiomes.black_poplar_leaves": "Black Poplar Leaves",
   "block.caiocesarbiomes.black_poplar_fall_leaves": "Black Poplar Leaves",
@@ -157,9 +158,9 @@
   "block.caiocesarbiomes.citron_sapling": "Citron Sapling",
 
   "block.caiocesarbiomes.citrus_log": "Citrus Log",
-  "block.caiocesarbiomes.stripped_citrus_log": "Citrus Log",
+  "block.caiocesarbiomes.stripped_citrus_log": "Stripped Citrus Log",
   "block.caiocesarbiomes.citrus_wood": "Citrus Wood",
-  "block.caiocesarbiomes.stripped_citrus_wood": "Citrus Wood",
+  "block.caiocesarbiomes.stripped_citrus_wood": "Stripped Citrus Wood",
   "block.caiocesarbiomes.citrus_planks": "Citrus Planks",
 
   "block.caiocesarbiomes.coast_cottonwood_log": "Coast Cottonwood Log",
@@ -242,8 +243,8 @@
   "block.caiocesarbiomes.elderberry_branches": "Elderberry Branches",
   "block.caiocesarbiomes.elderberry_sapling": "Elderberry Sapling",
 
-  "block.caiocesarbiomes.erythrina_log": "Erythrina Log",
-  "block.caiocesarbiomes.erythrina_wood": "Erythrina Wood",
+  "block.caiocesarbiomes.erythrina_log": "Coral Tree Log",
+  "block.caiocesarbiomes.erythrina_wood": "Coral Tree Wood",
 
   "block.caiocesarbiomes.fig_log": "Fig Log",
   "block.caiocesarbiomes.fig_wood": "Fig Wood",
