@@ -11,8 +11,8 @@
   "block.caiocesarbiomes.chinese_hibiscus": "Hibisco tropical",
   "block.caiocesarbiomes.desert_rose_plant": "Rosa-do-deserto",
   "block.caiocesarbiomes.fennel": "Funcho",
-  "block.caiocesarbiomes.gardenia_bush": "Gardenia Bush",
-  "block.caiocesarbiomes.lavender": "Lavender",
+  "block.caiocesarbiomes.gardenia_bush": "Arbusto de gardenia",
+  "block.caiocesarbiomes.lavender": "Lavenda",
   "block.caiocesarbiomes.marjoran": "Marjoran",
   "block.caiocesarbiomes.oregano": "Oregano",
   "block.caiocesarbiomes.pink_cistus": "Pink Cistus",
@@ -241,19 +241,38 @@
   "block.caiocesarbiomes.erythrina_log": "Tronco de eritrina",
   "block.caiocesarbiomes.erythrina_wood": "Madeira de eritrina",
 
-
-  "block.caiocesarbiomes.fig_leaves": "Folhas de figueira-comum",
   "block.caiocesarbiomes.fig_log": "Tronco de figueira",
-  "block.caiocesarbiomes.fig_sapling": "Muda de figueira-comum",
   "block.caiocesarbiomes.fig_wood": "Madeira de figueira",
-  "block.caiocesarbiomes.fig_planks": "Tábuas de figueira",
-  "block.caiocesarbiomes.gardenia_bush": "Arbusto de gardenia",
+  "block.caiocesarbiomes.fig_leaves": "Folhas de figueira-comum",
+  "block.caiocesarbiomes.fig_fruiting_leaves": "Folhas de figueira-comum com frutos",
+  "block.caiocesarbiomes.fig_fall_leaves": "Folhas de figueira-comum",
+  "block.caiocesarbiomes.fig_branches": "Galhos de figueira-comum",
+  "block.caiocesarbiomes.fig_white_leaves": "Folhas de figueira-comum branca de frutos brancos",
+  "block.caiocesarbiomes.fig_white_fruiting_leaves": "Folhas de figueira-comum branca com frutos",
+  "block.caiocesarbiomes.fig_white_fall_leaves": "Folhas de figueira-comum branca",
+  "block.caiocesarbiomes.fig_white_branches": "Galhos de figueira-comum branca",
+  "block.caiocesarbiomes.fig_sapling": "Muda de figueira-comum",
+  "block.caiocesarbiomes.ficus_roots_plant": "Raízes adventícias de figueira",
+
   "block.caiocesarbiomes.holm_oak_leaves": "Folhas de azinheira",
   "block.caiocesarbiomes.holm_oak_log": "Tronco de azinheira",
+  "block.caiocesarbiomes.stripped_holm_oak_log": "Tronco de azinheira descascado",
+  "block.caiocesarbiomes.holm_oak_wood": "Madeira de azinheira",
+  "block.caiocesarbiomes.stripped_holm_oak_wood": "Madeira de azinheira descascada",
   "block.caiocesarbiomes.holm_oak_sapling": "Muda de azinheira",
   "block.caiocesarbiomes.holm_oak_planks": "Tábuas de azinheira",
+  "block.caiocesarbiomes.holm_oak_slab": "Laje de azinheira",
+  "block.caiocesarbiomes.holm_oak_stairs": "Escadas de azinheira",
+  "block.caiocesarbiomes.holm_oak_fence": "Cerca de azinheira",
+  "block.caiocesarbiomes.holm_oak_fence_gate": "Portão de azinheira",
+
+  "block.caiocesarbiomes.holly_leaves": "Folhas de azevinho",
+  "block.caiocesarbiomes.holly_sapling": "Muda de azevinho",
+
   "block.caiocesarbiomes.indian_coral_leaves": "Folhas de brasileirinho",
+  "block.caiocesarbiomes.indian_coral_branches": "Galhos de brasileirinho",
   "block.caiocesarbiomes.indian_coral_sapling": "Muda de brasileirinho",
+
   "block.caiocesarbiomes.indian_laurel_leaves": "Folhas de figueira-asiática",
   "block.caiocesarbiomes.indian_laurel_sapling": "Muda de figueira-asiática",
   "block.caiocesarbiomes.italian_cypress_leaves": "Folhas de cipreste-italiano",
@@ -265,8 +284,6 @@
   "block.caiocesarbiomes.japanese_maple_log": "Tronco de bordo",
   "block.caiocesarbiomes.japanese_maple_sapling": "Muda de bordo-japonês",
   "block.caiocesarbiomes.japanese_maple_planks": "Tábuas de bordo",
-  "block.caiocesarbiomes.jungle_fig_log": "Tronco de figueira da selva",
-  "block.caiocesarbiomes.lavender": "Lavanda",
   "block.caiocesarbiomes.lemon_leaves": "Folhas de limoeiro",
   "block.caiocesarbiomes.lemon_flowering_leaves": "Folhas de limoeiro em flor",
   "block.caiocesarbiomes.lemon_fruiting_leaves": "Folhas de limoeiro com frutos",
@@ -434,8 +451,7 @@
   "block.caiocesarbiomes.socotra_cucumber_log": "Tronco de árvore-pepino-de-Socotra",
   "block.caiocesarbiomes.socotra_cucumber_sapling": "Muda de árvore-pepino-de-Socotra",
   "block.caiocesarbiomes.spider_lily": "Lírio-aranha",
-  "block.caiocesarbiomes.holly_leaves": "Folhas de azevinho",
-  "block.caiocesarbiomes.holly_sapling": "Muda de azevinho",
+
   "block.caiocesarbiomes.socotra_desert_rose_leaves": "Folhas de rosa-do-deserto socotrana",
   "block.caiocesarbiomes.socotra_desert_rose_log": "Tronco de rosa-do-deserto socotrana",
   "block.caiocesarbiomes.socotra_desert_rose_sapling": "Muda de rosa-do-deserto socotrana",
@@ -456,7 +472,6 @@
   "block.caiocesarbiomes.coconut_log": "Tronco de coqueiro",
   "block.caiocesarbiomes.coconut_sapling": "Muda de coqueiro",
   "block.caiocesarbiomes.coconut_bunch": "Cacho de coco",
-  "block.caiocesarbiomes.ficus_roots_plant": "Raízes adventícias de figueira",
   "block.caiocesarbiomes.salt_block": "Bloco de sal",
   "block.caiocesarbiomes.butter_mixer": "Fazer de manteiga",
   "block.caiocesarbiomes.toaster": "Torradeira",
@@ -893,9 +908,9 @@
   "itemGroup.CaioCesarBiomes:Trees": "Caio Cesar Biomes: àrvores",
   "itemGroup.CaioCesarBiomes:Wood": "Caio Cesar Biomes: madeira",
 
-  "block.caiocesarbiomes.fig_fruiting_leaves": "Folhas de figueira com frutos",
+
+
   "block.caiocesarbiomes.tamarind_fruiting_leaves": "Folhas de tamarindo com frutos",
-  "block.caiocesarbiomes.fig_white_fruiting_leaves": "Folhas de figueira com frutos brancos",
   "item.caiocesarbiomes.starfruit_ice_cream": "Sorvete de carambola",
 
   "block.caiocesarbiomes.aspen_fall_leaves": "Folhas de álamo-tremedor",
@@ -907,11 +922,7 @@
   "block.caiocesarbiomes.coconut_inflorescence": "Inflorescência do côco",
   "block.caiocesarbiomes.elderberry_fall_leaves": "Folhas de sabugueiro",
   "block.caiocesarbiomes.elderberry_branches": "Galhos de sabugueiro",
-  "block.caiocesarbiomes.indian_coral_branches": "Galhos de brasileirinho",
-  "block.caiocesarbiomes.fig_fall_leaves": "Folhas de figueira",
-  "block.caiocesarbiomes.fig_branches": "Galhos de figueira",
-  "block.caiocesarbiomes.white_fig_fall_leaves": "Folhas de figueira de frutos brancos",
-  "block.caiocesarbiomes.white_fig_branches": "Galhos de figueira de frutos brancos",
+
   "block.caiocesarbiomes.ginkgo_log": "Tronco de ginkgo",
   "block.caiocesarbiomes.ginkgo_leaves": "Folhas de ginkgo",
   "block.caiocesarbiomes.ginkgo_fall_leaves": "Folhas de ginkgo",
@@ -1211,17 +1222,8 @@
 
 
 
-  "block.caiocesarbiomes.fig_white_leaves": "White Fig Leaves",
-  "block.caiocesarbiomes.fig_white_fruiting_leaves": "White Fig Fruiting Leaves",
-  "block.caiocesarbiomes.fig_white_fall_leaves": "White Fig Leaves",
-  "block.caiocesarbiomes.fig_white_branches": "White Fig Branches",
-  "block.caiocesarbiomes.stripped_holm_oak_log": "Holm Oak Log",
-  "block.caiocesarbiomes.holm_oak_wood": "Holm Oak Wood",
-  "block.caiocesarbiomes.stripped_holm_oak_wood": "Holm Oak Wood",
-  "block.caiocesarbiomes.holm_oak_slab": "Holm Oak Slab",
-  "block.caiocesarbiomes.holm_oak_stairs": "Holm Oak Stairs",
-  "block.caiocesarbiomes.holm_oak_fence": "Holm Oak Fence",
-  "block.caiocesarbiomes.holm_oak_fence_gate": "Holm Oak Fence Gate",
+
+
   "block.caiocesarbiomes.patagonian_cypress_log": "Patagonian Cypress Log",
   "block.caiocesarbiomes.patagonian_cypress_wood": "Patagonian Cypress Wood",
   "block.caiocesarbiomes.patagonian_cypress_leaves": "Patagonian Cypress Leaves",
