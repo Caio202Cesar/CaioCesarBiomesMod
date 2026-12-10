@@ -110,7 +110,7 @@ public class ModBiomeRelationships {
                 ModBiomes.SAVANNA_RIVER);
         BiomeRelationshipRegistry.registerRiver(
                 ModBiomes.TROPICAL_WET_BEACH,
-                ModBiomes.JUNGLE_RIVER);
+                ModBiomes.JUNGLE_RIVER); //Tropical Mangrove River
         BiomeRelationshipRegistry.registerRiver(
                 ModBiomes.BAMBOO_TROPICAL_WET_BEACH,
                 ModBiomes.TROPICAL_BAMBOO_MARSH_RIVER);
