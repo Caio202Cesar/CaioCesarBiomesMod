@@ -20,15 +20,11 @@ import java.util.Set;
 public class ResurrectionFernTreeDecorator extends TreeDecorator {
     public static final Codec<ResurrectionFernTreeDecorator> CODEC =
             RecordCodecBuilder.create(instance ->
-                    instance.group(
-                            Codec.floatRange(0.0F, 1.0F)
+                    instance.group(Codec.floatRange(0.0F, 1.0F)
                                     .fieldOf("probability")
-                                    .forGetter(decorator -> decorator.probability),
-
-                            Codec.INT
+                                    .forGetter(decorator -> decorator.probability), Codec.INT
                                     .fieldOf("max_ferns")
                                     .forGetter(decorator -> decorator.maxFerns)
-
                     ).apply(instance, ResurrectionFernTreeDecorator::new)
             );
 
@@ -61,48 +57,44 @@ public class ResurrectionFernTreeDecorator extends TreeDecorator {
             if (placed >= this.maxFerns)
                 return;
 
+            // Check every horizontal face of the trunk.
+            for (Direction direction : Direction.Plane.HORIZONTAL) {
 
-            if (rand.nextFloat() > this.probability)
-                continue;
+                if (placed >= this.maxFerns)
+                    return;
 
+                // Probability is evaluated independently for each face.
+                if (rand.nextFloat() > this.probability)
+                    continue;
 
-            Direction direction =
-                    Direction.Plane.HORIZONTAL.random(rand);
+                BlockPos fernPos = logPos.offset(direction);
 
+                BlockState existing = world.getBlockState(fernPos);
 
-            BlockPos fernPos = logPos.offset(direction);
+                // Only place on air or an existing resurrection fern.
+                if (!existing.isAir(world, fernPos)
+                        && existing.getBlock() != ModPlants.RESURRECTION_FERN.get()) {
+                    continue;
+                }
 
+                BlockState fernState;
 
-            BlockState existing = world.getBlockState(fernPos);
+                if (existing.getBlock() == ModPlants.RESURRECTION_FERN.get()) {
+                    fernState = addFace(existing, direction);
+                } else {
+                    fernState = createFernState(direction);
+                }
 
+                world.setBlockState(
+                        fernPos,
+                        fernState,
+                        19
+                );
 
-            if (!existing.isAir(world, fernPos)
-                    && existing.getBlock() != ModPlants.RESURRECTION_FERN.get()) {
-                continue;
+                changedBlocks.add(fernPos);
+
+                placed++;
             }
-
-
-            BlockState fernState;
-
-
-            if (existing.getBlock() == ModPlants.RESURRECTION_FERN.get()) {
-                fernState = addFace(existing, direction);
-            }
-            else {
-                fernState = createFernState(direction);
-            }
-
-
-            world.setBlockState(
-                    fernPos,
-                    fernState,
-                    19
-            );
-
-
-            changedBlocks.add(fernPos);
-
-            placed++;
         }
     }
 
