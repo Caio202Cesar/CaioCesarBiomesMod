@@ -278,7 +278,6 @@
   "block.caiocesarbiomes.indian_coral_branches": "Indian Coral Branches",
   "block.caiocesarbiomes.indian_coral_sapling": "Indian Coral Sapling",
 
-
   "block.caiocesarbiomes.indian_laurel_leaves": "Indian Laurel Leaves",
   "block.caiocesarbiomes.indian_laurel_sapling": "Indian Laurel Sapling",
 
@@ -320,9 +319,9 @@
   "block.caiocesarbiomes.live_oak_stairs": "Live Oak Stairs",
   "block.caiocesarbiomes.live_oak_fence": "Live Oak Fence",
   "block.caiocesarbiomes.live_oak_fence_gate": "Live Oak Fence Gate",
-  "block.caiocesarbiomes.live_oak_leaves": "Live Oak Leaves",
-  "block.caiocesarbiomes.live_oak_sapling": "Live Oak Sapling",
-  "block.caiocesarbiomes.mossed_live_oak_sapling": "Live Oak Sapling with Spanish Moss",
+  "block.caiocesarbiomes.live_oak_leaves": "Southern Live Oak Leaves",
+  "block.caiocesarbiomes.live_oak_sapling": "Southern Live Oak Sapling",
+  "block.caiocesarbiomes.mossed_live_oak_sapling": "Southern Live Oak Sapling with Spanish Moss",
 
   "block.caiocesarbiomes.loquat_leaves": "Loquat Leaves",
   "block.caiocesarbiomes.loquat_flowering_leaves": "Loquat Flowering Leaves",
