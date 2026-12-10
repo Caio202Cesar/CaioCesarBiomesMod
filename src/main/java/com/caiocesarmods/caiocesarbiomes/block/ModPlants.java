@@ -324,7 +324,6 @@ public class ModPlants {
             () -> new FlowerPotBlock(ModPlants.SNAKE_PLANT.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-    //Jungle
     public static final RegistryObject<Block> CANNA_LILY_RED = registerBlock("canna_lily_red",
             ModTallPlant::new);
     public static final RegistryObject<Block> CANNA_LILY_PURPLE_RED = registerBlock("canna_lily_purple_red",
@@ -339,6 +338,15 @@ public class ModPlants {
     public static final RegistryObject<Block> RESURRECTION_FERN_DORMANT = registerBlock("resurrection_fern_dormant",
             () -> new ResurrectionFernDormantBlock(AbstractBlock.Properties.create(Material.PLANTS, MaterialColor.BROWN)
                     .setRequiresTool().notSolid().doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.PLANT)));
+
+
+    public static final RegistryObject<Block> BAYHOPS = registerBlock("bayhops",
+            BeachFlower::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_BAYHOPS = BLOCKS.register("potted_bayhops",
+            () -> new FlowerPotBlock(ModPlants.BAYHOPS.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);

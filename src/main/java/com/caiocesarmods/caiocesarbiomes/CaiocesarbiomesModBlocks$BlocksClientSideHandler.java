@@ -56,6 +56,7 @@ public class CaiocesarbiomesModBlocks$BlocksClientSideHandler {
         ChileanBellflowerMagenta.registerRenderLayer();
         GloriosaLily.registerRenderLayer();
         //Grapevine.registerRenderLayer();
+        BeachFlower.registerRenderLayer();
 
         ModCactuses.registerRenderLayer();
 
