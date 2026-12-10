@@ -13,7 +13,7 @@ public class ModBiomes {
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "oleander_gardens");
 
     public static final ResourceLocation MEDITERRANEAN_PINE_FOREST =
-            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "subtropical_pine_dry_forest");
+            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "mediterranean_pine_forest");
 
     public static final ResourceLocation MEDITERRANEAN_CONIFEROUS_SAVANNA =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "mediterranean_conifer_savanna");

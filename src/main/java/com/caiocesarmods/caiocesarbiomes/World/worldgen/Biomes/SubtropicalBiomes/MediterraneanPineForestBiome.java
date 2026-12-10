@@ -25,7 +25,7 @@ public class MediterraneanPineForestBiome {
 
     //mediterranean_pine_forest
     private static ConfiguredSurfaceBuilder<?> DefaultSurfaceBuilder;
-    public static final RegistryObject<Biome> MEDITERRANEAN_PINE_FOREST = BIOMES.register("subtropical_pine_dry_forest",
+    public static final RegistryObject<Biome> MEDITERRANEAN_PINE_FOREST = BIOMES.register("mediterranean_pine_forest",
             () -> makeMediterraneanPineForestBiome(() -> ModConfiguredSurfaceBuilders.MEDITERRANEAN_LIMESTONE_SURFACE, 1.0F, 0.025F));
 
     private static Biome makeMediterraneanPineForestBiome(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale) {
