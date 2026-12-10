@@ -24,10 +24,14 @@ public class TropicalBeachBiome {
 
     private static ConfiguredSurfaceBuilder<?> DefaultSurfaceBuilder;
     public static final RegistryObject<Biome> TROPICAL_BEACH = BIOMES.register("tropical_beach",
-            () -> makeGenericBeachBiome(() -> ConfiguredSurfaceBuilders.DESERT, 0.0F, 0.025F));
+            () -> makeTropicalBiomeBeach(() -> ConfiguredSurfaceBuilders.DESERT, 0.0F, 0.025F, false));
 
+    public static final RegistryObject<Biome> TROPICAL_SAVANNA_BEACH = BIOMES.register("dry_tropical_beach",
+            () -> makeTropicalBiomeBeach(() -> ConfiguredSurfaceBuilders.DESERT, 0.0F, 0.025F, true));
 
-    private static Biome makeGenericBeachBiome(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale) {
+    private static Biome makeTropicalBiomeBeach(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale,
+                                                boolean isDryVariant) {
+
         MobSpawnInfo.Builder mobspawninfo$builder = new MobSpawnInfo.Builder();
         mobspawninfo$builder.withSpawner(EntityClassification.CREATURE, new MobSpawnInfo.Spawners(EntityType.TURTLE, 5, 2, 5));
         mobspawninfo$builder.withSpawner(EntityClassification.CREATURE, new MobSpawnInfo.Spawners(EntityType.PARROT, 10, 5, 7));
@@ -58,13 +62,14 @@ public class TropicalBeachBiome {
         ModDefaultBiomeFeatures.withTropicalTallPlants(biomegenerationsettings$builder);
         ModDefaultBiomeFeatures.withIpomaeaPesCaprae(biomegenerationsettings$builder);
 
-        return (new Biome.Builder()).precipitation(Biome.RainType.RAIN).category(Biome.Category.BEACH).depth(depth).scale(scale)
-                .temperature(1.0F).downfall(0.9F).setEffects((new BiomeAmbience.Builder()).setWaterColor(4445678)
-                        .setWaterFogColor(270131).withSkyColor(8103167).withFoliageColor(4110351)
-                        .withGrassColor(5877296).setFogColor(13028309)
-                        .setAmbientSound(ModSoundEvents.BEACH_AMBIENCE.get())
-                        .setMusic(BackgroundMusicTracks.getDefaultBackgroundMusicSelector(SoundEvents.MUSIC_CREATIVE))
-                        .build())
+        return (new Biome.Builder()).precipitation(isDryVariant ? Biome.RainType.NONE : Biome.RainType.RAIN)
+                .category(Biome.Category.BEACH).depth(depth).scale(scale)
+                .temperature(1.0F).downfall(isDryVariant ? 0.0F : 0.9F)
+                .setEffects((new BiomeAmbience.Builder()).setWaterColor(4159204).setWaterFogColor(4159204).withSkyColor(8103167)
+                        .withFoliageColor(isDryVariant ? 7441937 : 4110351)
+                        .withGrassColor(isDryVariant ? 12564309 : 5877296)
+                        .setFogColor(13028309).setAmbientSound(ModSoundEvents.BEACH_AMBIENCE.get())
+                        .setMusic(BackgroundMusicTracks.getDefaultBackgroundMusicSelector(SoundEvents.MUSIC_CREATIVE)).build())
                 .withMobSpawnSettings(mobspawninfo$builder.build()).withGenerationSettings(biomegenerationsettings$builder.build()).build();
     }
 
