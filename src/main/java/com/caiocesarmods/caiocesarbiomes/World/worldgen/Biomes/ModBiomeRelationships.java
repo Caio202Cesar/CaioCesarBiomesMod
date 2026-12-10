@@ -11,7 +11,23 @@ import static com.caiocesarmods.caiocesarbiomes.World.worldgen.Util.MatchMode.AN
 public class ModBiomeRelationships {
     public static void register() {
 
+        //Obs.: All beach, edge and oasis must have the particular river registred.
+
         ///Mediterranean
+        //Beaches
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.MEDITERRANEAN_SCRUBLAND_BEACH,
+                ModBiomes.MEDITERRANEAN_SCRUBLAND_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.CONIFEROUS_MEDITERRANEAN_BEACH,
+                ModBiomes.MEDITERRANEAN_SAVANNA_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.CORK_OAK_BEACH,
+                ModBiomes.MEDITERRANEAN_SAVANNA_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.OLIVE_GROVE_BEACH,
+                ModBiomes.MEDITERRANEAN_SAVANNA_RIVER);
+
         //Oak Woodland
         BiomeRelationshipRegistry.register(
                 ModBiomes.MEDITERRANEAN_OAK_WOODLAND,
@@ -314,6 +330,9 @@ public class ModBiomeRelationships {
         BiomeRelationshipRegistry.registerRiver(
                 ModBiomes.SUBTROPICAL_EVERGREEN_OAK_FOREST,
                 ModBiomes.SUBTROPICAL_EVERGREEN_OAK_FOREST_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.SUBTROPICAL_EVERGREEN_OAK_FOREST_BEACH,
+                ModBiomes.SUBTROPICAL_EVERGREEN_OAK_FOREST_RIVER);
 
         //Humid subtropical pine forest
         BiomeRelationshipRegistry.registerBeach(
@@ -322,6 +341,9 @@ public class ModBiomeRelationships {
         BiomeRelationshipRegistry.registerRiver(
                 ModBiomes.SUBTROPICAL_PINE_FOREST,
                 ModBiomes.SUBTROPICAL_PINE_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.SUBTROPICAL_PINE_BEACH,
+                ModBiomes.SUBTROPICAL_PINE_RIVER);
 
         //Eucalyptus Plains
         BiomeRelationshipRegistry.registerBeach(
@@ -329,6 +351,9 @@ public class ModBiomeRelationships {
                 ModBiomes.EUCALYPTUS_PLAINS_BEACH);
         BiomeRelationshipRegistry.registerRiver(
                 ModBiomes.EUCALYPTUS_PLAINS,
+                ModBiomes.EUCALYPTUS_PLAINS_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.EUCALYPTUS_PLAINS_BEACH,
                 ModBiomes.EUCALYPTUS_PLAINS_RIVER);
 
         //Chilean Temperate Biomes
@@ -419,6 +444,17 @@ public class ModBiomeRelationships {
                 false,
                 false,
                 null);
+
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.SUBTROPICAL_DESERT_BEACH,
+                ModBiomes.SUBTROPICAL_DESERT_RIVER);
+
+        BiomeRelationshipRegistry.registerBeach(
+                ModBiomes.SUBTROPICAL_DESERT_OASIS,
+                ModBiomes.SUBTROPICAL_DESERT_BEACH);
+        BiomeRelationshipRegistry.registerRiver(
+                ModBiomes.SUBTROPICAL_DESERT_OASIS,
+                ModBiomes.SUBTROPICAL_DESERT_RIVER);
 
         /// Tundra
         BiomeRelationshipRegistry.registerBeach(
