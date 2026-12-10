@@ -94,6 +94,8 @@
   "block.caiocesarbiomes.chilean_guava_flowering_bush": "Arbusto de goiaba-chilena em flor",
   "block.caiocesarbiomes.chilean_guava_fruiting_bush": "Arbusto de goiaba-chilena com frutos",
   "block.caiocesarbiomes.bayhops": "Salsa-de-praia",
+  "block.caiocesarbiomes.resurrection_fern": "Samambaia-da-ressurreição",
+  "block.caiocesarbiomes.resurrection_fern_dormant": "Samambaia-da-ressurreição",
 
   "block.caiocesarbiomes.araucaria_log": "Tronco de araucaria",
   "block.caiocesarbiomes.stripped_araucaria_log": "Tronco de araucária descascado",
@@ -348,8 +350,10 @@
   "block.caiocesarbiomes.myrtle_wood": "Madeira de murta",
   "block.caiocesarbiomes.nothofagus_log": "Tronco de faia-do-sul",
   "block.caiocesarbiomes.nothofagus_planks": "Tábuas de faia-do-sul",
-  "block.caiocesarbiomes.ocotea_forest_sapling": "Muda de ocótea",
+
+  "block.caiocesarbiomes.ocotea_sapling": "Muda de ocótea",
   "block.caiocesarbiomes.ocotea_leaves": "Folhas de ocótea",
+
   "block.caiocesarbiomes.oleander_dark_pink_leaves": "Folhas de oleandro rosa escuro",
   "block.caiocesarbiomes.oleander_dark_pink_sapling": "Muda de oleandro rosa escuro",
   "block.caiocesarbiomes.oleander_log": "Tronco de oleandro",

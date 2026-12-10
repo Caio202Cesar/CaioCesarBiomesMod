@@ -94,6 +94,8 @@
   "block.caiocesarbiomes.chilean_guava_flowering_bush": "Flowering Chilean Guava Bush",
   "block.caiocesarbiomes.chilean_guava_fruiting_bush": "Fruiting Chilean Guava Bush",
   "block.caiocesarbiomes.bayhops": "Bayhops",
+  "block.caiocesarbiomes.resurrection_fern": "Resurrection Fern",
+  "block.caiocesarbiomes.resurrection_fern_dormant": "Resurrection Fern",
 
   "block.caiocesarbiomes.araucaria_log": "Araucaria Log",
   "block.caiocesarbiomes.stripped_araucaria_log": "Stripped Araucaria Log",
@@ -367,7 +369,7 @@
   "block.caiocesarbiomes.nothofagus_log": "Nothofagus Log",
   "block.caiocesarbiomes.nothofagus_planks": "Nothofagus Planks",
 
-  "block.caiocesarbiomes.ocotea_forest_sapling": "Ocotea Sapling",
+  "block.caiocesarbiomes.ocotea_sapling": "Ocotea Sapling",
   "block.caiocesarbiomes.ocotea_leaves": "Ocotea Leaves",
 
   "block.caiocesarbiomes.oleander_dark_pink_leaves": "Dark Pink Oleander Leaves",
