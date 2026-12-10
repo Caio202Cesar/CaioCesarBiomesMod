@@ -29,8 +29,8 @@ public class TropicalBeachBiome {
     public static final RegistryObject<Biome> TROPICAL_SAVANNA_BEACH = BIOMES.register("dry_tropical_beach",
             () -> makeTropicalBiomeBeach(() -> ConfiguredSurfaceBuilders.DESERT, 0.0F, 0.025F, true));
 
-    private static Biome makeTropicalBiomeBeach(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale,
-                                                boolean isDryVariant) {
+    private static Biome makeTropicalBiomeBeach(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder,
+                                                float depth, float scale, boolean isDryVariant) {
 
         MobSpawnInfo.Builder mobspawninfo$builder = new MobSpawnInfo.Builder();
         mobspawninfo$builder.withSpawner(EntityClassification.CREATURE, new MobSpawnInfo.Spawners(EntityType.TURTLE, 5, 2, 5));
@@ -40,10 +40,9 @@ public class TropicalBeachBiome {
         BiomeGenerationSettings.Builder biomegenerationsettings$builder =
                 (new BiomeGenerationSettings.Builder()).withSurfaceBuilder(surfaceBuilder);
 
-        biomegenerationsettings$builder.withStructure(StructureFeatures.MINESHAFT);
         biomegenerationsettings$builder.withStructure(StructureFeatures.BURIED_TREASURE);
         biomegenerationsettings$builder.withStructure(StructureFeatures.SHIPWRECK_BEACHED);
-        biomegenerationsettings$builder.withStructure(StructureFeatures.RUINED_PORTAL_JUNGLE);
+        biomegenerationsettings$builder.withStructure(StructureFeatures.RUINED_PORTAL_OCEAN);
 
         DefaultBiomeFeatures.withCavesAndCanyons(biomegenerationsettings$builder);
         DefaultBiomeFeatures.withLavaAndWaterLakes(biomegenerationsettings$builder);
@@ -57,10 +56,17 @@ public class TropicalBeachBiome {
         DefaultBiomeFeatures.withSugarCaneAndPumpkins(biomegenerationsettings$builder);
         DefaultBiomeFeatures.withLavaAndWaterSprings(biomegenerationsettings$builder);
         DefaultBiomeFeatures.withMelonPatchesAndVines(biomegenerationsettings$builder);
+
         ModDefaultBiomeFeatures.withTropicalPlants(biomegenerationsettings$builder);
         ModDefaultBiomeFeatures.withTropicalBeachTrees(biomegenerationsettings$builder);
         ModDefaultBiomeFeatures.withTropicalTallPlants(biomegenerationsettings$builder);
         ModDefaultBiomeFeatures.withIpomaeaPesCaprae(biomegenerationsettings$builder);
+
+        if (isDryVariant) {
+            ModDefaultBiomeFeatures.withPlumeriaTrees(biomegenerationsettings$builder);
+            ModDefaultBiomeFeatures.withCasuarinaTrees(biomegenerationsettings$builder);
+            ModDefaultBiomeFeatures.withIndianCoralTrees(biomegenerationsettings$builder);
+        }
 
         return (new Biome.Builder()).precipitation(isDryVariant ? Biome.RainType.NONE : Biome.RainType.RAIN)
                 .category(Biome.Category.BEACH).depth(depth).scale(scale)

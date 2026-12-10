@@ -14,7 +14,6 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.Jungle.JungleEdgeRiver;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.Jungle.JungleHighland;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.Jungle.JungleRiver;
-import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.TropicalBeach.DryTropicalBeachBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TropicalBiomes.TropicalBeach.TropicalBeachBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.GravelTundraBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.LushSouthernTundraBiome;
@@ -135,7 +134,6 @@ public class CaioCesarBiomesMod
         EucalyptusSahelBiome.register(eventBus);
         MagellanicSubpolarForestBiome.register(eventBus);
         LushSouthernTundraBiome.register(eventBus);
-        DryTropicalBeachBiome.register(eventBus);
         StonyMediterraneanShoreBiome.register(eventBus);
         CookPineIslandBiome.register(eventBus);
         PewenConiferousGrove.register(eventBus);
