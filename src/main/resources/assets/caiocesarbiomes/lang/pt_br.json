@@ -345,9 +345,14 @@
   "block.caiocesarbiomes.mulberry_log": "Tronco de amoreira",
   "block.caiocesarbiomes.mulberry_sapling": "Muda de amoreira",
   "block.caiocesarbiomes.mulberry_planks": "Tábuas de amoreira",
-  "block.caiocesarbiomes.myrtle_log": "Tronco de murta",
-  "block.caiocesarbiomes.myrtle_planks": "Tábuas de murta",
-  "block.caiocesarbiomes.myrtle_wood": "Madeira de murta",
+
+  "block.caiocesarbiomes.myrtaceae_log": "Tronco de mirtácea",
+  "block.caiocesarbiomes.myrtaceae_wood": "Madeira de mirtácea",
+  "block.caiocesarbiomes.stripped_myrtaceae_log": "Tronco de mirtácea descascado",
+  "block.caiocesarbiomes.stripped_myrtaceae_wood": "Madeira de mirtáceae descascada",
+  "block.caiocesarbiomes.myrtaceae_planks": "Tábuas de mirtácea",
+
+
   "block.caiocesarbiomes.nothofagus_log": "Tronco de faia-do-sul",
   "block.caiocesarbiomes.nothofagus_planks": "Tábuas de faia-do-sul",
 
