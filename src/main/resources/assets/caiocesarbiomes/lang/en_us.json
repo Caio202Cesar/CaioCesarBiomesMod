@@ -449,7 +449,7 @@
   "block.caiocesarbiomes.sweetbay_magnolia_sapling": "Sweetbay Magnolia Sapling",
 
   "block.caiocesarbiomes.southern_magnolia_log": "Southern Magnolia Log",
-  "block.caiocesarbiomes.stripped_southern_magnolia_log": "Stripped Southern Magnolia Wood",
+  "block.caiocesarbiomes.stripped_southern_magnolia_log": "Stripped Southern Magnolia Log",
   "block.caiocesarbiomes.southern_magnolia_wood": "Southern Magnolia Wood",
   "block.caiocesarbiomes.stripped_southern_magnolia_wood": "Stripped Southern Magnolia Wood",
   "block.caiocesarbiomes.southern_magnolia_planks": "Southern Magnolia Planks",
@@ -469,6 +469,8 @@
   "block.caiocesarbiomes.southern_beech_leaves": "Antartic Beech Leaves",
   "block.caiocesarbiomes.southern_beech_sapling": "Antartic Beech Sapling",
 
+  "block.caiocesarbiomes.starfruit_log": "Starfruit Log",
+  "block.caiocesarbiomes.starfruit_wood": "Starfruit Wood",
   "block.caiocesarbiomes.starfruit_leaves": "Starfruit Leaves",
   "block.caiocesarbiomes.starfruit_flowering_leaves": "Starfruit Flowering Leaves",
   "block.caiocesarbiomes.starfruit_fruiting_leaves": "Starfruit Fruiting Leaves",
@@ -484,9 +486,9 @@
   "block.caiocesarbiomes.stone_pine_sapling": "Stone Pine Sapling",
 
   "block.caiocesarbiomes.strawberry_tree_log": "Strawberry Tree Log",
-  "block.caiocesarbiomes.stripped_strawberry_tree_log": "Stripped Strawberry Tree Wood",
+  "block.caiocesarbiomes.stripped_strawberry_tree_log": "Stripped Strawberry Tree Log",
   "block.caiocesarbiomes.strawberry_tree_wood": "Strawberry Tree Wood",
-  "block.caiocesarbiomes.stripped_strawberry_tree_wood": "Stripped Strawberry TreeWood",
+  "block.caiocesarbiomes.stripped_strawberry_tree_wood": "Stripped Strawberry Tree Wood",
   "block.caiocesarbiomes.strawberry_tree_planks": "Strawberry Tree Planks",
   "block.caiocesarbiomes.strawberry_tree_slab": "Strawberry Tree Slab",
   "block.caiocesarbiomes.strawberry_tree_stairs": "Strawberry Tree Stairs",
@@ -524,6 +526,15 @@
   "block.caiocesarbiomes.tamarind_leaves": "Tamarind Leaves",
   "block.caiocesarbiomes.tamarind_fruiting_leaves": "Tamarind Fruiting Leaves",
   "block.caiocesarbiomes.tamarind_sapling": "Tamarind Sapling",
+
+  "block.caiocesarbiomes.stripped_pine_log": "Stripped Pine Log",
+  "block.caiocesarbiomes.stripped_pine_wood": "Stripped Pine Wood",
+  "block.caiocesarbiomes.pine_planks": "Pine Planks",
+  "block.caiocesarbiomes.pine_slab": "Pine Slab",
+  "block.caiocesarbiomes.pine_stairs": "Pine Stairs",
+  "block.caiocesarbiomes.pine_fence": "Pine Fence",
+  "block.caiocesarbiomes.pine_sign": "Pine Sign",
+  "block.caiocesarbiomes.pine_wall_sign": "Pine Wall Sign",
 
   "block.caiocesarbiomes.stripped_lightwood_log": "Stripped Lightwood Log",
   "block.caiocesarbiomes.stripped_lightwood_wood": "Stripped Lightwood Wood",
