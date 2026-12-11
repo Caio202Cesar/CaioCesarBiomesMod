@@ -542,12 +542,13 @@
   "block.caiocesarbiomes.cooper_beech_branches": "Galhos de faia_púrpura",
   "block.caiocesarbiomes.cooper_beech_sapling": "Muda de faia-púrpura",
 
-  "block.caiocesarbiomes.western_hemlock_log": "Tronco de tsuga",
-  "block.caiocesarbiomes.western_hemlock_planks": "Tábuas de tsuga",
+  "block.caiocesarbiomes.hemlock_log": "Tronco de tsuga",
+  "block.caiocesarbiomes.hemlock_planks": "Tábuas de tsuga",
   "block.caiocesarbiomes.western_hemlock_leaves": "Folhas de tsuga ocidental",
   "block.caiocesarbiomes.western_hemlock_sapling": "Muda de tsuga ocidental",
 
   "block.caiocesarbiomes.yew_log": "Tronco de teixo",
+  "block.caiocesarbiomes.stripped_yew_log": "Stripped Yew Log",
   "block.caiocesarbiomes.yew_planks": "Tábua de teixo",
   "block.caiocesarbiomes.yew_leaves": "Folhas de teixo",
   "block.caiocesarbiomes.yew_fruiting_leaves": "Folhas de teixo com frutos",
@@ -555,63 +556,94 @@
 
   "block.caiocesarbiomes.norfolk_pine_leaves": "Folhas de pinheiro-de-norfolk",
   "block.caiocesarbiomes.norfolk_pine_sapling": "Muda de pinheiro-de-norfolk",
+
   "block.caiocesarbiomes.red_oak_leaves": "Folhas de carvalho-vermelho",
   "block.caiocesarbiomes.red_oak_sapling": "Muda de carvalho-vermelho",
 
-  "block.caiocesarbiomes.socotra_cucumber_leaves": "Folhas de árvore-pepino-de-Socotra",
-  "block.caiocesarbiomes.socotra_cucumber_leaves_vine": "Vinhas de árvore-pepino-de-Socotra",
-  "block.caiocesarbiomes.socotra_cucumber_log": "Tronco de árvore-pepino-de-Socotra",
-  "block.caiocesarbiomes.socotra_cucumber_sapling": "Muda de árvore-pepino-de-Socotra",
+  "block.caiocesarbiomes.socotra_cucumber_leaves": "Folhas de árvore-pepino",
+  "block.caiocesarbiomes.socotra_cucumber_leaves_vine": "Vinhas de árvore-pepino",
+  "block.caiocesarbiomes.socotra_cucumber_log": "Tronco de árvore-pepino",
+  "block.caiocesarbiomes.socotra_cucumber_sapling": "Muda de árvore-pepino",
 
   "block.caiocesarbiomes.socotra_desert_rose_leaves": "Folhas de rosa-do-deserto socotrana",
   "block.caiocesarbiomes.socotra_desert_rose_log": "Tronco de rosa-do-deserto socotrana",
   "block.caiocesarbiomes.socotra_desert_rose_sapling": "Muda de rosa-do-deserto socotrana",
+
   "block.caiocesarbiomes.japanese_pine_leaves": "Folhas de pinheiro-japonês",
   "block.caiocesarbiomes.japanese_pine_log": "Tronco de pinheiro-japonês",
+  "block.caiocesarbiomes.japanese_pine_wood": "Madeira de pinheiro-japonês",
   "block.caiocesarbiomes.japanese_pine_sapling": "Muda de pinheiro-japonês",
+
   "block.caiocesarbiomes.date_leaves": "Folhas de tamareira",
   "block.caiocesarbiomes.date_log": "Tronco de tamareira",
   "block.caiocesarbiomes.date_sapling": "Muda de tamareira",
   "block.caiocesarbiomes.date_bunch": "Cacho de tâmaras",
-  "block.caiocesarbiomes.canary_date_leaves": "Folhas de tamareira-das-Canárias",
-  "block.caiocesarbiomes.canary_date_sapling": "Muda de tamareira-das-Canárias",
+
+  "block.caiocesarbiomes.canary_date_leaves": "Folhas de tamareira-das-canárias",
+  "block.caiocesarbiomes.canary_date_sapling": "Muda de tamareira-das-canárias",
+
   "block.caiocesarbiomes.sabal_leaves": "Folhas de palmeira-sabal",
   "block.caiocesarbiomes.sabal_log": "Tronco de palmeira-sabal",
   "block.caiocesarbiomes.sabal_sapling": "Muda de palmeira-sabal",
+
   "block.caiocesarbiomes.coconut_leaves": "Folhas de coqueiro",
   "block.caiocesarbiomes.coconut_log": "Tronco de coqueiro",
   "block.caiocesarbiomes.coconut_sapling": "Muda de coqueiro",
   "block.caiocesarbiomes.coconut_bunch": "Cacho de coco",
+  "block.caiocesarbiomes.coconut_inflorescence": "Inflorescência de coqueiro",
+
   "block.caiocesarbiomes.salt_block": "Bloco de sal",
   "block.caiocesarbiomes.butter_mixer": "Fazer de manteiga",
   "block.caiocesarbiomes.toaster": "Torradeira",
+
+  "block.caiocesarbiomes.aspen_log": "Tronco de álamo-tremedor",
+  "block.caiocesarbiomes.aspen_wood": "Madeira de álamo-tremedor",
   "block.caiocesarbiomes.aspen_leaves": "Folhas de álamo-tremedor",
   "block.caiocesarbiomes.aspen_sapling": "Muda de álamo-tremedor",
+  "block.caiocesarbiomes.aspen_fall_leaves": "Folhas de álamo-tremedor",
+  "block.caiocesarbiomes.aspen_branches": "Galhos de álamo-tremedor",
+
   "block.caiocesarbiomes.bald_cypress_log": "Tronco de cipreste-caduca",
   "block.caiocesarbiomes.bald_cypress_leaves": "Folhas de cipreste-caduca",
-  "block.caiocesarbiomes.bald_cypress_aerial_root_large": "Grande raiz aérea pantanosa",
-  "block.caiocesarbiomes.bald_cypress_aerial_root_small": "Pequena raiz aérea pantanosa",
+  "block.caiocesarbiomes.bald_cypress_fall_leaves": "Folhas de cipreste-caduca",
+  "block.caiocesarbiomes.bald_cypress_branches": "Galhos de cipreste-caduca",
+  "block.caiocesarbiomes.bald_cypress_aerial_root_large": "Raiz do pântano",
+  "block.caiocesarbiomes.bald_cypress_aerial_root_small": "Raiz do pântano",
   "block.caiocesarbiomes.bald_cypress_sapling": "Muda de cipreste-caduca",
+
   "block.caiocesarbiomes.bismarck_palm_log": "Tronco de palmeira-azul",
   "block.caiocesarbiomes.bismarck_palm_leaves": "Folhas de palmeira-azul",
   "block.caiocesarbiomes.bismarck_palm_sapling": "Muda de palmeira-azul",
+
   "block.caiocesarbiomes.blue_spruce_leaves": "Folhas de abeto-azul",
   "block.caiocesarbiomes.blue_spruce_sapling": "Muda de abeto-azul",
+
   "block.caiocesarbiomes.carob_log": "Tronco de alfarrobeira",
   "block.caiocesarbiomes.carob_leaves": "Folhas de alfarrobeira",
+  "block.caiocesarbiomes.carob_fruiting_leaves": "Folhas de alfarrobeira com frutos",
   "block.caiocesarbiomes.carob_sapling": "Muda de alfarrobeira",
-  "block.caiocesarbiomes.canary_pine_leaves": "Folhas de pinheiro-das-Canárias",
-  "block.caiocesarbiomes.canary_pine_log": "Tronco de pinheiro-das-Canárias",
-  "block.caiocesarbiomes.canary_pine_sapling": "Muda de pinheiro-das-Canárias",
+  "block.caiocesarbiomes.stripped_carob_log": "Tronco de alfarrobeira descascado",
+  "block.caiocesarbiomes.carob_wood": "Madeira de alfarrobeira",
+  "block.caiocesarbiomes.stripped_carob_wood": "Madeira de alfarrobeira descascada",
+  "block.caiocesarbiomes.carob_slab": "Laje de alfarrobeira",
+  "block.caiocesarbiomes.carob_stairs": "Escadas de alfarrobeira",
+  "block.caiocesarbiomes.carob_fence": "Cerca de alfarrobeira",
+  "block.caiocesarbiomes.carob_fence_gate": "Portão de alfarrobeira",
 
-
+  "block.caiocesarbiomes.canary_pine_leaves": "Folhas de pinheiro-das-canárias",
+  "block.caiocesarbiomes.canary_pine_log": "Tronco de pinheiro-das-canárias",
+  "block.caiocesarbiomes.canary_pine_wood": "Madeira de pinheiro-das-canárias",
+  "block.caiocesarbiomes.canary_pine_sapling": "Muda de pinheiro-das-canárias",
 
   "block.caiocesarbiomes.breadfruit_leaves": "Folhas de fruta-pão",
   "block.caiocesarbiomes.breadfruit_fruiting_leaves": "Folhas de fruta-pão com frutos",
   "block.caiocesarbiomes.breadfruit_sapling": "Muda de fruta-pão",
+
   "block.caiocesarbiomes.fremont_poplar_leaves": "Folhas de choupo-de-frémont",
-  "block.caiocesarbiomes.fremont_poplar_autumn_leaves": "Folhas de choupo-de-frémont",
+  "block.caiocesarbiomes.fremont_poplar_fall_leaves": "Folhas de choupo-de-frémont",
+  "block.caiocesarbiomes.fremont_poplar_branches": "Galhos de choupo-de-frémont",
   "block.caiocesarbiomes.fremont_poplar_sapling": "Muda de choupo-de-frémont",
+
   "block.caiocesarbiomes.chinese_red_pine_log": "Tronco de pinheiro-chinês",
   "block.caiocesarbiomes.chinese_red_pine_leaves": "Folhas de pinheiro-chinês",
   "block.caiocesarbiomes.chinese_red_pine_sapling": "Muda de pinheiro-chinês",
@@ -624,7 +656,7 @@
   "block.caiocesarbiomes.durian_sapling": "Muda de durião",
   "block.caiocesarbiomes.sycamore_fig_leaves": "Folhas de sicômoro",
   "block.caiocesarbiomes.sycamore_fig_sapling": "Muda de sicômoro",
-  "block.caiocesarbiomes.subalpine_fir_log": "Tronco de abeto",
+  "block.caiocesarbiomes.fir_log": "Tronco de abeto",
   "block.caiocesarbiomes.subalpine_fir_leaves": "Folhas de abeto sub-alpino",
   "block.caiocesarbiomes.subalpine_fir_sapling": "Muda de abeto sub-alpino",
   "block.caiocesarbiomes.white_fir_leaves": "Folhas de abeto-branco",
@@ -632,7 +664,6 @@
   "block.caiocesarbiomes.hawthorn_leaves": "Folhas de espinheiro-alvar",
   "block.caiocesarbiomes.hawthorn_flowering_leaves": "Folhas de espinheiro-alvar em flor",
   "block.caiocesarbiomes.hawthorn_fruiting_leaves": "Folhas de espinheiro-alvar com frutos",
-  "block.caiocesarbiomes.hawthorn_log": "Tronco de espinheiro-alvar",
   "block.caiocesarbiomes.hawthorn_sapling": "Muda de espinheiro-alvar",
   "block.caiocesarbiomes.hazelnut_leaves": "Folhas de aveleira",
   "block.caiocesarbiomes.hazelnut_flowering_leaves": "Folhas de aveleira em flor",
@@ -985,12 +1016,8 @@
 
   "item.caiocesarbiomes.starfruit_ice_cream": "Sorvete de carambola",
 
-  "block.caiocesarbiomes.aspen_fall_leaves": "Folhas de álamo-tremedor",
-  "block.caiocesarbiomes.aspen_branches": "Galhos de álamo-tremedor",
 
 
-  "block.caiocesarbiomes.fremont_poplar_branches": "Galhos de choupo-de-frémont",
-  "block.caiocesarbiomes.coconut_inflorescence": "Inflorescência do côco",
   "block.caiocesarbiomes.elderberry_fall_leaves": "Folhas de sabugueiro",
   "block.caiocesarbiomes.elderberry_branches": "Galhos de sabugueiro",
 
@@ -1310,19 +1337,9 @@
 
 
 
-  "block.caiocesarbiomes.stripped_yew_log": "Stripped Yew Log",
-  "block.caiocesarbiomes.aspen_log": "Aspen Log",
-  "block.caiocesarbiomes.aspen_wood": "Aspen Wood",
-  "block.caiocesarbiomes.bald_cypress_fall_leaves": "Bald Cypress Leaves",
-  "block.caiocesarbiomes.bald_cypress_branches": "Bald Cypress Branches",
-  "block.caiocesarbiomes.stripped_carob_log": "Stripped Carob Log",
-  "block.caiocesarbiomes.carob_wood": "Carob Wood",
-  "block.caiocesarbiomes.stripped_carob_wood": "Stripped Carob Wood",
-  "block.caiocesarbiomes.carob_slab": "Carob Slab",
-  "block.caiocesarbiomes.carob_stairs": "Carob Stairs",
-  "block.caiocesarbiomes.carob_fence": "Carob Fence",
-  "block.caiocesarbiomes.carob_fence_gate": "Carob Fence Gate",
-  "block.caiocesarbiomes.fir_log": "Fir Log",
+
+
+
   "block.caiocesarbiomes.lenga_red_leaves": "Lenga Beech Leaves",
   "block.caiocesarbiomes.lenga_orange_leaves": "Lenga Beech Leaves",
   "block.caiocesarbiomes.lenga_yellow_leaves": "Lenga Beech Leaves",

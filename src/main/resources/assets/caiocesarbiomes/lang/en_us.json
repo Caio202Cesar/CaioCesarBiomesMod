@@ -563,8 +563,8 @@
   "block.caiocesarbiomes.cooper_beech_branches": "Cooper Beech Branches",
   "block.caiocesarbiomes.cooper_beech_sapling": "Cooper Beech Sapling",
 
-  "block.caiocesarbiomes.western_hemlock_log": "Tsuga Log",
-  "block.caiocesarbiomes.western_hemlock_planks": "Tsuga Planks",
+  "block.caiocesarbiomes.hemlock_log": "Hemlock Log",
+  "block.caiocesarbiomes.hemlock_planks": "Hemlock Planks",
   "block.caiocesarbiomes.western_hemlock_leaves": "Western Hemlock Leaves",
   "block.caiocesarbiomes.western_hemlock_sapling": "Western Hemlock Sapling",
 
@@ -574,8 +574,10 @@
   "block.caiocesarbiomes.yew_leaves": "Yew Leaves",
   "block.caiocesarbiomes.yew_fruiting_leaves": "Yew Fruiting Leaves",
   "block.caiocesarbiomes.yew_sapling": "Yew Sapling",
+
   "block.caiocesarbiomes.norfolk_pine_leaves": "Norfolk Pine Leaves",
   "block.caiocesarbiomes.norfolk_pine_sapling": "Norfolk Pine Sapling",
+
   "block.caiocesarbiomes.red_oak_leaves": "Red Oak Leaves",
   "block.caiocesarbiomes.red_oak_sapling": "Red Oak Sapling",
 
@@ -590,6 +592,7 @@
 
   "block.caiocesarbiomes.japanese_pine_leaves": "Japanese Pine Leaves",
   "block.caiocesarbiomes.japanese_pine_log": "Japanese Pine Log",
+  "block.caiocesarbiomes.japanese_pine_wood": "Japanese Pine Wood",
   "block.caiocesarbiomes.japanese_pine_sapling": "Japanese Pine Sapling",
 
   "block.caiocesarbiomes.date_leaves": "Date Leaves",
@@ -646,10 +649,12 @@
   "block.caiocesarbiomes.carob_fence": "Carob Fence",
   "block.caiocesarbiomes.carob_fence_gate": "Carob Fence Gate",
   "block.caiocesarbiomes.carob_leaves": "Carob Leaves",
+  "block.caiocesarbiomes.carob_fruiting_leaves": "Carob Fruiting Leaves",
   "block.caiocesarbiomes.carob_sapling": "Carob Sapling",
 
   "block.caiocesarbiomes.canary_pine_leaves": "Canary Pine Leaves",
   "block.caiocesarbiomes.canary_pine_log": "Canary Pine Log",
+  "block.caiocesarbiomes.canary_pine_wood": "Canary Pine Wood",
   "block.caiocesarbiomes.canary_pine_sapling": "Canary Pine Sapling",
 
   "block.caiocesarbiomes.breadfruit_leaves": "Breadfruit Leaves",
@@ -657,7 +662,7 @@
   "block.caiocesarbiomes.breadfruit_sapling": "Breadfruit Sapling",
 
   "block.caiocesarbiomes.fremont_poplar_leaves": "Frémont's Cottonwood Leaves",
-  "block.caiocesarbiomes.fremont_poplar_autumn_leaves": "Frémont's Cottonwood Leaves",
+  "block.caiocesarbiomes.fremont_poplar_fall_leaves": "Frémont's Cottonwood Leaves",
   "block.caiocesarbiomes.fremont_poplar_sapling": "Frémont's Cottonwood Sapling",
   "block.caiocesarbiomes.fremont_poplar_branches": "Frémont's Cottonwood Branches",
 

@@ -320,6 +320,8 @@ public class CaioCesarBiomesMod
 
                     .put(ModWood.COAST_COTTONWOOD_LOG.get(), ModWood.STRIPPED_LIGHTWOOD_LOG.get())
                     .put(ModWood.COAST_COTTONWOOD_WOOD.get(), ModWood.STRIPPED_LIGHTWOOD_WOOD.get())
+                    .put(ModWood.ASPEN_LOG.get(), ModWood.STRIPPED_LIGHTWOOD_LOG.get())
+                    .put(ModWood.ASPEN_WOOD.get(), ModWood.STRIPPED_LIGHTWOOD_WOOD.get())
                     .put(ModWood.CORK_OAK_LOG.get(), ModWood.STRIPPED_CORK_OAK_LOG.get())
                     .put(ModWood.CORK_OAK_WOOD.get(), ModWood.STRIPPED_CORK_OAK_WOOD.get())
                     .put(ModWood.DATE_LOG.get(), ModWood.STRIPPED_PALM_LOG.get())
