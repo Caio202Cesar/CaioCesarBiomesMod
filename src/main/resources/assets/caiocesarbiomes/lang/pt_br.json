@@ -646,18 +646,22 @@
 
   "block.caiocesarbiomes.chinese_red_pine_log": "Tronco de pinheiro-chinês",
   "block.caiocesarbiomes.chinese_red_pine_wood": "Madeira de pinheiro-chinês",
-  "block.caiocesarbiomes.masson_pine_leaves": "Folhas de pinheiro-chinês",
-  "block.caiocesarbiomes.masson_pine_sapling": "Muda de pinheiro-chinês",
+  "block.caiocesarbiomes.masson_pine_leaves": "Folhas de pinheiro-de-masson",
+  "block.caiocesarbiomes.masson_pine_sapling": "Muda de pinheiro-de-masson",
 
   "block.caiocesarbiomes.douglas_fir_log": "Tronco de abeto-de-douglas",
   "block.caiocesarbiomes.douglas_fir_leaves": "Folhas de abeto-de-douglas",
   "block.caiocesarbiomes.douglas_fir_sapling": "Muda de abeto-de-douglas",
+  "block.caiocesarbiomes.douglas_fir_planks": "Tábuas de abeto-de-douglas",
+
   "block.caiocesarbiomes.durian_leaves": "Folhas de durião",
   "block.caiocesarbiomes.durian_flowering_leaves": "Folhas de durião em flor",
   "block.caiocesarbiomes.durian_fruiting_leaves": "Folhas de durião com frutos",
   "block.caiocesarbiomes.durian_sapling": "Muda de durião",
+
   "block.caiocesarbiomes.sycamore_fig_leaves": "Folhas de sicômoro",
   "block.caiocesarbiomes.sycamore_fig_sapling": "Muda de sicômoro",
+
   "block.caiocesarbiomes.fir_log": "Tronco de abeto",
   "block.caiocesarbiomes.subalpine_fir_leaves": "Folhas de abeto sub-alpino",
   "block.caiocesarbiomes.subalpine_fir_sapling": "Muda de abeto sub-alpino",
@@ -755,7 +759,6 @@
   "block.caiocesarbiomes.mango_planks": "Tábuas de mangueira",
   "block.caiocesarbiomes.marula_planks": "Tábuas de marula",
   "block.caiocesarbiomes.juniper_planks": "Tábuas de junípero",
-  "block.caiocesarbiomes.douglas_fir_planks": "Tábuas de abeto-de-douglas",
   "block.caiocesarbiomes.walnut_planks": "Tábuas de nogueira",
   "block.caiocesarbiomes.pecan_planks": "Tábuas de nogueira-pecã",
   "block.caiocesarbiomes.bald_cypress_planks": "Tábuas de cipreste-caduca",
