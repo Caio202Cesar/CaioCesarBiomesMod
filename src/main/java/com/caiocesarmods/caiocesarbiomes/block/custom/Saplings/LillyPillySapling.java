@@ -5,6 +5,7 @@ import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import net.minecraft.block.*;
+import net.minecraft.block.trees.BigTree;
 import net.minecraft.block.trees.Tree;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
@@ -233,15 +234,21 @@ public class LillyPillySapling extends SaplingBlock {
         return 60;
     }
 
-    private static class LillyPillyTree extends Tree {
+    private static class LillyPillyTree extends BigTree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
             if (random.nextInt(10) == 0) {
-                return TreeFeatures.BIG_LILLY_PILLY_TREE;
+                return TreeFeatures.LARGE_LILLY_PILLY_TREE;
             } else {
                 return TreeFeatures.LILLY_PILLY_TREE;
             }
+        }
+
+        @Nullable
+        @Override
+        protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getHugeTreeFeature(Random rand) {
+            return TreeFeatures.TALL_LILLY_PILLY_TREE;
         }
     }
 }

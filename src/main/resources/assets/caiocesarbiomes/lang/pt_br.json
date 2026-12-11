@@ -524,29 +524,35 @@
   "block.caiocesarbiomes.lightwood_wall_sign": "Placa de madeira clara",
   "block.caiocesarbiomes.lightwood_planks": "Tábuas de madeira clara",
 
-
-
-
-
-  "block.caiocesarbiomes.tropical_almond_leaves": "Folhas de amendoeira-da-praia",
   "block.caiocesarbiomes.tropical_almond_log": "Tronco de amendoeira-da-praia",
-  "block.caiocesarbiomes.tropical_almond_sapling": "Muda de amendoeira-da-praia",
   "block.caiocesarbiomes.tropical_almond_wood": "Madeira de amendoeira-da-praia",
+  "block.caiocesarbiomes.tropical_almond_leaves": "Folhas de amendoeira-da-praia",
+  "block.caiocesarbiomes.tropical_almond_fall_leaves": "Folhas de amendoeira-da-praia",
+  "block.caiocesarbiomes.tropical_almond_new_leaves": "Folhas de amendoeira-da-praia",
+  "block.caiocesarbiomes.tropical_almond_branches": "Galhos de amendoeira-da-praia",
+  "block.caiocesarbiomes.tropical_almond_sapling": "Muda de amendoeira-da-praia",
+
   "block.caiocesarbiomes.weeping_fig_leaves": "Folhas de figueira-benjamin",
   "block.caiocesarbiomes.weeping_fig_sapling": "Muda de figueira-benjamin",
+
   "block.caiocesarbiomes.beech_log": "Tronco de faia",
   "block.caiocesarbiomes.beech_planks": "Tábuas de faia",
   "block.caiocesarbiomes.cooper_beech_leaves": "Folhas de faia-púrpura",
+  "block.caiocesarbiomes.cooper_beech_fall_leaves": "Folhas de faia_púrpura",
+  "block.caiocesarbiomes.cooper_beech_branches": "Galhos de faia_púrpura",
   "block.caiocesarbiomes.cooper_beech_sapling": "Muda de faia-púrpura",
+
   "block.caiocesarbiomes.western_hemlock_log": "Tronco de tsuga",
   "block.caiocesarbiomes.western_hemlock_planks": "Tábuas de tsuga",
   "block.caiocesarbiomes.western_hemlock_leaves": "Folhas de tsuga ocidental",
   "block.caiocesarbiomes.western_hemlock_sapling": "Muda de tsuga ocidental",
+
   "block.caiocesarbiomes.yew_log": "Tronco de teixo",
   "block.caiocesarbiomes.yew_planks": "Tábua de teixo",
   "block.caiocesarbiomes.yew_leaves": "Folhas de teixo",
   "block.caiocesarbiomes.yew_fruiting_leaves": "Folhas de teixo com frutos",
   "block.caiocesarbiomes.yew_sapling": "Muda de teixo",
+
   "block.caiocesarbiomes.norfolk_pine_leaves": "Folhas de pinheiro-de-norfolk",
   "block.caiocesarbiomes.norfolk_pine_sapling": "Muda de pinheiro-de-norfolk",
   "block.caiocesarbiomes.red_oak_leaves": "Folhas de carvalho-vermelho",
@@ -1036,8 +1042,7 @@
 
   "block.caiocesarbiomes.aspen_fall_leaves": "Folhas de álamo-tremedor",
   "block.caiocesarbiomes.aspen_branches": "Galhos de álamo-tremedor",
-  "block.caiocesarbiomes.cooper_beech_fall_leaves": "Folhas de faia_púrpura",
-  "block.caiocesarbiomes.cooper_beech_branches": "Galhos de faia_púrpura",
+
 
   "block.caiocesarbiomes.fremont_poplar_branches": "Galhos de choupo-de-frémont",
   "block.caiocesarbiomes.coconut_inflorescence": "Inflorescência do côco",
@@ -1097,9 +1102,7 @@
 
   "block.caiocesarbiomes.sweet_chestnut_fall_leaves": "Folhas de castanheira-portuguesa",
   "block.caiocesarbiomes.sweet_chestnut_branches": "Galhos de castanheira-portuguesa",
-  "block.caiocesarbiomes.tropical_almond_fall_leaves": "Folhas de amendoeira-da-praia",
-  "block.caiocesarbiomes.tropical_almond_new_leaves": "Folhas de amendoeira-da-praia",
-  "block.caiocesarbiomes.tropical_almond_branches": "Galhos de amendoeira-da-praia",
+
   "block.caiocesarbiomes.walnut_fall_leaves": "Folhas de nogueira",
   "block.caiocesarbiomes.walnut_branches": "Galhos de nogueira",
 
