@@ -12,10 +12,10 @@ import net.minecraftforge.common.IForgeShearable;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class WhiteCrapeMyrtleWinterBranches extends LeavesBlock implements IForgeShearable {
+public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> nextStage;
 
-    public WhiteCrapeMyrtleWinterBranches(Properties properties, Supplier<Block> nextStage) {
+    public CrapeMyrtleBranches(Properties properties, Supplier<Block> nextStage) {
         super(properties);
         this.nextStage = nextStage;
     }

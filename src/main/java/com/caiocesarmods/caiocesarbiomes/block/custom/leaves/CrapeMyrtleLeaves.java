@@ -15,14 +15,14 @@ import net.minecraftforge.common.IForgeShearable;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class CrapeMyrtleSpringLeaves extends LeavesBlock implements IForgeShearable {
+public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> floweringStage;
     private final Supplier<Block> fallStage;
     private final Supplier<Block> dormantStage;
     private final Supplier<Block> frostDamage;
 
-    public CrapeMyrtleSpringLeaves(Properties properties, Supplier<Block> floweringStage, Supplier<Block> fallStage,
-                                   Supplier<Block> dormantStage, Supplier<Block> frostDamage) {
+    public CrapeMyrtleLeaves(Properties properties, Supplier<Block> floweringStage, Supplier<Block> fallStage,
+                             Supplier<Block> dormantStage, Supplier<Block> frostDamage) {
         super(properties);
         this.floweringStage = floweringStage;
         this.fallStage = fallStage;

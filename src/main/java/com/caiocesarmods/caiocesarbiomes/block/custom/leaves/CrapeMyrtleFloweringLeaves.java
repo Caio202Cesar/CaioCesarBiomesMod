@@ -13,8 +13,8 @@ import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
 
-public class WhiteCrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
-    public WhiteCrapeMyrtleLeaves(Properties properties) {
+public class CrapeMyrtleFloweringLeaves extends LeavesBlock implements IForgeShearable {
+    public CrapeMyrtleFloweringLeaves(Properties properties) {
         super(properties);
 
     }
