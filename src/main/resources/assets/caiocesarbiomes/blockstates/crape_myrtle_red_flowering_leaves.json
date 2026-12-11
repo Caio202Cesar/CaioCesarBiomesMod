@@ -1,0 +1,10 @@
+{
+  "variants":{
+    "":[
+      {"model": "caiocesarbiomes:block/crape_myrtle_red_flowering_leaves",
+        "weight": 5},
+      {"model": "caiocesarbiomes:block/crape_myrtle_leaves",
+        "weight": 2}
+    ]
+  }
+}

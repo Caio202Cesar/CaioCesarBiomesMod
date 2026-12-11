@@ -1,9 +1,7 @@
 {
   "variants":{
-    "":[
-      {"model": "caiocesarbiomes:block/crape_myrtle_purple_leaves",
-        "weight": 5},
-      {"model": "caiocesarbiomes:block/crape_myrtle_leaves",
-        "weight": 2}
-    ]
-  }}
+    "": {
+        "model": "caiocesarbiomes:block/crape_myrtle_leaves"
+      }
+  }
+}
