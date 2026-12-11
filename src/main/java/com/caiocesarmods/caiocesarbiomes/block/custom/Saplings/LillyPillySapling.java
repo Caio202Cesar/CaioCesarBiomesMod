@@ -237,7 +237,11 @@ public class LillyPillySapling extends SaplingBlock {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.LILLY_PILLY_TREE;
+            if (random.nextInt(10) == 0) {
+                return TreeFeatures.BIG_LILLY_PILLY_TREE;
+            } else {
+                return TreeFeatures.LILLY_PILLY_TREE;
+            }
         }
     }
 }

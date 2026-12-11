@@ -2389,6 +2389,13 @@ public class TreeFeatures {
                     new TwoLayerFeature(1, 0, 1)))
                     .setDecorators(ImmutableList.of(Features.Placements.BEES_005_PLACEMENT))
                     .setIgnoreVines().build()));
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BIG_LILLY_PILLY_TREE = register("big_lilly_pilly_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.MYRTACEAE_LOG),
+                    new SimpleBlockStateProvider(States.LILLY_PILLY_LEAVES),
+                    new MegaBlobFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 6),
+                    new ThinUmbrellaTrunkPlacer(5, 3, 4, 6, 4),
+                    new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> RUSTY_GUM_TREE = register("rusty_gum_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.RUSTY_GUM_LOG),

@@ -704,7 +704,7 @@ public class DefaultBiomeTreeFeatures {
                     CALLISTEMON_TREE1.withChance(0.2F), CALLISTEMON_TREE2.withChance(0.23F), BLACKWOOD_ACACIA_TREE.withChance(0.2F),
                     BLACKWOOD_ACACIA_FANCY_TREE.withChance(0.2F), RUSTY_GUM_TREE.withChance(0.24F)),
                     //COACHWOOD_TREE.withChance(0.23F)),
-                    LILLY_PILLY_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
+                    BIG_LILLY_PILLY_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(37, 0.4F, 5))));
 
     public static final ConfiguredFeature<?, ?> PLAINS_EUCALYPTUS_TREES = register("plains_eucalyptus_trees",
