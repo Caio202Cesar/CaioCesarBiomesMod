@@ -42,65 +42,8 @@ public class WhiteCrapeMyrtleSpringLeaves extends LeavesBlock implements IForgeS
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        //Pattern for tropical biomes' flowering
-        if (temp >= 0.9F) {
-            if ("SUMMER".equals(currentSeason) && random.nextInt(15) == 0) {
 
-                int distance = state.get(LeavesBlock.DISTANCE);
-                boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-                worldIn.setBlockState(pos, TreeBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get()
-                        .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-                return;
-
-            }
-
-            if ("SPRING".equals(currentSeason) && random.nextInt(45) == 0) {
-
-                int distance = state.get(LeavesBlock.DISTANCE);
-                boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                worldIn.setBlockState(pos, TreeBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get()
-                        .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-                return;
-
-            }
-
-            if ("FALL".equals(currentSeason) && random.nextInt(45) == 0) {
-
-                int distance = state.get(LeavesBlock.DISTANCE);
-                boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                worldIn.setBlockState(pos, TreeBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get()
-                        .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-                return;
-
-            }
-        }
-
-        //Pattern for tropical deciduous behavior
-        if (temp > 0.95F) {
-            if ("WINTER".equals(currentSeason) && random.nextInt(45) == 0) {
-                int distance = state.get(LeavesBlock.DISTANCE);
-                boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                worldIn.setBlockState(pos, TreeBlocks.WHITE_CRAPE_MYRTLE_BRANCHES.get()
-                        .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-                return;
-            }
-        }
-
-        //Pattern for zone 11 biomes
-        if (temp > 0.89F && temp < 0.95) {
-            if ("WINTER".equals(currentSeason) && random.nextInt(25) == 0) {
-                int distance = state.get(LeavesBlock.DISTANCE);
-                boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                worldIn.setBlockState(pos, TreeBlocks.WHITE_CRAPE_MYRTLE_FALL_LEAVES.get()
-                        .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-                return;
-            }
-        }
 
         // Pattern for subtropical biomes
         if (temp < 0.9F && temp > 0.79F) {
