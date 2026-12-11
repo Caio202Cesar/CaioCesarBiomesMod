@@ -490,13 +490,13 @@ public class TreeBlocks {
             () -> new FlowerPotBlock(TreeBlocks.CANARY_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
     //Chinese Pine
-    public static final RegistryObject<Block> CHINESE_RED_PINE_LEAVES = registerBlock("chinese_red_pine_leaves",
+    public static final RegistryObject<Block> MASSON_PINE_LEAVES = registerBlock("masson_pine_leaves",
             ModLeaves::new);
-    public static final RegistryObject<Block> CHINESE_RED_PINE_SAPLING = registerBlock("chinese_red_pine_sapling",
+    public static final RegistryObject<Block> MASSON_PINE_SAPLING = registerBlock("masson_pine_sapling",
             ChineseRedPineSapling::new);
     @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_CHINESE_RED_PINE_SAPLING = BLOCKS.register("potted_chinese_red_pine_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.CHINESE_RED_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+    public static final RegistryObject<Block> POTTED_MASSON_PINE_SAPLING = BLOCKS.register("potted_masson_pine_sapling",
+            () -> new FlowerPotBlock(TreeBlocks.MASSON_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
     //Pinyon
     public static final RegistryObject<Block> PINYON_LEAVES = registerBlock("pinyon_leaves",

@@ -1354,9 +1354,9 @@ public class TreeFeatures {
                     new TwoLayerFeature(1,0,2)).setIgnoreVines().build())));
 
     //Chinese red pine
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CHINESE_RED_PINE_TREE = register("chinese_pine_tree",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> MASSON_PINE_TREE = register("masson_pine_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CHINESE_RED_PINE_LOG),
-                    new SimpleBlockStateProvider(States.CHINESE_RED_PINE_LEAVES),
+                    new SimpleBlockStateProvider(States.MASSON_PINE_LEAVES),
                     new AcaciaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
                     new ForkyTrunkPlacer(5, 2, 2),
                     new TwoLayerFeature(1, 0, 2))).setIgnoreVines().build()));
@@ -2806,7 +2806,7 @@ public class TreeFeatures {
         protected static final BlockState BRUTIA_PINE_LEAVES = TreeBlocks.BRUTIA_PINE_LEAVES.get().getDefaultState();
 
         protected static final BlockState CHINESE_RED_PINE_LOG = ModWood.CHINESE_RED_PINE_LOG.get().getDefaultState();
-        protected static final BlockState CHINESE_RED_PINE_LEAVES = TreeBlocks.CHINESE_RED_PINE_LEAVES.get().getDefaultState();
+        protected static final BlockState MASSON_PINE_LEAVES = TreeBlocks.MASSON_PINE_LEAVES.get().getDefaultState();
 
 
         protected static final BlockState ELDERBERRY_LOG = ModWood.ELDERBERRY_LOG.get().getDefaultState();

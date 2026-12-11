@@ -645,8 +645,10 @@
   "block.caiocesarbiomes.fremont_poplar_sapling": "Muda de choupo-de-frémont",
 
   "block.caiocesarbiomes.chinese_red_pine_log": "Tronco de pinheiro-chinês",
-  "block.caiocesarbiomes.chinese_red_pine_leaves": "Folhas de pinheiro-chinês",
-  "block.caiocesarbiomes.chinese_red_pine_sapling": "Muda de pinheiro-chinês",
+  "block.caiocesarbiomes.chinese_red_pine_wood": "Madeira de pinheiro-chinês",
+  "block.caiocesarbiomes.masson_pine_leaves": "Folhas de pinheiro-chinês",
+  "block.caiocesarbiomes.masson_pine_sapling": "Muda de pinheiro-chinês",
+
   "block.caiocesarbiomes.douglas_fir_log": "Tronco de abeto-de-douglas",
   "block.caiocesarbiomes.douglas_fir_leaves": "Folhas de abeto-de-douglas",
   "block.caiocesarbiomes.douglas_fir_sapling": "Muda de abeto-de-douglas",

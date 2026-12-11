@@ -120,7 +120,7 @@ public class DefaultBiomeTreeFeatures {
 
     //Add formosan alder
     public static final ConfiguredFeature<?, ?> SUBTROPICAL_EXTREME_HILLS_VEGETATION = register("subtropical_extreme_hills_vegetation",
-            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(CHINESE_RED_PINE_TREE.withChance(0.8F),
+            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(MASSON_PINE_TREE.withChance(0.8F),
                     AVOCADO_TREE.withChance(0.08F), TEA_TREE.withChance(0.12F), CAMELLIA_TREE.withChance(0.14F)),
                     IVY_AVOCADO_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(8, 0.1F, 1))));

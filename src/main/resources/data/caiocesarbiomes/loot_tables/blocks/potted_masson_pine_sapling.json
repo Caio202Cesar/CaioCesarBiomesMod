@@ -26,11 +26,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "caiocesarbiomes:chinese_red_pine_sapling"
+          "name": "caiocesarbiomes:masson_pine_sapling"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "caiocesarbiomes:blocks/chinese_red_pine_sapling"
+  "random_sequence": "caiocesarbiomes:blocks/masson_pine_sapling"
 }

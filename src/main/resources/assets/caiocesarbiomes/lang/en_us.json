@@ -667,8 +667,9 @@
   "block.caiocesarbiomes.fremont_poplar_branches": "Frémont's Cottonwood Branches",
 
   "block.caiocesarbiomes.chinese_red_pine_log": "Chinese Red Pine Log",
-  "block.caiocesarbiomes.chinese_red_pine_leaves": "Masson's Pine Leaves",
-  "block.caiocesarbiomes.chinese_red_pine_sapling": "Masson's Pine Sapling",
+  "block.caiocesarbiomes.chinese_red_pine_wood": "Chinese Red Pine Wood",
+  "block.caiocesarbiomes.masson_pine_leaves": "Masson's Pine Leaves",
+  "block.caiocesarbiomes.masson_pine_sapling": "Masson's Pine Sapling",
 
   "block.caiocesarbiomes.douglas_fir_log": "Douglas-fir Log",
   "block.caiocesarbiomes.douglas_fir_leaves": "Douglas-fir Leaves",

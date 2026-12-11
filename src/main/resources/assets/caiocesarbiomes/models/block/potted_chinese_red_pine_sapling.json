@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/flower_pot_cross",
   "textures": {
-    "plant": "caiocesarbiomes:block/chinese_red_pine_sapling"
+    "plant": "caiocesarbiomes:block/masson_pine_sapling"
   }
 }

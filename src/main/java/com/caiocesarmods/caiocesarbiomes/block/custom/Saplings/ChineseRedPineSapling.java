@@ -36,8 +36,8 @@ public class ChineseRedPineSapling extends SaplingBlock {
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.CHINESE_RED_PINE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_CHINESE_RED_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(TreeBlocks.MASSON_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_MASSON_PINE_SAPLING.get(), RenderType.getCutout());
 
     }
 
@@ -128,7 +128,7 @@ public class ChineseRedPineSapling extends SaplingBlock {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.CHINESE_RED_PINE_TREE;
+            return TreeFeatures.MASSON_PINE_TREE;
         }
     }
 }
