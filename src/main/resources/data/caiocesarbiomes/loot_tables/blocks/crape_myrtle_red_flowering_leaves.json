@@ -35,7 +35,7 @@
                   ]
                 }
               ],
-              "name": "caiocesarbiomes:crape_myrtle_white_spring_leaves"
+              "name": "caiocesarbiomes:crape_myrtle_red_flowering_leaves"
             },
             {
               "type": "minecraft:item",
@@ -54,7 +54,7 @@
                   ]
                 }
               ],
-              "name": "caiocesarbiomes:crape_myrtle_white_sapling"
+              "name": "caiocesarbiomes:crape_myrtle_red_sapling"
             }
           ]
         }
