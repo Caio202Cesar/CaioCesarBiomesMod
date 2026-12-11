@@ -38,7 +38,8 @@ public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable 
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
 
-        if ("SPRING".equals(currentSeason) && nextStage != null && random.nextInt(25) == 0) {
+        if (nextStage != null) {
+            if ("SPRING".equals(currentSeason) && random.nextInt(25) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
@@ -47,31 +48,18 @@ public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable 
 
             worldIn.setBlockState(pos, newState, 2);
 
-        }
+        } if ("SUMMER".equals(currentSeason) || "FALL".equals(currentSeason)) {
+                if (random.nextInt(5) == 0) {
+                    int distance = state.get(LeavesBlock.DISTANCE);
+                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        if ("SUMMER".equals(currentSeason) && nextStage != null && random.nextInt(5) == 0) {
+                    BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-
-        }
-
-        if ("FALL".equals(currentSeason) && nextStage != null && random.nextInt(5) == 0) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
         }
     }
-
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
         return 90;

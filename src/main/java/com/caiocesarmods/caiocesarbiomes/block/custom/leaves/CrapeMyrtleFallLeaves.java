@@ -49,10 +49,8 @@ public class CrapeMyrtleFallLeaves extends LeavesBlock implements IForgeShearabl
 
                 worldIn.setBlockState(pos, newState, 2);
 
-            }
-
-            if (random.nextInt(2) == 0) {
-                if ("SPRING".equals(currentSeason) || "SUMMER".equals(currentSeason)) {
+            } if ("SPRING".equals(currentSeason) || "SUMMER".equals(currentSeason)) {
+                if (random.nextInt(2) == 0) {
 
                     int distance = state.get(LeavesBlock.DISTANCE);
                     boolean persistent = state.get(LeavesBlock.PERSISTENT);
