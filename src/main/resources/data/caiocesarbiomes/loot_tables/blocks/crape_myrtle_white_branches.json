@@ -11,36 +11,6 @@
               "type": "minecraft:item",
               "conditions": [
                 {
-                  "condition": "minecraft:alternative",
-                  "terms": [
-                    {
-                      "condition": "minecraft:match_tool",
-                      "predicate": {
-                        "item": "minecraft:shears"
-                      }
-                    },
-                    {
-                      "condition": "minecraft:match_tool",
-                      "predicate": {
-                        "enchantments": [
-                          {
-                            "enchantment": "minecraft:silk_touch",
-                            "levels": {
-                              "min": 1
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
-                }
-              ],
-              "name": "caiocesarbiomes:crape_myrtle_white_branches"
-            },
-            {
-              "type": "minecraft:item",
-              "conditions": [
-                {
                   "condition": "minecraft:survives_explosion"
                 },
                 {
@@ -70,10 +40,10 @@
               "condition": "minecraft:table_bonus",
               "enchantment": "minecraft:fortune",
               "chances": [
-                0.04,
-                0.042222223,
-                0.055,
-                0.053333335,
+                0.12,
+                0.122222223,
+                0.125,
+                0.133333335,
                 0.2
               ]
             }
@@ -82,8 +52,8 @@
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 1.0,
-                "max": 2.0,
+                "min": 2.0,
+                "max": 4.0,
                 "type": "minecraft:uniform"
               }
             },
