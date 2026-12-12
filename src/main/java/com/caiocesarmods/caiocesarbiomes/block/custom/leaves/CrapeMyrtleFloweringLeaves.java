@@ -16,15 +16,13 @@ import java.util.Random;
 import java.util.function.Supplier;
 
 public class CrapeMyrtleFloweringLeaves extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> fallStage;
-    private final Supplier<Block> dormantStage;
+    private final Supplier<Block> nonFloweringStage;
     private final Supplier<Block> frostDamage;
 
-    public CrapeMyrtleFloweringLeaves(Properties properties, Supplier<Block> fallStage,
-                                      Supplier<Block> dormantStage, Supplier<Block> frostDamage) {
+    public CrapeMyrtleFloweringLeaves(Properties properties, Supplier<Block> nonFloweringStage,
+                                      Supplier<Block> frostDamage) {
         super(properties);
-        this.fallStage = fallStage;
-        this.dormantStage = dormantStage;
+        this.nonFloweringStage = nonFloweringStage;
         this.frostDamage = frostDamage;
 
     }

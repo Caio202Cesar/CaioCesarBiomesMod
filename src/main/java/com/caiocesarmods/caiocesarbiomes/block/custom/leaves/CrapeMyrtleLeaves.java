@@ -31,6 +31,29 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
 
     }
 
+    public boolean isFloweringSeason (ServerWorld worldIn, BlockPos pos) {
+        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
+
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature(pos);
+
+        //Zone 11 to above
+        if (temp > 0.9F) {
+            return "SUMMER".equals(currentSeason) || "FALL".equals(currentSeason);
+        }
+        //Zone 10
+        else if (temp > 0.85F && temp < 0.89F) {
+           return "SUMMER".equals(currentSeason) || "EARLY_FALL".equals(currentPhase) || "MID_FALL".equals(currentPhase);
+        }
+        //Zone 9
+        else if (temp > 0.8F && temp < 0.84F) {
+            return "SUMMER".equals(currentSeason) || "EARLY_FALL".equals(currentPhase);
+        }
+        //zone 8 to bellow
+        return "SUMMER".equals(currentSeason);
+    }
+
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
