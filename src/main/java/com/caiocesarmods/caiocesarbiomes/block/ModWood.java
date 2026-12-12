@@ -974,9 +974,10 @@ public class ModWood {
     public static final RegistryObject<Block> MYRTACEAE_WOOD = registerBlock("myrtaceae_wood",
             ModLogs::new);
     public static final RegistryObject<Block> BOTTLEBRUSH_LOG = registerBlock("bottlebrush_log",
-            ModLogs::new); //Pohutukawa, callistemon, melaleuca
+            ModLogs::new); //Pohutukawa, callistemon, melaleuca (except for broad-leaf parperbark)
     public static final RegistryObject<Block> BOTTLEBRUSH_WOOD = registerBlock("bottlebrush_wood",
             ModLogs::new);
+    //Former "eucalyptus log", renamed to "parperbark log" to include also melaleuca/myrtaceae species, like broad-leaf parperbark.
     public static final RegistryObject<Block> EUCALYPTUS_LOG = registerBlock("eucalyptus_log",
             EucalyptusLog::new);
     public static final RegistryObject<Block> EUCALYPTUS_WOOD = registerBlock("eucalyptus_wood",
