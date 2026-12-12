@@ -44,7 +44,6 @@ public class ChileanBellflowerMagentaTrunkDecorator extends TreeDecorator {
                                Set<BlockPos> placed,
                                MutableBoundingBox boundingBox) {
 
-        // Chance for the ENTIRE tree to receive vines.
         if (rand.nextFloat() >= this.probability) {
             return;
         }
