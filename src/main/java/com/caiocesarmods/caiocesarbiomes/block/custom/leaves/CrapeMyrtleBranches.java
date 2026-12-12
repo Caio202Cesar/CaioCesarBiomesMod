@@ -6,6 +6,7 @@ import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
+import net.minecraft.world.biome.Biome;
 import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
@@ -38,7 +39,12 @@ public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable 
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
 
-        if (nextStage != null) {
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature(pos);
+
+        //Branches cannot be harvested as blocks (they drop stick and saplings only).
+        //Branches only regrow where there are no frosts to kill them.
+        if (nextStage != null && temp > 0.7) {
             if ("SPRING".equals(currentSeason) && random.nextInt(25) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
