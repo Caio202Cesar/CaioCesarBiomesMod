@@ -896,14 +896,14 @@ public class TreeFeatures {
 
     //Eucalyptus Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> EUCALYPTUS_TALL_TREE = register("eucalyptus_tall_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.EUCALYPTUS_LOG),
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.PAPERBARK_LOG),
                     new SimpleBlockStateProvider(States.EUCALYPTUS_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new StraightTrunkPlacer(5, 2, 6),
                     new TwoLayerFeature(1, 0, 1))).setIgnoreVines()
                     .setDecorators(ImmutableList.of(Features.Placements.BEES_002_PLACEMENT)).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> EUCALYPTUS_FANCY_TREE = register("eucalyptus_fancy_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.EUCALYPTUS_LOG),
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.PAPERBARK_LOG),
                     new SimpleBlockStateProvider(States.EUCALYPTUS_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
@@ -913,7 +913,7 @@ public class TreeFeatures {
     //Woollybutt
     /*
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> WOOLLYBUTT_TREE = register("woollybutt_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.EUCALYPTUS_LOG),
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.PAPERBARK_log),
                     new SimpleBlockStateProvider(TreeFeatures.States.WOOLLYBUTT_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new StraightTrunkPlacer(4, 2, 0),
@@ -921,7 +921,7 @@ public class TreeFeatures {
                     .setDecorators(ImmutableList.of(Features.Placements.BEES_002_PLACEMENT, ModFeatures.Placements.GLORIOSA_VINE_PLACEMENT))
                     .setIgnoreVines().build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> WOOLLYBUTT_FANCY_TREE = register("woollybutt_fancy_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.EUCALYPTUS_LOG),
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.PAPERBARK_log),
                     new SimpleBlockStateProvider(TreeFeatures.States.WOOLLYBUTT_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
@@ -2788,10 +2788,10 @@ public class TreeFeatures {
 
 
         protected static final BlockState CRAPE_MYRTLE_LOG = ModWood.CRAPE_MYRTLE_LOG.get().getDefaultState();
-        protected static final BlockState RED_CRAPE_MYRTLE_LEAVES = TreeBlocks.RED_CRAPE_MYRTLE_SPRING_LEAVES.get().getDefaultState();
-        protected static final BlockState PURPLE_CRAPE_MYRTLE_LEAVES = TreeBlocks.PURPLE_CRAPE_MYRTLE_SPRING_LEAVES.get().getDefaultState();
-        protected static final BlockState WHITE_CRAPE_MYRTLE_LEAVES = TreeBlocks.WHITE_CRAPE_MYRTLE_SPRING_LEAVES.get().getDefaultState();
-        protected static final BlockState PINK_CRAPE_MYRTLE_LEAVES = TreeBlocks.PINK_CRAPE_MYRTLE_SPRING_LEAVES.get().getDefaultState();
+        protected static final BlockState RED_CRAPE_MYRTLE_LEAVES = TreeBlocks.RED_CRAPE_MYRTLE_LEAVES.get().getDefaultState();
+        protected static final BlockState PURPLE_CRAPE_MYRTLE_LEAVES = TreeBlocks.PURPLE_CRAPE_MYRTLE_LEAVES.get().getDefaultState();
+        protected static final BlockState WHITE_CRAPE_MYRTLE_LEAVES = TreeBlocks.WHITE_CRAPE_MYRTLE_LEAVES.get().getDefaultState();
+        protected static final BlockState PINK_CRAPE_MYRTLE_LEAVES = TreeBlocks.PINK_CRAPE_MYRTLE_LEAVES.get().getDefaultState();
 
         protected static final BlockState POMEGRANATE_LOG = ModWood.POMEGRANATE_LOG.get().getDefaultState();
         protected static final BlockState POMEGRANATE_LEAVES = TreeBlocks.POMEGRANATE_LEAVES.get().getDefaultState();
@@ -2861,7 +2861,7 @@ public class TreeFeatures {
         protected static final BlockState TAMARIND_LOG = ModWood.TAMARIND_LOG.get().getDefaultState();
         protected static final BlockState TAMARIND_LEAVES = TreeBlocks.TAMARIND_LEAVES.get().getDefaultState();
 
-        protected static final BlockState EUCALYPTUS_LOG = ModWood.EUCALYPTUS_LOG.get().getDefaultState();
+        protected static final BlockState PAPERBARK_LOG = ModWood.PAPERBARK_LOG.get().getDefaultState();
         protected static final BlockState EUCALYPTUS_LEAVES = TreeBlocks.EUCALYPTUS_LEAVES.get().getDefaultState();
         protected static final BlockState RUSTY_GUM_LOG = ModWood.RUSTY_GUM_LOG.get().getDefaultState();
         protected static final BlockState RUSTY_GUM_LEAVES = TreeBlocks.RUSTY_GUM_LEAVES.get().getDefaultState();

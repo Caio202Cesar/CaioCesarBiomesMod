@@ -244,8 +244,8 @@ public class CaioCesarBiomesMod
                     .put(ModWood.BAYBERRY_LOG.get(), ModWood.STRIPPED_LIGHTWOOD_LOG.get())
                     .put(ModWood.BAYBERRY_WOOD.get(), ModWood.STRIPPED_LIGHTWOOD_WOOD.get())
 
-                    .put(ModWood.EUCALYPTUS_LOG.get(), ModWood.STRIPPED_MYRTACEAE_LOG.get())
-                    .put(ModWood.EUCALYPTUS_WOOD.get(), ModWood.STRIPPED_MYRTACEAE_WOOD.get())
+                    .put(ModWood.PAPERBARK_LOG.get(), ModWood.STRIPPED_MYRTACEAE_LOG.get())
+                    .put(ModWood.PAPERBARK_WOOD.get(), ModWood.STRIPPED_MYRTACEAE_WOOD.get())
                     .put(ModWood.RAINBOW_EUCALYPTUS_LOG.get(), ModWood.STRIPPED_MYRTACEAE_LOG.get())
                     .put(ModWood.RAINBOW_EUCALYPTUS_WOOD.get(), ModWood.STRIPPED_MYRTACEAE_WOOD.get())
                     .put(ModWood.RUSTY_GUM_LOG.get(), ModWood.STRIPPED_MYRTACEAE_LOG.get())
