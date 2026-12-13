@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -11,10 +12,19 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
+import java.util.function.Supplier;
 
 public class AppleBlossom extends LeavesBlock implements IForgeShearable {
-    public AppleBlossom(Properties properties) {
+    private final Supplier<Block> fruitingStage;
+    private final Supplier<Block> fallStage;
+    private final Supplier<Block> frostDamage;
+
+    public AppleBlossom(Properties properties, Supplier<Block> floweringStage, Supplier<Block> fallStage,
+                        Supplier<Block> frostDamage) {
         super(properties);
+        this.fruitingStage = floweringStage;
+        this.fallStage = fallStage;
+        this.frostDamage = frostDamage;
 
     }
 
@@ -34,6 +44,10 @@ public class AppleBlossom extends LeavesBlock implements IForgeShearable {
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
         String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
+
+        if (fruitingStage !=null &&) {
+
+        }
 
         if ("LATE_SPRING".equals(currentPhase) && random.nextInt(35) == 0) {
             int distance = state.get(LeavesBlock.DISTANCE);
