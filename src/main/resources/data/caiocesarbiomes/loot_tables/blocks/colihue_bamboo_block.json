@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "caiocesarbiomes:chusquea_bamboo",
+          "name": "caiocesarbiomes:colihue_bamboo",
           "functions": [
             {
               "function": "minecraft:set_count",

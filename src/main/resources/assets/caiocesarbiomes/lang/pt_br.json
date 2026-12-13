@@ -138,6 +138,8 @@
   "block.caiocesarbiomes.camellia_leaves": "Folhas de camélia",
   "block.caiocesarbiomes.camellia_sapling": "Muda de camélia",
 
+  "block.caiocesarbiomes.colun_sand": "Colún Beach Sand",
+
   "block.caiocesarbiomes.tea_log": "Tronco de chá",
   "block.caiocesarbiomes.tea_wood": "Madeira de chá",
   "block.caiocesarbiomes.tea_leaves": "Folhas de chá",
@@ -1302,7 +1304,9 @@
   "block.caiocesarbiomes.baobab_flower": "Flor de baobá",
   "block.caiocesarbiomes.baobab_fruit": "Fruto de baobá",
   "block.caiocesarbiomes.baobab_sapling": "Muda de baobá",
+
   "item.caiocesarbiomes.baobab_fruit_item": "Fruto de baobá",
+  "item.caiocesarbiomes.colihue_bamboo": "Fruto de baobá",
 
 
   "biome.caiocesarbiomes.tropical_island": "Ilha Tropical",
@@ -1319,7 +1323,8 @@
   "block.caiocesarbiomes.patagonian_cypress_leaves": "Patagonian Cypress Leaves",
   "block.caiocesarbiomes.patagonian_cypress_sapling": "Patagonian Cypress Sapling",
 
-  "biome.caiocesarbiomes.aspen_forest": "Aspen Forest",
+  "biome.caiocesarbiomes.aspen_forest": "Floresta de álamos-tremedores",
+
   "biome.caiocesarbiomes.bamboo_subtropical_extreme_hills": "Bamboo Subtropical Extreme Hills",
   "biome.caiocesarbiomes.eucalyptus_plains_beach": "Eucalyptus Plains Beach",
   "biome.caiocesarbiomes.eucalyptus_plains_river": "Eucalyptus Plains River",
@@ -1365,10 +1370,11 @@
 
   "block.caiocesarbiomes.willow_wood": "Willow Wood",
 
-  "block.caiocesarbiomes.limestone": "Limestone",
-  "block.caiocesarbiomes.lime_cobblestone": "Lime cobblestone",
-  "block.caiocesarbiomes.limestone_bricks": "Limestone Bricks",
+  "block.caiocesarbiomes.limestone": "Calcário",
+  "block.caiocesarbiomes.lime_cobblestone": "Pedregulho de calcário",
+  "block.caiocesarbiomes.limestone_bricks": "Tijolo de calcário",
   "block.caiocesarbiomes.smooth_limestone": "Smooth Limestone",
+
   "block.caiocesarbiomes.chiseled_limestone_bricks": "Chiseled Limestone Bricks",
   "item.caiocesarbiomes.magellan_barberry": "Magellan Barberry",
   "item.caiocesarbiomes.chilean_guava": "Chilean Guava",

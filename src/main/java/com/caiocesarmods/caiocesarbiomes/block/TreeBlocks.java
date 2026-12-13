@@ -2377,10 +2377,10 @@ public class TreeBlocks {
             ChampakSapling::new);
 
     //Chilean forests
-    public static final RegistryObject<Block> CHUSQUEA_BAMBOO_LEAVES = registerBlock("chusquea_bamboo_leaves",
+    public static final RegistryObject<Block> COLIHUE_BAMBOO_LEAVES = registerBlock("colihue_bamboo_leaves",
             ModLeaves::new);
-    public static final RegistryObject<Block> CHUSQUEA_BAMBOO_SAPLING = registerBlock("chusquea_bamboo_sapling",
-            ChusqueaBambooSapling::new);
+    public static final RegistryObject<Block> COLIHUE_BAMBOO_SAPLING = registerBlock("colihue_bamboo_sapling",
+            ColihueBambooSapling::new);
 
 
     //Jungle

@@ -209,7 +209,7 @@ public class CaiocesarbiomesModBlocks$BlocksClientSideHandler {
         WeepingWillowSapling.registerRenderLayer();
         BaobabSapling.registerRenderLayer();
         PatagonianCypressSapling.registerRenderLayer();
-        ChusqueaBambooSapling.registerRenderLayer();
+        ColihueBambooSapling.registerRenderLayer();
         CoihueSapling.registerRenderLayer();
         RedLengaSapling.registerRenderLayer();
         OrangeLengaSapling.registerRenderLayer();

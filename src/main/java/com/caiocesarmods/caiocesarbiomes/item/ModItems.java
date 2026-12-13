@@ -703,7 +703,7 @@ public class ModItems {
             () -> new Item(new Item.Properties().group(ModItemGroup.CCB_GROUP)));
     public static final RegistryObject<Item> MALABAR_SILK_FLOSS = ITEMS.register("malabar_silk_cotton",
             () -> new Item(new Item.Properties().group(ModItemGroup.CCB_GROUP)));
-    public static final RegistryObject<Item> CHUSQUEA_BAMBOO = ITEMS.register("chusquea_bamboo",
+    public static final RegistryObject<Item> COLIHUE_BAMBOO = ITEMS.register("colihue_bamboo",
             () -> new Item(new Item.Properties().group(ModItemGroup.CCB_GROUP)));
     public static final RegistryObject<Item> FICUS_LATEX = ITEMS.register("ficus_latex",
             () -> new Item(new Item.Properties().group(ModItemGroup.CCB_GROUP)));

@@ -762,7 +762,7 @@ public class ModWood {
 
 
 
-    public static final RegistryObject<Block> CHUSQUEA_BAMBOO_BLOCK = registerBlock("chusquea_bamboo_block",
+    public static final RegistryObject<Block> COLIHUE_BAMBOO_BLOCK = registerBlock("colihue_bamboo_block",
             ModLogs::new);
 
 

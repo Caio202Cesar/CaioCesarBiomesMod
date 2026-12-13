@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "caiocesarbiomes:block/colihue_bamboo_sapling",
+    "particle": "caiocesarbiomes:block/colihue_bamboo_sapling"
+  }
+}

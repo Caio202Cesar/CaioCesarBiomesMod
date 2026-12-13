@@ -2144,9 +2144,9 @@ public class TreeFeatures {
                     new TwoLayerFeature(1, 1, 2)))
                     .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build()));
 
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CHUSQUEA_BAMBOO = register("chusquea_bamboo",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.CHUSQUEA_BAMBOO_LOG),
-                    new SimpleBlockStateProvider(States.CHUSQUEA_BAMBOO_LEAVES),
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COLIHUE_BAMBOO = register("colihue_bamboo",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.COLIHUE_BAMBOO_LOG),
+                    new SimpleBlockStateProvider(States.COLIHUE_BAMBOO_LEAVES),
                     new DarkOakFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
                     new DarkOakTrunkPlacer(3, 1, 1),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
@@ -2574,8 +2574,8 @@ public class TreeFeatures {
         protected static final BlockState SUGAR_APPLE_LEAVES = TreeBlocks.SUGAR_APPLE_LEAVES.get().getDefaultState();
         //protected static final BlockState PAWPAW_LEAVES = TreeBlocks.PAWPAW_LEAVES.get().getDefaultState();
 
-        protected static final BlockState CHUSQUEA_BAMBOO_LOG = ModWood.CHUSQUEA_BAMBOO_BLOCK.get().getDefaultState();
-        protected static final BlockState CHUSQUEA_BAMBOO_LEAVES = TreeBlocks.CHUSQUEA_BAMBOO_LEAVES.get().getDefaultState();
+        protected static final BlockState COLIHUE_BAMBOO_LOG = ModWood.COLIHUE_BAMBOO_BLOCK.get().getDefaultState();
+        protected static final BlockState COLIHUE_BAMBOO_LEAVES = TreeBlocks.COLIHUE_BAMBOO_LEAVES.get().getDefaultState();
 
         protected static final BlockState PATAGONIAN_CYPRESS_LOG = ModWood.PATAGONIAN_CYPRESS_LOG.get().getDefaultState();
         protected static final BlockState PATAGONIAN_CYPRESS_LEAVES = TreeBlocks.PATAGONIAN_CYPRESS_LEAVES.get().getDefaultState();

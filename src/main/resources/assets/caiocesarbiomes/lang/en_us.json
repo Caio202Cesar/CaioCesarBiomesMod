@@ -138,6 +138,8 @@
   "block.caiocesarbiomes.camellia_leaves": "Camellia Leaves",
   "block.caiocesarbiomes.camellia_sapling": "Camellia Sapling",
 
+  "block.caiocesarbiomes.colun_sand": "Areia da praia de Colún",
+
   "block.caiocesarbiomes.tea_log": "Tea Log",
   "block.caiocesarbiomes.tea_wood": "Tea Wood",
   "block.caiocesarbiomes.tea_leaves": "Tea Leaves",
@@ -1302,6 +1304,8 @@
   "item.caiocesarbiomes.california_laurel_fruit": "California Laurel Fruit",
   "item.caiocesarbiomes.california_laurel_nut": "California Laurel Nut",
   "item.caiocesarbiomes.california_laurel_roasted_nut": "California Laurel Roasted Nut",
+
+  "item.caiocesarbiomes.colihue_bamboo": "Fruto de baobá",
 
   "item.caiocesarbiomes.wood_poisoned_sword": "Wooden Poisoned Sword",
   "item.caiocesarbiomes.stone_poisoned_sword": "Stone Poisoned Sword",
