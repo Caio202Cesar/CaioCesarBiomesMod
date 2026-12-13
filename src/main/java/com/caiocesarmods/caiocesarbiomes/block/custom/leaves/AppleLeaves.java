@@ -15,17 +15,14 @@ import java.util.Random;
 import java.util.function.Supplier;
 
 public class AppleLeaves extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> fruitingStage;
     private final Supplier<Block> fallStage;
     private final Supplier<Block> frostDamage;
 
     public AppleLeaves(Properties properties,
-                       Supplier<Block> fruitingStage,
                        Supplier<Block> fallStage,
                        Supplier<Block> frostDamage) {
 
         super(properties);
-        this.fruitingStage = fruitingStage;
         this.fallStage = fallStage;
         this.frostDamage = frostDamage;
     }
@@ -45,17 +42,6 @@ public class AppleLeaves extends LeavesBlock implements IForgeShearable {
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
-
-        if ("SUMMER".equals(currentSeason) && fruitingStage != null && random.nextInt(2) == 0) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = fruitingStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-
-        }
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
