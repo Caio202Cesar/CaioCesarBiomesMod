@@ -1305,7 +1305,9 @@
   "item.caiocesarbiomes.california_laurel_nut": "California Laurel Nut",
   "item.caiocesarbiomes.california_laurel_roasted_nut": "California Laurel Roasted Nut",
 
-  "item.caiocesarbiomes.colihue_bamboo": "Fruto de baobá",
+  "item.caiocesarbiomes.colihue_bamboo": "Colihue Stick",
+  "item.caiocesarbiomes.ficus_latex": "Ficus Latex",
+  "item.caiocesarbiomes.sticky_latex": "Sticky Latex",
 
   "item.caiocesarbiomes.wood_poisoned_sword": "Wooden Poisoned Sword",
   "item.caiocesarbiomes.stone_poisoned_sword": "Stone Poisoned Sword",
@@ -1394,7 +1396,7 @@
 
   "itemGroup.CaioCesarBiomesTab": "Caio Cesar Biomes: Miscellaneous",
   "itemGroup.CaioCesarBiomes:Culinary": "Caio Cesar Biomes: Culinary",
-  "itemGroup.CaioCesarBiomes:Crops": "Caio Cesar Biomes: Crops",
+  "itemGroup.CaioCesarBiomes:PlantBased": "Caio Cesar Biomes: Plant-Based",
   "itemGroup.CaioCesarBiomes:Plants": "Caio Cesar Biomes: Plants",
   "itemGroup.CaioCesarBiomes:Trees": "Caio Cesar Biomes: Trees",
   "itemGroup.CaioCesarBiomes:Wood": "Caio Cesar Biomes: Wood",

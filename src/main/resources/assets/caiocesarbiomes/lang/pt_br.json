@@ -1014,7 +1014,7 @@
 
   "itemGroup.CaioCesarBiomesTab": "Caio Cesar Biomes: variedades",
   "itemGroup.CaioCesarBiomes:Culinary": "Caio Cesar Biomes: culinária",
-  "itemGroup.CaioCesarBiomes:Crops": "Caio Cesar Biomes: colheita",
+  "itemGroup.CaioCesarBiomes:PlantBased": "Caio Cesar Biomes: origem vegetal",
   "itemGroup.CaioCesarBiomes:Plants": "Caio Cesar Biomes: plantas",
   "itemGroup.CaioCesarBiomes:Trees": "Caio Cesar Biomes: àrvores",
   "itemGroup.CaioCesarBiomes:Wood": "Caio Cesar Biomes: madeira",
@@ -1306,8 +1306,9 @@
   "block.caiocesarbiomes.baobab_sapling": "Muda de baobá",
 
   "item.caiocesarbiomes.baobab_fruit_item": "Fruto de baobá",
-  "item.caiocesarbiomes.colihue_bamboo": "Fruto de baobá",
-
+  "item.caiocesarbiomes.colihue_bamboo": "Vara de bambu-colihue",
+  "item.caiocesarbiomes.ficus_latex": "Latex de figueira",
+  "item.caiocesarbiomes.sticky_latex": "Latex pegajoso",
 
   "biome.caiocesarbiomes.tropical_island": "Ilha Tropical",
 
@@ -1373,7 +1374,7 @@
   "block.caiocesarbiomes.limestone": "Calcário",
   "block.caiocesarbiomes.lime_cobblestone": "Pedregulho de calcário",
   "block.caiocesarbiomes.limestone_bricks": "Tijolo de calcário",
-  "block.caiocesarbiomes.smooth_limestone": "Smooth Limestone",
+  "block.caiocesarbiomes.smooth_limestone": "Calcário liso",
 
   "block.caiocesarbiomes.chiseled_limestone_bricks": "Chiseled Limestone Bricks",
   "item.caiocesarbiomes.magellan_barberry": "Magellan Barberry",

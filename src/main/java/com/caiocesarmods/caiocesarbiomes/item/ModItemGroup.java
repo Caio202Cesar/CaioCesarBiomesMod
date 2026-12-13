@@ -27,7 +27,7 @@ public class ModItemGroup {
 
     };
 
-    public static final ItemGroup CROPS = new ItemGroup("CaioCesarBiomes:Crops")
+    public static final ItemGroup PLANT_BASED = new ItemGroup("CaioCesarBiomes:PlantBased")
     {
         @Override
         public ItemStack createIcon() {
