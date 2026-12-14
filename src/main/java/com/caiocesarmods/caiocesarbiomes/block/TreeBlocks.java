@@ -610,9 +610,9 @@ public class TreeBlocks {
     public static final RegistryObject<Block> RED_CRABAPPLE_BLOSSOM = registerBlock("crabapple_red_blossom",
             () -> new AppleBlossom(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.RED_CRABAPPLE_FRUITING_LEAVES::get,
-                    TreeBlocks.RED_CRABAPPLE_BRANCHES::get,
-                    TreeBlocks.RED_CRABAPPLE_BRANCHES::get));
+                    TreeBlocks.RED_CRABAPPLE_FRUITING_LEAVES,
+                    TreeBlocks.RED_CRABAPPLE_BRANCHES,
+                    TreeBlocks.RED_CRABAPPLE_BRANCHES));
     public static final RegistryObject<Block> RED_CRABAPPLE_FRUITING_LEAVES = registerBlock("crabapple_red_fruiting_leaves",
             () -> new CropLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), FruitSeason.APPLE, TreeBlocks.RED_CRABAPPLE_LEAVES,
@@ -637,9 +637,9 @@ public class TreeBlocks {
     public static final RegistryObject<Block> WHITE_CRABAPPLE_BLOSSOM = registerBlock("crabapple_white_blossom",
             () -> new AppleBlossom(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.WHITE_CRABAPPLE_FRUITING_LEAVES::get,
-                    TreeBlocks.WHITE_CRABAPPLE_BRANCHES::get,
-                    TreeBlocks.WHITE_CRABAPPLE_BRANCHES::get));
+                    TreeBlocks.WHITE_CRABAPPLE_FRUITING_LEAVES,
+                    TreeBlocks.WHITE_CRABAPPLE_BRANCHES,
+                    TreeBlocks.WHITE_CRABAPPLE_BRANCHES));
     public static final RegistryObject<Block> WHITE_CRABAPPLE_FRUITING_LEAVES = registerBlock("crabapple_white_fruiting_leaves",
             () -> new CropLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), FruitSeason.APPLE, TreeBlocks.WHITE_CRABAPPLE_LEAVES,
@@ -664,9 +664,9 @@ public class TreeBlocks {
     public static final RegistryObject<Block> APPLE_BLOSSOM = registerBlock("apple_blossom",
             () -> new AppleBlossom(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.APPLE_FRUITING_LEAVES::get,
-                    TreeBlocks.APPLE_BRANCHES::get,
-                    TreeBlocks.APPLE_BRANCHES::get));
+                    TreeBlocks.APPLE_FRUITING_LEAVES,
+                    TreeBlocks.APPLE_BRANCHES,
+                    TreeBlocks.APPLE_BRANCHES));
     public static final RegistryObject<Block> APPLE_FRUITING_LEAVES = registerBlock("apple_fruiting_leaves",
             () -> new CropLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), FruitSeason.APPLE, TreeBlocks.APPLE_LEAVES, () -> Items.APPLE));
