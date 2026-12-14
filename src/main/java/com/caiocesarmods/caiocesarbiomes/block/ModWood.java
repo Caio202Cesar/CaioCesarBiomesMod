@@ -366,9 +366,9 @@ public class ModWood {
             () -> new FenceGateBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
                     .hardnessAndResistance(3f)));
     public static final RegistryObject<Block> LIGHTWOOD_SIGN = BLOCKS.register("lightwood_sign",
-            () -> new ModStandingSignBlock(AbstractBlock.Properties.create(Material.IRON), ModWoodTypes.LIGHTWOOD));
+            () -> new ModStandingSignBlock(AbstractBlock.Properties.create(Material.WOOD), ModWoodTypes.LIGHTWOOD));
     public static final RegistryObject<Block> LIGHTWOOD_WALL_SIGN = BLOCKS.register("lightwood_wall_sign",
-            () -> new ModWallSignBlock(AbstractBlock.Properties.create(Material.IRON), ModWoodTypes.LIGHTWOOD));
+            () -> new ModWallSignBlock(AbstractBlock.Properties.create(Material.WOOD), ModWoodTypes.LIGHTWOOD));
 
     /// Strawberry Tree
     public static final RegistryObject<Block> STRAWBERRY_TREE_LOG = registerBlock("strawberry_tree_log",
