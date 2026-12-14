@@ -23,6 +23,9 @@ import net.minecraft.block.material.MaterialColor;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.Items;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.biome.Biome;
+import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.ToolType;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.RegistryObject;
@@ -219,8 +222,12 @@ public class TreeBlocks {
                     TreeBlocks.POHUTUKAWA_FLOWERING_LEAVES, ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     public static final RegistryObject<Block> POHUTUKAWA_FLOWERING_LEAVES = registerBlock("pohutukawa_flowering_leaves",
             () -> new BuddingLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.POHUTUKAWA_LEAVES, (world, pos) -> {
-                        int zone = HardinessZones.getZone(world, pos); return zone <= 11;}));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.POHUTUKAWA_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) <= 11,
+                    (world, pos) -> HardinessZones.getZone(world, pos) <= 7
+            ));
     public static final RegistryObject<Block> POHUTUKAWA_BEARD = registerBlock("pohutukawa_beard",
             () -> new PohutukawaBeardBlock(AbstractBlock.Properties.create(Material.PLANTS, MaterialColor.BROWN)
                     .tickRandomly().hardnessAndResistance(0.4F).notSolid().sound(SoundType.VINE)));
@@ -443,7 +450,11 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MACHILLUS_FLOWERING_LEAVES));
     public static final RegistryObject<Block> MACHILLUS_FLOWERING_LEAVES = registerBlock("machillus_flowering_leaves",
             () -> new BuddingLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MACHILLUS_LEAVES, null));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MACHILLUS_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) <= 11,
+                    (world, pos) -> HardinessZones.getZone(world, pos) <= 7
+            ));
     public static final RegistryObject<Block> MACHILLUS_SAPLING = registerBlock("machillus_sapling",
             MachillusSapling::new);
     //Cinnamon
@@ -583,9 +594,9 @@ public class TreeBlocks {
     public static final RegistryObject<Block> PINK_CRABAPPLE_BLOSSOM = registerBlock("crabapple_pink_blossom",
             () -> new AppleBlossom(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PINK_CRABAPPLE_FRUITING_LEAVES::get,
-                    TreeBlocks.PINK_CRABAPPLE_BRANCHES::get,
-                    TreeBlocks.PINK_CRABAPPLE_BRANCHES::get));
+                    TreeBlocks.PINK_CRABAPPLE_FRUITING_LEAVES,
+                    TreeBlocks.PINK_CRABAPPLE_BRANCHES,
+                    TreeBlocks.PINK_CRABAPPLE_BRANCHES));
     public static final RegistryObject<Block> PINK_CRABAPPLE_FRUITING_LEAVES = registerBlock("crabapple_pink_fruiting_leaves",
             () -> new CropLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), FruitSeason.APPLE, TreeBlocks.PINK_CRABAPPLE_LEAVES,
