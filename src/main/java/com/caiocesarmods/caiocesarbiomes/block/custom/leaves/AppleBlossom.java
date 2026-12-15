@@ -46,8 +46,10 @@ public class AppleBlossom extends LeavesBlock implements IForgeShearable {
         String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         if (fruitingStage !=null) {
-
-
+            //Pattern for tropical climates (non-fruiting)
+            //Pattern for subtropical climates (=early bloom and fruiting - zones 9 and 10)
+            //Pattern for temperate climates (zones 8 and 7)
+            //Pattern for continental climates (zones 4 and 6)
 
         if ("LATE_SPRING".equals(currentPhase) && random.nextInt(35) == 0) {
             int distance = state.get(LeavesBlock.DISTANCE);

@@ -1,5 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
@@ -51,23 +53,33 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        //Pattern for tropical zones (irregular flowering)
+        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
+
+        if (pattern == null) {
+            return;
+        }
+
+        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
+        float dryness = 1.0F - rainChance;
+
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
+        //Pattern for tropical zones (flowering year around, only going dormant when it is dry enough)
         if (temp > 0.9F) {
-            if ("SUMMER".equals(currentSeason) || "FALL".equals(currentSeason)) {
-                if (floweringStage != null && random.nextInt(15) == 0) {
+            //Drought Response
+            if (dormantStage != null && dryness > 0.85F && random.nextFloat() < dryness) {
 
-                    int distance = state.get(LeavesBlock.DISTANCE);
-                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
+                BlockState newState = dormantStage.get().getDefaultState()
+                        .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
-                    BlockState newState = floweringStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                worldIn.setBlockState(pos, newState, 2);
+            }
 
-                    worldIn.setBlockState(pos, newState, 2);
-                }
-            } else if ("WINTER".equals(currentSeason) && dormantStage != null && random.nextInt(15) == 0) {
-                int distance = state.get(LeavesBlock.DISTANCE);
-                boolean persistent = state.get(LeavesBlock.PERSISTENT);
+            else if (floweringStage != null && random.nextInt(15) == 0) {
 
-                BlockState newState = dormantStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                BlockState newState = floweringStage.get().getDefaultState()
+                        .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                 worldIn.setBlockState(pos, newState, 2);
             }
@@ -78,20 +90,17 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
             if ("SUMMER".equals(currentSeason) || "EARLY_FALL".equals(currentPhase) || "MID_FALL".equals(currentPhase)) {
                 if (floweringStage != null && random.nextInt(5) == 0) {
 
-                    int distance = state.get(LeavesBlock.DISTANCE);
-                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                    BlockState newState = floweringStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                    BlockState newState = floweringStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
                 }
-            } else if ("LATE_FALL".equals(currentPhase) && random.nextInt(75) == 0 || "WINTER".equals(currentSeason) && random.nextInt(35) == 0) {
+            } else if ("LATE_FALL".equals(currentPhase) && random.nextInt(125) == 0
+                    || "WINTER".equals(currentSeason) && random.nextInt(25) == 0) {
+
                 if (fallStage != null) {
-
-                    int distance = state.get(LeavesBlock.DISTANCE);
-                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                    BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                    BlockState newState = fallStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
                 }
@@ -103,22 +112,19 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
             if ("SUMMER".equals(currentSeason) || "EARLY_FALL".equals(currentPhase)) {
                 if (floweringStage != null && random.nextInt(5) == 0) {
 
-                    int distance = state.get(LeavesBlock.DISTANCE);
-                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                    BlockState newState = floweringStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                    BlockState newState = floweringStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
                 }
-            } else if ("MID_FALL".equals(currentPhase) && random.nextInt(75) == 0 ||
-                    "LATE_FALL".equals(currentPhase) && random.nextInt(45) == 0 ||
+            } else if ("MID_FALL".equals(currentPhase) && random.nextInt(145) == 0 ||
+                    "LATE_FALL".equals(currentPhase) && random.nextInt(75) == 0 ||
                     "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
+
                 if (fallStage != null) {
 
-                    int distance = state.get(LeavesBlock.DISTANCE);
-                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-                    BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                    BlockState newState = fallStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
                 }
@@ -129,9 +135,6 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
         if (temp < 0.8F) {
             if ("SUMMER".equals(currentSeason) && floweringStage != null && random.nextInt(5) == 0) {
 
-                int distance = state.get(LeavesBlock.DISTANCE);
-                boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
                 BlockState newState = floweringStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                 worldIn.setBlockState(pos, newState, 2);
@@ -139,9 +142,6 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
 
             else if ("FALL".equals(currentSeason) && random.nextInt(45) == 0 || "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
                 if (fallStage != null) {
-
-                    int distance = state.get(LeavesBlock.DISTANCE);
-                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
                     BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
@@ -152,9 +152,6 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
 
         //Frost damage
         if (temp < 0.7 && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(35) == 0) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
             BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
