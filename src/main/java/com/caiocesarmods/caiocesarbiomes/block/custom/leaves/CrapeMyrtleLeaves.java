@@ -118,7 +118,7 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
                     worldIn.setBlockState(pos, newState, 2);
                 }
             } else if ("MID_FALL".equals(currentPhase) && random.nextInt(145) == 0 ||
-                    "LATE_FALL".equals(currentPhase) && random.nextInt(75) == 0 ||
+                    "LATE_FALL".equals(currentPhase) && random.nextInt(95) == 0 ||
                     "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
 
                 if (fallStage != null) {
