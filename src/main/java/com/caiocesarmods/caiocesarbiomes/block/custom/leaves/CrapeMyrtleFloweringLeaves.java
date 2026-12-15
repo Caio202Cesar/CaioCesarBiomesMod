@@ -1,5 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
@@ -27,25 +29,31 @@ public class CrapeMyrtleFloweringLeaves extends LeavesBlock implements IForgeShe
 
     }
 
-    public boolean isFloweringSeason (ServerWorld worldIn, BlockPos pos) {
+    public boolean isFloweringSeason (ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
         String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        //Zone 11 to above
+        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
+        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
+
+        //Zone 11 to above (tropical) = wet climate
         if (temp > 0.9F) {
-            return "SUMMER".equals(currentSeason) || "FALL".equals(currentSeason);
+            return rainChance > 0.29F && random.nextFloat() < rainChance;
         }
+
         //Zone 10
         else if (temp > 0.85F) {
             return "SUMMER".equals(currentSeason) || "EARLY_FALL".equals(currentPhase) || "MID_FALL".equals(currentPhase);
         }
+
         //Zone 9
         else if (temp > 0.8F) {
             return "SUMMER".equals(currentSeason) || "EARLY_FALL".equals(currentPhase);
         }
+
         //zone 8 to bellow
         return "SUMMER".equals(currentSeason);
     }
@@ -69,7 +77,8 @@ public class CrapeMyrtleFloweringLeaves extends LeavesBlock implements IForgeShe
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        if (!isFloweringSeason(worldIn, pos) && nextStage != null && random.nextInt(15) == 0) {
+        //Flowering fades
+        if (!isFloweringSeason(worldIn, pos, random) && nextStage != null && random.nextInt(15) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
