@@ -455,7 +455,7 @@ public class TreeFeatures {
                     new StraightTrunkPlacer(4, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).setIgnoreVines().build()));
 
-    ///Crape Myrtle Trees (hardy from zone 6 to 10, root hardy to zone 5)
+    ///Crape Myrtle Trees (hardy from zone 6(>0.65)-7 to 10, root hardy to zone 5-6(<0.64F))
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> RED_CRAPE_MYRTLE_TREE = register("red_crape_myrtle_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CRAPE_MYRTLE_LOG),
                     new SimpleBlockStateProvider(States.RED_CRAPE_MYRTLE_LEAVES),
@@ -488,26 +488,26 @@ public class TreeFeatures {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> RED_CRAPE_MYRTLE_BUSH = register("red_crape_myrtle_bush",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CRAPE_MYRTLE_LOG),
                     new SimpleBlockStateProvider(States.RED_CRAPE_MYRTLE_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new StraightTrunkPlacer(1, 2, 0),
+                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(1), 2),
+                    new StraightTrunkPlacer(2, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> PURPLE_CRAPE_MYRTLE_BUSH = register("purple_crape_myrtle_bush",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CRAPE_MYRTLE_LOG),
                     new SimpleBlockStateProvider(States.PURPLE_CRAPE_MYRTLE_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new StraightTrunkPlacer(1, 2, 0),
+                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(1), 2),
+                    new StraightTrunkPlacer(2, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> WHITE_CRAPE_MYRTLE_BUSH = register("white_crape_myrtle_bush",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CRAPE_MYRTLE_LOG),
                     new SimpleBlockStateProvider(States.WHITE_CRAPE_MYRTLE_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new StraightTrunkPlacer(1, 2, 0),
+                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(1), 2),
+                    new StraightTrunkPlacer(2, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> PINK_CRAPE_MYRTLE_BUSH = register("pink_crape_myrtle_bush",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.CRAPE_MYRTLE_LOG),
                     new SimpleBlockStateProvider(States.PINK_CRAPE_MYRTLE_LEAVES),
-                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new StraightTrunkPlacer(1, 2, 0),
+                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(1), 2),
+                    new StraightTrunkPlacer(2, 2, 0),
                     new TwoLayerFeature(1, 0, 1))).build()));
 
     //Southern Wax Myrtle Shrub
