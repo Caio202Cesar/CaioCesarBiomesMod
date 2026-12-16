@@ -1158,11 +1158,14 @@ public class TreeBlocks {
     public static final RegistryObject<Block> RED_CRAPE_MYRTLE_FALL_LEAVES = registerBlock("crape_myrtle_red_fall_leaves",
             () -> new CrapeMyrtleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.RED_CRAPE_MYRTLE_BRANCHES));
+                    TreeBlocks.RED_CRAPE_MYRTLE_BRANCHES, TreeBlocks.RED_CRAPE_MYRTLE_DEAD_BRANCHES));
     public static final RegistryObject<Block> RED_CRAPE_MYRTLE_BRANCHES = registerBlock("crape_myrtle_red_branches",
             () -> new CrapeMyrtleBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     TreeBlocks.RED_CRAPE_MYRTLE_LEAVES));
+    public static final RegistryObject<Block> RED_CRAPE_MYRTLE_DEAD_BRANCHES = registerBlock("crape_myrtle_red_dead_branches",
+            ModLeaves::new); //Dead from frost (cannot drop nothing other than sticks, can only random tick in normal leaves instead of
+    // decaying if climate is favorable to growback from roots)
     public static final RegistryObject<Block> RED_CRAPE_MYRTLE_SAPLING = registerBlock("crape_myrtle_red_sapling",
             RedCrapeMyrtleSapling::new);
     @SuppressWarnings("deprecation")
