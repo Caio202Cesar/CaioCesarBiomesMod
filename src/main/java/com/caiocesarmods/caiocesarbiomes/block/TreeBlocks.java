@@ -1215,11 +1215,11 @@ public class TreeBlocks {
     public static final RegistryObject<Block> PURPLE_CRAPE_MYRTLE_FALL_LEAVES = registerBlock("crape_myrtle_purple_fall_leaves",
             () -> new CrapeMyrtleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PURPLE_CRAPE_MYRTLE_BRANCHES), ModBlocks.DEAD_BRANCHES);
+                    TreeBlocks.PURPLE_CRAPE_MYRTLE_BRANCHES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> PURPLE_CRAPE_MYRTLE_BRANCHES = registerBlock("crape_myrtle_purple_branches",
             () -> new CrapeMyrtleBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PURPLE_CRAPE_MYRTLE_LEAVES), ModBlocks.DEAD_BRANCHES);
+                    TreeBlocks.PURPLE_CRAPE_MYRTLE_LEAVES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> PURPLE_CRAPE_MYRTLE_SAPLING = registerBlock("crape_myrtle_purple_sapling",
             PurpleCrapeMyrtleSapling::new);
     @SuppressWarnings("deprecation")
@@ -1242,11 +1242,11 @@ public class TreeBlocks {
     public static final RegistryObject<Block> PINK_CRAPE_MYRTLE_FALL_LEAVES = registerBlock("crape_myrtle_pink_fall_leaves",
             () -> new CrapeMyrtleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PINK_CRAPE_MYRTLE_BRANCHES), ModBlocks.DEAD_BRANCHES);
+                    TreeBlocks.PINK_CRAPE_MYRTLE_BRANCHES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> PINK_CRAPE_MYRTLE_BRANCHES = registerBlock("crape_myrtle_pink_branches",
             () -> new CrapeMyrtleBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PINK_CRAPE_MYRTLE_LEAVES), ModBlocks.DEAD_BRANCHES);
+                    TreeBlocks.PINK_CRAPE_MYRTLE_LEAVES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> PINK_CRAPE_MYRTLE_SAPLING = registerBlock("crape_myrtle_pink_sapling",
             PinkCrapeMyrtleSapling::new);
     @SuppressWarnings("deprecation")
