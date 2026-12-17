@@ -117,11 +117,12 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
                 }
-            } else if ("MID_FALL".equals(currentPhase) && random.nextInt(145) == 0 ||
-                    "LATE_FALL".equals(currentPhase) && random.nextInt(95) == 0 ||
-                    "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
+            }
 
-                if (fallStage != null) {
+            else if (fallStage != null) {
+                if ("MID_FALL".equals(currentPhase) && random.nextInt(145) == 0 ||
+                        "LATE_FALL".equals(currentPhase) && random.nextInt(95) == 0 ||
+                        "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
 
                     BlockState newState = fallStage.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
@@ -131,8 +132,8 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
             }
         }
 
-        //Pattern for temperate biomes (zone 8 to bellow)
-        if (temp < 0.8F) {
+        //Pattern for temperate biomes
+        if (temp < 0.79F) {
             if ("SUMMER".equals(currentSeason) && floweringStage != null && random.nextInt(5) == 0) {
 
                 BlockState newState = floweringStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
@@ -140,18 +141,57 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
                 worldIn.setBlockState(pos, newState, 2);
             }
 
-            else if ("FALL".equals(currentSeason) && random.nextInt(45) == 0 || "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
-                if (fallStage != null) {
+            else if (fallStage != null) {
+                if ("FALL".equals(currentSeason)) {
+                    if (temp > 0.75F && random.nextInt(45) == 0) {
 
-                    BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                        BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
-                    worldIn.setBlockState(pos, newState, 2);
+                        worldIn.setBlockState(pos, newState, 2);
+                    }
+
+                    else if (temp > 0.7F && random.nextInt(25) == 0) {
+
+                        BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                        worldIn.setBlockState(pos, newState, 2);
+                    }
+
+                    else if (temp < 0.69F && random.nextInt(15) == 0) {
+
+                        BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                        worldIn.setBlockState(pos, newState, 2);
+                    }
+                }
+
+                if ("WINTER".equals(currentSeason) && random.nextInt(2) == 0) {
+                    if (temp > 0.75F && random.nextInt(15) == 0) {
+
+                        BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                        worldIn.setBlockState(pos, newState, 2);
+                    }
+
+                    else if (temp > 0.7F && random.nextInt(5) == 0) {
+
+                        BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                        worldIn.setBlockState(pos, newState, 2);
+                    }
+
+                    else if (temp < 0.69F && random.nextInt(2) == 0) {
+
+                        BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                        worldIn.setBlockState(pos, newState, 2);
+                    }
                 }
             }
         }
 
         //Frost damage
-        if (temp < 0.7 && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(35) == 0) {
+        if (temp < 0.5 && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(35) == 0) {
 
             BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
