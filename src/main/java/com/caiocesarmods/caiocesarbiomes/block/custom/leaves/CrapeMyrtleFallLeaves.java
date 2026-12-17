@@ -1,6 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caioclimates.Seasons.Season;import net.minecraft.block.Block;
+import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -40,6 +42,7 @@ public class CrapeMyrtleFallLeaves extends LeavesBlock implements IForgeShearabl
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
+        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
@@ -65,12 +68,17 @@ public class CrapeMyrtleFallLeaves extends LeavesBlock implements IForgeShearabl
 
                 }
             }
-        } else if (temp < 0.6 && frostDamage !=null && "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
+        }
 
-            BlockState newState = frostDamage.get().getDefaultState()
-                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+        //They are root hardy to zone 5 (this frost damage prevents dieback growth)
+        if (frostDamage != null && random.nextInt(15) == 0) {
+            if (temp < 0.5F) {
+                if ("WINTER".equals(currentSeason) || "LATE_FALL".equals(currentPhase)) {
+                    BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
-            worldIn.setBlockState(pos, newState, 2);
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
         }
     }
 

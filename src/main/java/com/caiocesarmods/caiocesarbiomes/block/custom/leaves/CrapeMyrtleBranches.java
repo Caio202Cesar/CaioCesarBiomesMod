@@ -1,6 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caioclimates.Seasons.Season;import net.minecraft.block.Block;
+import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -15,10 +17,13 @@ import java.util.function.Supplier;
 
 public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> nextStage;
+    private final Supplier<Block> frostDamage;
 
-    public CrapeMyrtleBranches(Properties properties, Supplier<Block> nextStage) {
+    public CrapeMyrtleBranches(Properties properties, Supplier<Block> nextStage, Supplier<Block> frostDamage) {
         super(properties);
         this.nextStage = nextStage;
+        this.frostDamage = frostDamage;
+
     }
 
 
@@ -38,28 +43,48 @@ public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable 
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
+        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
         //Branches cannot be harvested as blocks (they drop stick and saplings only).
         //Branches only regrow where there are no frosts to kill them.
-        if (nextStage != null && temp > 0.7) {
-            if ("SPRING".equals(currentSeason) && random.nextInt(25) == 0) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-
-        } if ("SUMMER".equals(currentSeason) || "FALL".equals(currentSeason)) {
-                if (random.nextInt(5) == 0) {
-                    int distance = state.get(LeavesBlock.DISTANCE);
-                    boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        if (nextStage != null) {
+            if ("SPRING".equals(currentSeason)) {
+                if (temp > 0.5 && random.nextInt(45) == 0) {
 
                     BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+
+                }
+
+                if (temp > 0.7 && random.nextInt(15) == 0) {
+
+                    BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+
+                }
+
+            } else if ("SUMMER".equals(currentSeason) || "FALL".equals(currentSeason)) {
+                if (random.nextInt(5) == 0) {
+
+                    BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
+        }
+
+        if (frostDamage != null && random.nextInt(15) == 0) {
+            if (temp < 0.5F) {
+                if ("WINTER".equals(currentSeason) || "LATE_FALL".equals(currentPhase)) {
+                    BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
                 }
