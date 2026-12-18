@@ -49,7 +49,7 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
         if (nextStage != null) {
-            //Subtropical = early bloom
+            //subtropical biomes = early bloom
             if (temp < 0.89F && temp > 0.8F) {
                 if (("LATE_WINTER".equals(currentPhase) && random.nextInt(45) == 0)
                         || ("SPRING".equals(currentSeason) && random.nextInt(15) == 0)
@@ -64,11 +64,22 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
                 }
             }
 
-            //temperate climates
-            else if (temp < 0.79F) {
+            //temperate biomes (zones 8-4)
+            else if (temp < 0.79F && temp > 0.4F) {
                 if ((("SPRING".equals(currentSeason) && random.nextInt(15) == 0)
-                        || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0)
-                        || ("FALL".equals(currentSeason) && random.nextInt(2) == 0))) {
+                        || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0))) {
+
+                    BlockState newState = nextStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
+
+            //boreal biomes (zone 3) = late bloom
+            else if (temp < 0.39F) {
+                if ((("LATE_SPRING".equals(currentPhase) && random.nextInt(15) == 0)
+                        || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0))) {
 
                     BlockState newState = nextStage.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
@@ -78,8 +89,21 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
             }
         }
 
+        //Most cold hardy varieties are hardy to zone 3
         if (frostDamage != null) {
+            if (temp < 0.3F) {
+                if (("EARLY_SPRING".equals(currentPhase) && random.nextInt(15) == 0)
+                        || ("MID_SPRING".equals(currentPhase) && random.nextInt(25) == 0)
+                        || ("FALL".equals(currentSeason) && random.nextInt(15) == 0)
+                        || ("WINTER".equals(currentSeason) && random.nextInt(5) == 0)) {
 
+                    BlockState newState = frostDamage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+
+                }
+            }
         }
     }
 
