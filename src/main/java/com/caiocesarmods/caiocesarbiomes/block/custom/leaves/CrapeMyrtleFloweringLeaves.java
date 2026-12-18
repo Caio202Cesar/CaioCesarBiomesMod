@@ -89,7 +89,7 @@ public class CrapeMyrtleFloweringLeaves extends LeavesBlock implements IForgeShe
         }
 
         //Frost damage
-        if (temp < 0.7 && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(35) == 0) {
+        if (temp < 0.5 && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(35) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
