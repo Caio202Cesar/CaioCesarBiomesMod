@@ -16,12 +16,12 @@ import java.util.Random;
 import java.util.function.Supplier;
 
 public class AppleWinterBranches extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> nextStage;
+    private final Supplier<Block> bloomStage;
     private final Supplier<Block> frostDamage;
 
-    public AppleWinterBranches(Properties properties, Supplier<Block> nextStage, Supplier<Block> frostDamage) {
+    public AppleWinterBranches(Properties properties, Supplier<Block> bloomStage, Supplier<Block> frostDamage) {
         super(properties);
-        this.nextStage = nextStage;
+        this.bloomStage = bloomStage;
         this.frostDamage = frostDamage;
     }
 
@@ -48,7 +48,7 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        if (nextStage != null) {
+        if (bloomStage != null) {
             //subtropical biomes = early bloom
             if (temp < 0.89F && temp > 0.8F) {
                 if (("LATE_WINTER".equals(currentPhase) && random.nextInt(45) == 0)
@@ -56,7 +56,7 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
                         || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0)
                         || ("FALL".equals(currentSeason) && random.nextInt(2) == 0)) {
 
-                    BlockState newState = nextStage.get().getDefaultState()
+                    BlockState newState = bloomStage.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
@@ -69,7 +69,7 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
                 if ((("SPRING".equals(currentSeason) && random.nextInt(15) == 0)
                         || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0))) {
 
-                    BlockState newState = nextStage.get().getDefaultState()
+                    BlockState newState = bloomStage.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
@@ -81,7 +81,7 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
                 if ((("LATE_SPRING".equals(currentPhase) && random.nextInt(15) == 0)
                         || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0))) {
 
-                    BlockState newState = nextStage.get().getDefaultState()
+                    BlockState newState = bloomStage.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
@@ -106,7 +106,6 @@ public class AppleWinterBranches extends LeavesBlock implements IForgeShearable 
             }
         }
     }
-
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
         return 90;
