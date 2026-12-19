@@ -729,6 +729,10 @@ public class ModItems {
             () -> new PoisonSwordItem(ItemTier.NETHERITE, 3, -2.4F,
                     new Item.Properties().group(ItemGroup.COMBAT)));
 
+    public static final RegistryObject<Item> REDSTONE_CHAINSAW = ITEMS.register("redstone_chainsaw",
+            () -> new ChainsawItem(ItemTier.IRON, 5.0F, -2.4F,
+                    new Item.Properties().group(ItemGroup.TOOLS)));
+
     //Mobs
     public static final RegistryObject<ModSpawnEgg> MEDITERRANEAN_MERCHANT_SPAWN_EGG = ITEMS.register("mediterranean_merchant_spawn_egg",
             () -> new ModSpawnEgg(ModEntityTypes.MEDITERRANEAN_MERCHANT, 0xC49F53, 0x256606,
