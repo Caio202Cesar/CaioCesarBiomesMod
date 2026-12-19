@@ -133,7 +133,7 @@ public class YewFoliagePlacer extends FoliagePlacer {
 
                     BlockState state = config.leavesProvider
                             .getBlockState(random, pos)
-                            .with(LeavesBlock.PERSISTENT, true)
+                            .with(LeavesBlock.PERSISTENT, false)
                             .with(LeavesBlock.DISTANCE, 1);
 
                     world.setBlockState(pos, state, 19);
