@@ -35,7 +35,7 @@
                   ]
                 }
               ],
-              "name": "caiocesarbiomes:cooper_beech_leaves"
+              "name": "caiocesarbiomes:beech_branches"
             },
             {
               "type": "minecraft:item",
@@ -54,7 +54,7 @@
                   ]
                 }
               ],
-              "name": "caiocesarbiomes:cooper_beech_sapling"
+              "name": "caiocesarbiomes:beech_sapling"
             }
           ]
         }

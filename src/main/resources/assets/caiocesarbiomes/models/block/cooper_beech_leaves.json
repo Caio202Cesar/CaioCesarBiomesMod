@@ -1,7 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "caiocesarbiomes:block/cooper_beech_leaves",
-    "particle": "caiocesarbiomes:block/cooper_beech_leaves"
-  }
-}
