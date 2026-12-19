@@ -985,8 +985,8 @@ public class TreeFeatures {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> ANCIENT_POHUTUKAWA = register("ancient_pohutukawa",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BOTTLEBRUSH_LOG),
                     new SimpleBlockStateProvider(States.POHUTUKAWA_LEAVES),
-                    new VirginianaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
-                    new AncientMetrosiderosTrunkPlacer(4, 2, 1, 7, 8),
+                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
+                    new AncientMetrosiderosTrunkPlacer(5, 2, 1, 7, 5),
                     new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setDecorators(ImmutableList.of(Features.Placements.BEES_005_PLACEMENT,
                             ModFeatures.Placements.SPANISH_MOSS_PLACEMENT, ModFeatures.Placements.POHUTUKAWA_BEARD_PLACEMENT,
@@ -1294,10 +1294,10 @@ public class TreeFeatures {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COOPER_BEECH_TREE = register("cooper_beech_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.COOPER_BEECH_LEAVES),
-                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 4),
-                            new GiantLiveOakTrunkPlacer(6, 6, 2, 7, 7, 3),
-                            new TwoLayerFeature(0, 0, 0, OptionalInt.of(4)))
-                            .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
+                    new BeechFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
+                    new DarkOakTrunkPlacer(7, 3, 1),
+                    new TwoLayerFeature(1, 0, 2))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COOPER_BEECH_BIG_TREE = register("cooper_beech_big_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.COOPER_BEECH_LEAVES),
