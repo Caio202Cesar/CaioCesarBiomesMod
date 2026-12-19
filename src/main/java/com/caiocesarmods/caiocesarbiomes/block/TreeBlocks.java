@@ -892,7 +892,9 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BALD_CYPRESS_BRANCHES));
     public static final RegistryObject<Block> BALD_CYPRESS_BRANCHES = registerBlock("bald_cypress_branches",
             () -> new BaldCypressBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BALD_CYPRESS_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.BALD_CYPRESS_LEAVES,
+                    ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> BALD_CYPRESS_AERIAL_ROOT_LARGE = registerBlock("bald_cypress_aerial_root_large",
             BaldCypressAerialRoot::new);
     public static final RegistryObject<Block> BALD_CYPRESS_AERIAL_ROOT_SMALL = registerBlock("bald_cypress_aerial_root_small",

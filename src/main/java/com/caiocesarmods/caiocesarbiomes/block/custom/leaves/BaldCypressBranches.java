@@ -1,12 +1,19 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
+import net.minecraft.world.World;
+import net.minecraft.world.biome.Biome;
 import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
@@ -14,13 +21,20 @@ import java.util.Random;
 import java.util.function.Supplier;
 
 public class BaldCypressBranches extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> nextStage;
+    private final Supplier<Block> greenStage;
+    private final Supplier<Block> frostDamage;
 
-    public BaldCypressBranches(Properties properties, Supplier<Block> nextStage) {
+    public BaldCypressBranches(Properties properties, Supplier<Block> greenStage, Supplier<Block> frostDamage) {
         super(properties);
-        this.nextStage = nextStage;
+        this.greenStage = greenStage;
+        this.frostDamage = frostDamage;
+
     }
 
+    private static boolean isSummerColdBurning(World world, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(world, pos));
+        return heat == SummerHeat.ICY;
+    }
 
     public boolean ticksRandomly(BlockState state) {
         return true;
@@ -37,29 +51,92 @@ public class BaldCypressBranches extends LeavesBlock implements IForgeShearable 
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
+        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
-        if ("SPRING".equals(currentSeason) && nextStage != null && random.nextInt(15) == 0) {
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature(pos);
 
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
 
-            worldIn.setBlockState(pos, newState, 2);
-
+        if (pattern == null) {
+            return;
         }
 
-        if ("SUMMER".equals(currentSeason) && nextStage != null && random.nextInt(5) == 0) {
+        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
 
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        //Tropical drought response
+        if (greenStage != null) {
+            if (temp > 0.9F && rainChance > 0.29F && random.nextFloat() < rainChance) {
 
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                BlockState newState = greenStage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                worldIn.setBlockState(pos, newState, 2);
+            }
+
+            //Zone 10 - 9
+            if (temp > 0.8F && temp < 0.89F) {
+                if (("SPRING".equals(currentSeason) && random.nextInt(25) == 0)
+                        || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0)
+                        || ("EARLY_FALL".equals(currentPhase) && random.nextInt(2) == 0)
+                        || ("MID_FALL".equals(currentPhase) && random.nextInt(2) == 0)) {
+
+                    BlockState newState = greenStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
+
+            //Zone 8
+            if (temp > 0.75F && temp < 0.79F) {
+                if (("SPRING".equals(currentSeason) && random.nextInt(25) == 0)
+                        || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0)
+                        || ("EARLY_FALL".equals(currentPhase) && random.nextInt(2) == 0)) {
+
+                    BlockState newState = greenStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
+
+            //Zone 7 - 6
+            if (temp > 0.6F && temp < 0.74F) {
+                if (("SPRING".equals(currentSeason) && random.nextInt(25) == 0)
+                        || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0)) {
+
+                    BlockState newState = greenStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
+
+            //Zone 5-4
+            if (temp > 0.4F && temp < 0.59F) {
+                if (("MID_SPRING".equals(currentPhase) && random.nextInt(25) == 0)
+                        || ("LATE_SPRING".equals(currentPhase) && random.nextInt(5) == 0)
+                        || ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0)) {
+
+                    BlockState newState = greenStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+            }
+        }
+
+        if (frostDamage != null && (temp < 0.4F || isSummerColdBurning(worldIn, pos)) && random.nextInt(15) == 0) {
+
+            BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
         }
     }
-
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
         return 90;
