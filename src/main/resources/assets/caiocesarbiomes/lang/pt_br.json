@@ -525,6 +525,7 @@
   "block.caiocesarbiomes.lightwood_sign": "Placa de madeira clara",
   "block.caiocesarbiomes.lightwood_wall_sign": "Placa de madeira clara",
   "block.caiocesarbiomes.lightwood_planks": "Tábuas de madeira clara",
+  "item.caiocesarbiomes.lightwood_sign": "Placa de madeira clara",
 
   "block.caiocesarbiomes.tropical_almond_log": "Tronco de amendoeira-da-praia",
   "block.caiocesarbiomes.tropical_almond_wood": "Madeira de amendoeira-da-praia",
@@ -537,12 +538,15 @@
   "block.caiocesarbiomes.weeping_fig_leaves": "Folhas de figueira-benjamin",
   "block.caiocesarbiomes.weeping_fig_sapling": "Muda de figueira-benjamin",
 
-  "block.caiocesarbiomes.beech_log": "Tronco de faia",
-  "block.caiocesarbiomes.beech_planks": "Tábuas de faia",
-  "block.caiocesarbiomes.cooper_beech_leaves": "Folhas de faia-púrpura",
-  "block.caiocesarbiomes.cooper_beech_fall_leaves": "Folhas de faia_púrpura",
-  "block.caiocesarbiomes.cooper_beech_branches": "Galhos de faia_púrpura",
-  "block.caiocesarbiomes.cooper_beech_sapling": "Muda de faia-púrpura",
+  "block.caiocesarbiomes.beech_log": "Tronco de faia-europeia",
+  "block.caiocesarbiomes.beech_planks": "Tábuas de faia-europeia",
+  "block.caiocesarbiomes.beech_leaves": "Folhas de faia-europeia",
+  "block.caiocesarbiomes.beech_fall_leaves": "Folhas de faia-europeia",
+  "block.caiocesarbiomes.beech_branches": "Galhos de faia-europeia",
+  "block.caiocesarbiomes.beech_cooper_leaves": "Folhas de faia-europeia-púrpura",
+  "block.caiocesarbiomes.beech_cooper_fall_leaves": "Folhas de faia-europeia-púrpura",
+  "block.caiocesarbiomes.beech_cooper_branches": "Galhos de faia-europeia_púrpura",
+  "block.caiocesarbiomes.beech_sapling": "Muda de faia-europeia",
 
   "block.caiocesarbiomes.hemlock_log": "Tronco de tsuga",
   "block.caiocesarbiomes.hemlock_planks": "Tábuas de tsuga",
@@ -780,7 +784,7 @@
   "item.caiocesarbiomes.roasted_fennel_seeds": "Sementes de funcho assadas",
   "item.caiocesarbiomes.fennel_stalk": "Talo de funcho",
   "item.caiocesarbiomes.cooked_fennel_stalk": "Talo de funcho assado",
-  "item.caiocesarbiomes.figfruit": "Figo",
+  "item.caiocesarbiomes.fig": "Figo",
   "item.caiocesarbiomes.pomegranate": "Romã",
   "item.caiocesarbiomes.poison_sap": "Seiva venenosa",
   "item.caiocesarbiomes.olives": "Azeitona",
@@ -1386,8 +1390,6 @@
   "item.caiocesarbiomes.california_laurel_fruit": "California Laurel Fruit",
   "item.caiocesarbiomes.california_laurel_nut": "California Laurel Nut",
   "item.caiocesarbiomes.california_laurel_roasted_nut": "California Laurel Roasted Nut",
-  "item.caiocesarbiomes.lightwood_sign": "Lightwood Sign"
-
 
 }
 

@@ -144,7 +144,7 @@ public class CaiocesarbiomesModBlocks$BlocksClientSideHandler {
         DragonBloodSapling.registerRenderLayer();
         NorfolkPineSapling.registerRenderLayer();
         LiveOakSapling.registerRenderLayer();
-        CooperBeechSapling.registerRenderLayer();
+        BeechSapling.registerRenderLayer();
         RedOakSapling.registerRenderLayer();
         SocotraDesertRoseSapling.registerRenderLayer();
         WesternHemlockSapling.registerRenderLayer();
