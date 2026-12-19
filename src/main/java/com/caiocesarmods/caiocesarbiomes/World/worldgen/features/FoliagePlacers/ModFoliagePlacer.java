@@ -50,10 +50,6 @@ public class ModFoliagePlacer {
             FOLIAGE_PLACERS.register("mega_blob_foliage_placer",
                     () -> new FoliagePlacerType<>(MegaBlobFoliagePlacer.CODEC));
 
-    public static final RegistryObject<FoliagePlacerType<BeechFoliagePlacer>> BEECH_FOLIAGE_PLACER =
-            FOLIAGE_PLACERS.register("beech_foliage_placer",
-                    () -> new FoliagePlacerType<>(BeechFoliagePlacer.CODEC));
-
     public static void register(IEventBus eventBus) {
         FOLIAGE_PLACERS.register(eventBus);
     }
