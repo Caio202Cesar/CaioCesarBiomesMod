@@ -2756,6 +2756,7 @@ public class TreeFeatures {
         protected static final BlockState DESERT_ROSE_LEAVES = TreeBlocks.SOCOTRA_DESERT_ROSE_LEAVES.get().getDefaultState();
 
         protected static final BlockState BEECH_LOG = ModWood.BEECH_LOG.get().getDefaultState();
+        protected static final BlockState BEECH_LEAVES = TreeBlocks.BEECH_LEAVES.get().getDefaultState();
         protected static final BlockState COOPER_BEECH_LEAVES = TreeBlocks.COOPER_BEECH_LEAVES.get().getDefaultState();
 
         protected static final BlockState HEMLOCK_LOG = ModWood.HEMLOCK_LOG.get().getDefaultState();
