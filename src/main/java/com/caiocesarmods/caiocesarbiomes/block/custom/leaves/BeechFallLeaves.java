@@ -19,15 +19,15 @@ import net.minecraft.world.server.ServerWorld;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class CooperBeechLeaves extends LeavesBlock implements IGrowable {
+public class BeechFallLeaves extends LeavesBlock implements IGrowable {
     public static final IntegerProperty AGE = BlockStateProperties.AGE_0_1;
-    private final Supplier<Block> fallStage;
+    private final Supplier<Block> winterStage;
     private final Supplier<Block> frostDamage;
 
-    public CooperBeechLeaves(Properties builder, Supplier<Block> fallStage, Supplier<Block> frostDamage) {
+    public BeechFallLeaves(Properties builder, Supplier<Block> winterStage, Supplier<Block> frostDamage) {
         super(builder);
         this.setDefaultState(this.getDefaultState().with(AGE, 0));
-        this.fallStage = fallStage;
+        this.winterStage = winterStage;
         this.frostDamage = frostDamage;
 
     }
@@ -48,6 +48,10 @@ public class CooperBeechLeaves extends LeavesBlock implements IGrowable {
         return state.with(AGE, age);
     }
 
+    public boolean isMaxAge(BlockState state) {
+        return state.get(this.getAgeProperty()) >= this.getMaxAge();
+    }
+
     @Override
     public boolean ticksRandomly(BlockState state) {
         return true;
@@ -61,79 +65,28 @@ public class CooperBeechLeaves extends LeavesBlock implements IGrowable {
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
         String currentSeason = Season.getSeason(worldIn.getDayTime());
-        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
-
-        if ("SUMMER".equals(currentSeason)) {
-            worldIn.setBlockState(pos, withAge(state, getMaxAge()), 2);
-        }
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        //Fall transition
-        if (fallStage != null) {
-            //Zone 8
-            if (temp > 0.75F && temp < 0.84F) {
-                if (("MID_FALL".equals(currentPhase) && random.nextInt(55) == 0)
-                        || ("LATE_FALL".equals(currentPhase) && random.nextInt(35) == 0)
-                        || ("WINTER".equals(currentSeason) && random.nextInt(5) == 0)) {
+        //Winter
+        if ("WINTER".equals(currentSeason) && isMaxAge(state)) {
+            if (temp > 0.4F && winterStage != null) {
+                BlockState newState = winterStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
-                    BlockState newState = fallStage.get().getDefaultState()
-                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-                    worldIn.setBlockState(pos, newState, 2);
-                }
+                worldIn.setBlockState(pos, newState, 2);
             }
 
-            //Zone 7-6
-            if (temp > 0.65F && temp < 0.74F) {
-                if (("EARLY_FALL".equals(currentPhase) && random.nextInt(55) == 0)
-                        || ("MID_FALL".equals(currentPhase) && random.nextInt(35) == 0)
-                        || ("LATE_FALL".equals(currentPhase) && random.nextInt(15) == 0)
-                        || ("WINTER".equals(currentSeason) && random.nextInt(5) == 0)) {
+            //Frost damage
+            if (temp < 0.39F && frostDamage != null && random.nextInt(15) == 0) {
 
-                    BlockState newState = fallStage.get().getDefaultState()
-                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
-                    worldIn.setBlockState(pos, newState, 2);
-                }
+                worldIn.setBlockState(pos, newState, 2);
             }
+        } else {
 
-            //Zone 6-5
-            if (temp > 0.5F && temp < 0.64F) {
-                if (("EARLY_FALL".equals(currentPhase) && random.nextInt(35) == 0)
-                        || ("MID_FALL".equals(currentPhase) && random.nextInt(25) == 0)
-                        || ("LATE_FALL".equals(currentPhase) && random.nextInt(5) == 0)
-                        || ("WINTER".equals(currentSeason) && random.nextInt(2) == 0)) {
-
-                    BlockState newState = fallStage.get().getDefaultState()
-                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-                    worldIn.setBlockState(pos, newState, 2);
-                }
-            }
-
-            //Zone 4
-            if (temp > 0.4F && temp < 0.49F) {
-                if (("EARLY_FALL".equals(currentPhase) && random.nextInt(15) == 0)
-                        || ("MID_FALL".equals(currentPhase) && random.nextInt(5) == 0)
-                        || (("LATE_FALL".equals(currentPhase) || "WINTER".equals(currentSeason))
-                        && random.nextInt(2) == 0)) {
-
-                    BlockState newState = fallStage.get().getDefaultState()
-                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-                    worldIn.setBlockState(pos, newState, 2);
-                }
-            }
-        }
-
-        //Frost damage
-        if (temp < 0.4F && frostDamage != null && "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
-
-            BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
+            worldIn.setBlockState(pos, withAge(state, getMaxAge()), 2);
         }
     }
 

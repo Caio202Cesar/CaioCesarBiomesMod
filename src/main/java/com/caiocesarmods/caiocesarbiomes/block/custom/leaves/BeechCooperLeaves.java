@@ -129,7 +129,7 @@ public class BeechCooperLeaves extends LeavesBlock implements IGrowable {
         }
 
         //Frost damage
-        if (temp < 0.4F && frostDamage != null && "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
+        if (temp < 0.39F && frostDamage != null && "WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
 
             BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
