@@ -6,7 +6,6 @@ import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
-import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
@@ -19,7 +18,6 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
-import java.util.function.BiPredicate;
 import java.util.function.Supplier;
 
 //TemperateDeciduousLeaves mechanism + mechanism to get bald in tropical climates during dry season.
@@ -27,23 +25,16 @@ public class BaldCypressLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> fallStage;
     private final Supplier<Block> dryTropicalStage;
     private final Supplier<Block> frostDamage;
-    private final BiPredicate<ServerWorld, BlockPos> winterDamageZone;
 
     public BaldCypressLeaves(Properties properties,
                              Supplier<Block> fallStage,
                              Supplier<Block> dryTropicalStage,
-                             Supplier<Block> frostDamage,
-                             BiPredicate<ServerWorld, BlockPos> winterDamageZone) {
+                             Supplier<Block> frostDamage) {
 
         super(properties);
         this.fallStage = fallStage;
         this.dryTropicalStage = dryTropicalStage;
         this.frostDamage = frostDamage;
-        this.winterDamageZone = winterDamageZone;
-    }
-
-    private boolean doesWinterCauseFrostDamage(ServerWorld world, BlockPos pos) {
-        return winterDamageZone.test(world, pos);
     }
 
     private static boolean isSummerColdBurning(World world, BlockPos pos) {
@@ -173,23 +164,9 @@ public class BaldCypressLeaves extends LeavesBlock implements IForgeShearable {
                     worldIn.setBlockState(pos, newState, 2);
                 }
             }
-
-            //Zone boreal
-            if (temp > 0.39F) {
-                if (("FALL".equals(currentSeason) && random.nextInt(5) == 0)
-                        || ("WINTER".equals(currentSeason) && random.nextInt(2) == 0)) {
-
-                    BlockState newState = fallStage.get().getDefaultState()
-                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-                    worldIn.setBlockState(pos, newState, 2);
-                }
-            }
         }
 
-        if (frostDamage != null && ("WINTER".equals(currentSeason) &&
-                doesWinterCauseFrostDamage(worldIn, pos) || isSummerColdBurning(worldIn, pos))
-                && random.nextInt(15) == 0) {
+        if (frostDamage != null && (temp < 0.4F || isSummerColdBurning(worldIn, pos)) && random.nextInt(15) == 0) {
 
             BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
