@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "caiocesarbiomes:block/red_oak_leaves"
+      "model": "minecraft:block/oak_leaves"
     }
   }
 }
