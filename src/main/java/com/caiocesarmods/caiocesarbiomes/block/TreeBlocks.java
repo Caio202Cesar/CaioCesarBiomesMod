@@ -913,7 +913,7 @@ public class TreeBlocks {
                     TreeBlocks.BEECH_BRANCHES,
                     ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> BEECH_BRANCHES = registerBlock("beech_branches",
-            () -> new CooperBeechWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new BaldCypressWinterLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BEECH_LEAVES));
 
     public static final RegistryObject<Block> COOPER_BEECH_LEAVES = registerBlock("beech_cooper_leaves",
@@ -927,7 +927,7 @@ public class TreeBlocks {
                     TreeBlocks.COOPER_BEECH_BRANCHES,
                     ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> COOPER_BEECH_BRANCHES = registerBlock("beech_cooper_branches",
-            () -> new CooperBeechWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new BaldCypressWinterLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.COOPER_BEECH_LEAVES));
 
     public static final RegistryObject<Block> BEECH_SAPLING = registerBlock("beech_sapling",
@@ -1541,8 +1541,11 @@ public class TreeBlocks {
     ///G
     //Ginkgo Forest
     public static final RegistryObject<Block> GINKGO_LEAVES = registerBlock("ginkgo_leaves",
-            () -> new GinkgoLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.GINKGO_FALL_LEAVES));
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.GINKGO_FALL_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
     public static final RegistryObject<Block> GINKGO_FALL_LEAVES = registerBlock("ginkgo_fall_leaves",
             () -> new GinkgoFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.GINKGO_BRANCHES));
@@ -1653,8 +1656,11 @@ public class TreeBlocks {
 
     ///Larch
     public static final RegistryObject<Block> LARCH_LEAVES = registerBlock("larch_leaves",
-            () -> new LarchLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.LARCH_FALL_LEAVES));
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.LARCH_FALL_LEAVES,
+                    ModBlocks.SCORCHED_CONIFER_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 1));
     public static final RegistryObject<Block> LARCH_FALL_LEAVES = registerBlock("larch_fall_leaves",
             () -> new LarchFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.LARCH_BRANCHES));
@@ -1781,8 +1787,11 @@ public class TreeBlocks {
     ///Nothofagus
     //Antartic Beech
     public static final RegistryObject<Block> SOUTHERN_BEECH_LEAVES = registerBlock("southern_beech_leaves",
-            () -> new SouthernBeechLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SOUTHERN_BEECH_FALL_LEAVES));
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.SOUTHERN_BEECH_FALL_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 7));
     public static final RegistryObject<Block> SOUTHERN_BEECH_FALL_LEAVES = registerBlock("southern_beech_fall_leaves",
             () -> new SouthernBeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SOUTHERN_BEECH_BRANCHES));
@@ -1967,8 +1976,11 @@ public class TreeBlocks {
 
     ///Plane
     public static final RegistryObject<Block> PLANE_LEAVES = registerBlock("plane_leaves",
-            () -> new PlaneLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PLANE_FALL_LEAVES));
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.PLANE_FALL_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
     public static final RegistryObject<Block> PLANE_FALL_LEAVES = registerBlock("plane_fall_leaves",
             () -> new PlaneFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PLANE_BRANCHES));
@@ -2009,8 +2021,11 @@ public class TreeBlocks {
 
     //Red Oak
     public static final RegistryObject<Block> RED_OAK_LEAVES = registerBlock("red_oak_leaves",
-            () -> new RedOakLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_OAK_FALL_LEAVES));
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.RED_OAK_FALL_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
     public static final RegistryObject<Block> RED_OAK_FALL_LEAVES = registerBlock("red_oak_fall_leaves",
             () -> new RedOakFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_OAK_BRANCHES));
@@ -2027,8 +2042,11 @@ public class TreeBlocks {
 
     //Red Maple
     public static final RegistryObject<Block> RED_MAPLE_LEAVES = registerBlock("red_maple_leaves",
-            () -> new RedMapleLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_MAPLE_FALL_LEAVES));
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.RED_MAPLE_FALL_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
     public static final RegistryObject<Block> RED_MAPLE_FALL_LEAVES = registerBlock("red_maple_fall_leaves",
             () -> new RedMapleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_MAPLE_BRANCHES));
