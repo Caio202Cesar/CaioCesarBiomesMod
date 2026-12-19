@@ -45,58 +45,33 @@ public class BeechFoliagePlacer extends FoliagePlacer {
                                   int offset,
                                   MutableBoundingBox box) {
 
-        BlockPos tip = foliage.func_236763_a_();
+        BlockPos center = foliage.func_236763_a_();
         boolean giant = foliage.func_236765_c_();
 
-        int canopyRadius = radius + rand.nextInt(2);
+        int r = radius + 2 + rand.nextInt(2);
 
-        // 🌿 Small canopy around branch tip
-        for (int y = 0; y >= -1; y--) {
-            for (int x = -canopyRadius; x <= canopyRadius; x++) {
-                for (int z = -canopyRadius; z <= canopyRadius; z++) {
+        // altura do "ovo"
+        for (int y = -3; y <= 2; y++) {
 
-                    if (Math.abs(x) + Math.abs(z) <= canopyRadius + 1) {
+            float yr = Math.abs(y) / 3.0F;
 
-                        BlockPos pos = tip.add(x, y, z);
+            // diminui o raio nas extremidades
+            int layerRadius = (int)(r * (1.0F - yr * 0.45F));
 
-                        this.func_236753_a_(
-                                world,
-                                rand,
-                                config,
-                                pos,
-                                0,          // radius 0 = single leaf
-                                leaves,
-                                y,
-                                giant,
-                                box
-                        );
-                    }
-                }
-            }
-        }
+            for (int x = -layerRadius; x <= layerRadius; x++) {
+                for (int z = -layerRadius; z <= layerRadius; z++) {
 
-        // 🌿 Hanging willow strands from canopy edge
-        for (int x = -canopyRadius; x <= canopyRadius; x++) {
-            for (int z = -canopyRadius; z <= canopyRadius; z++) {
+                    double dist =
+                            (x * x) / (double)(layerRadius * layerRadius) +
+                                    (z * z) / (double)(layerRadius * layerRadius);
 
-                int dist = Math.abs(x) + Math.abs(z);
-
-                if (dist >= canopyRadius - 1 && rand.nextFloat() < 0.45F) {
-
-                    int length = 3 + rand.nextInt(4);
-
-                    int dx = Integer.signum(x);
-                    int dz = Integer.signum(z);
-
-                    for (int y = -2; y > -2 - length; y--) {
-
-                        BlockPos hanging = tip.add(x + dx, y, z + dz);
+                    if (dist <= 1.0D + rand.nextDouble() * 0.15D) {
 
                         this.func_236753_a_(
                                 world,
                                 rand,
                                 config,
-                                hanging,
+                                center.add(x, y, z),
                                 0,
                                 leaves,
                                 y,
@@ -122,27 +97,5 @@ public class BeechFoliagePlacer extends FoliagePlacer {
                                      int radius,
                                      boolean giantTrunk) {
         return false;
-    }
-
-    private void placeLeaf(
-            IWorldGenerationReader world,
-            Random random,
-            BaseTreeFeatureConfig config,
-            BlockPos pos,
-            Set<BlockPos> leaves,
-            MutableBoundingBox box) {
-
-        if (TreeFeature.isReplaceableAt(world, pos)) {
-
-            BlockState leafState = config.leavesProvider
-                    .getBlockState(random, pos)
-                    .with(LeavesBlock.PERSISTENT, true)
-                    .with(LeavesBlock.DISTANCE, 1);
-
-            world.setBlockState(pos, leafState, 19);
-
-            leaves.add(pos);
-            box.expandTo(new MutableBoundingBox(pos, pos));
-        }
     }
 }
