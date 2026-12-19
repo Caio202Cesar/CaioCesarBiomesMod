@@ -729,6 +729,8 @@ public class ModItems {
             () -> new PoisonSwordItem(ItemTier.NETHERITE, 3, -2.4F,
                     new Item.Properties().group(ItemGroup.COMBAT)));
 
+    public static final RegistryObject<Item> CHAINSAW = ITEMS.register("chainsaw",
+            () -> new Item(new Item.Properties().group(ItemGroup.TOOLS)));
     public static final RegistryObject<Item> REDSTONE_CHAINSAW = ITEMS.register("redstone_chainsaw",
             () -> new ChainsawItem(ItemTier.IRON, 5.0F, -2.4F,
                     new Item.Properties().group(ItemGroup.TOOLS)));

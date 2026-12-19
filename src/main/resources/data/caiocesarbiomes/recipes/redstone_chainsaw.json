@@ -2,16 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "group": "food",
   "pattern": [
-    "abb",
+    "a  ",
     "edc",
     " cc"
   ],
   "key": {
     "a": {
-      "item": "caiocesarbiomes:jar"
-    },
-    "b": {
-      "item": "caiocesarbiomes:aloe_vera"
+      "item": "caiocesarbiomes:chainsaw"
     },
     "c": {
       "item": "minecraft:iron_ingot"
