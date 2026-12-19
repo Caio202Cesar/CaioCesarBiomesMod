@@ -880,12 +880,12 @@ public class TreeFeatures {
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.LIVE_OAK_LOG),
                     new SimpleBlockStateProvider(States.LIVE_OAK_LEAVES),
                     new VirginianaFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
-                    new UmbrellaTrunkPlacer(6, 4, 2, 5, 7),
-                    new ThreeLayerFeature(1, 1, 0, 1, 2, OptionalInt.empty())))
+                    new GiantLiveOakTrunkPlacer(6, 6, 2, 7, 7, 3),
+                    new TwoLayerFeature(0, 0, 0, OptionalInt.of(4)))
                     .setDecorators(ImmutableList.of(ModFeatures.Placements.SPANISH_MOSS_PLACEMENT100,
                             ModFeatures.Placements.CREEPING_FIG_VINE_TRUNK_PLACEMENT025,
                             ModFeatures.Placements.RESURRECTION_FERN_PLACEMENT))
-                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines().build()));
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setIgnoreVines().build())));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> SOUTHERN_LIVE_OAK_TREE_WITHOUT_MOSS = register("southern_live_oak_tree_without_moss",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.LIVE_OAK_LOG),
                     new SimpleBlockStateProvider(States.LIVE_OAK_LEAVES),
@@ -1294,8 +1294,8 @@ public class TreeFeatures {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COOPER_BEECH_TREE = register("cooper_beech_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.COOPER_BEECH_LEAVES),
-                            new BeechFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(0)),
-                            new BeechTrunkPlacer(10, 4, 2, 7, 7, 3),
+                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 4),
+                            new GiantLiveOakTrunkPlacer(6, 6, 2, 7, 7, 3),
                             new TwoLayerFeature(0, 0, 0, OptionalInt.of(4)))
                             .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COOPER_BEECH_BIG_TREE = register("cooper_beech_big_tree",

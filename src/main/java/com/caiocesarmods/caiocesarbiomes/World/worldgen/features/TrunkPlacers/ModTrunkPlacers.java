@@ -58,11 +58,11 @@ public class ModTrunkPlacers {
                     new TrunkPlacerType<>(JapaneseBlackPineTrunkPlacer.CODEC)
             );
 
-    public static final TrunkPlacerType<BeechTrunkPlacer> BEECH =
+    public static final TrunkPlacerType<GiantLiveOakTrunkPlacer> GIANT_LIVE_OAK =
             Registry.register(
                     Registry.TRUNK_REPLACER,
-                    "caiocesarbiomes:beech_trunk",
-                    new TrunkPlacerType<>(BeechTrunkPlacer.CODEC)
+                    "caiocesarbiomes:giant_live_oak_trunk",
+                    new TrunkPlacerType<>(GiantLiveOakTrunkPlacer.CODEC)
             );
 
     static {

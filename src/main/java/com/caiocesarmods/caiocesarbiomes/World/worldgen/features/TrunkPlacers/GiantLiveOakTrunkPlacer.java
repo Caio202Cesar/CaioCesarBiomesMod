@@ -13,13 +13,12 @@ import net.minecraft.world.gen.foliageplacer.FoliagePlacer;
 import net.minecraft.world.gen.trunkplacer.AbstractTrunkPlacer;
 import net.minecraft.world.gen.trunkplacer.TrunkPlacerType;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 import java.util.Set;
 
-public class BeechTrunkPlacer extends AbstractTrunkPlacer {
-    public static final Codec<BeechTrunkPlacer> CODEC =
+public class GiantLiveOakTrunkPlacer extends AbstractTrunkPlacer {
+    public static final Codec<GiantLiveOakTrunkPlacer> CODEC =
             RecordCodecBuilder.create(instance ->
                     getAbstractTrunkCodec(instance)
                             .and(Codec.intRange(6, 10)
@@ -31,18 +30,18 @@ public class BeechTrunkPlacer extends AbstractTrunkPlacer {
                             .and(Codec.intRange(2, 5)
                                     .fieldOf("secondary_branch_length")
                                     .forGetter(tp -> tp.secondaryBranchLength))
-                            .apply(instance, BeechTrunkPlacer::new));
+                            .apply(instance, GiantLiveOakTrunkPlacer::new));
 
     private final int branchCount;
     private final int branchLength;
     private final int secondaryBranchLength;
 
-    public BeechTrunkPlacer(int baseHeight,
-                            int heightRandA,
-                            int heightRandB,
-                            int branchCount,
-                            int branchLength,
-                            int secondaryBranchLength) {
+    public GiantLiveOakTrunkPlacer(int baseHeight,
+                                   int heightRandA,
+                                   int heightRandB,
+                                   int branchCount,
+                                   int branchLength,
+                                   int secondaryBranchLength) {
 
         super(baseHeight, heightRandA, heightRandB);
 
@@ -53,7 +52,7 @@ public class BeechTrunkPlacer extends AbstractTrunkPlacer {
 
     @Override
     protected TrunkPlacerType<?> getPlacerType() {
-        return ModTrunkPlacers.BEECH;
+        return ModTrunkPlacers.GIANT_LIVE_OAK;
     }
 
     @Override
