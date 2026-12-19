@@ -19,12 +19,12 @@ import net.minecraft.world.server.ServerWorld;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class CooperBeechLeaves extends LeavesBlock implements IGrowable {
+public class BeechCooperLeaves extends LeavesBlock implements IGrowable {
     public static final IntegerProperty AGE = BlockStateProperties.AGE_0_1;
     private final Supplier<Block> fallStage;
     private final Supplier<Block> frostDamage;
 
-    public CooperBeechLeaves(LeavesBlock.Properties builder, Supplier<Block> fallStage, Supplier<Block> frostDamage) {
+    public BeechCooperLeaves(LeavesBlock.Properties builder, Supplier<Block> fallStage, Supplier<Block> frostDamage) {
         super(builder);
         this.setDefaultState(this.getDefaultState().with(AGE, 0));
         this.fallStage = fallStage;
