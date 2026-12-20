@@ -474,6 +474,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> POTTED_OCOTEA_SAPLING = BLOCKS.register("potted_ocotea_sapling",
             () -> new FlowerPotBlock(TreeBlocks.OCOTEA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
+
     //Machillus
     public static final RegistryObject<Block> MACHILLUS_LEAVES = registerBlock("machillus_leaves",
             () -> new MachillusLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -487,6 +488,7 @@ public class TreeBlocks {
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> MACHILLUS_SAPLING = registerBlock("machillus_sapling",
             MachillusSapling::new);
+
     //Cinnamon
     public static final RegistryObject<Block> CINNAMON_LEAVES = registerBlock("cinnamon_leaves",
             ModLeaves::new);
