@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.item.custom;
 
 import net.minecraft.block.BlockState;
+import net.minecraft.client.util.ITooltipFlag;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.AxeItem;
 import net.minecraft.item.IItemTier;
@@ -8,10 +9,15 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.text.ITextComponent;
+import net.minecraft.util.text.TextFormatting;
+import net.minecraft.util.text.TranslationTextComponent;
 import net.minecraft.world.World;
 
-public class ChainsawItem extends AxeItem {
+import javax.annotation.Nullable;
+import java.util.List;
 
+public class ChainsawItem extends AxeItem {
     public ChainsawItem(IItemTier tier, float attackDamage, float attackSpeed,
                         Item.Properties properties) {
         super(tier, attackDamage, attackSpeed, properties);
@@ -45,5 +51,12 @@ public class ChainsawItem extends AxeItem {
         }
 
         return false;
+    }
+
+    @Override
+    public void addInformation(ItemStack stack, @Nullable World worldIn, List<ITextComponent> tooltip, ITooltipFlag flagIn) {
+        super.addInformation(stack, worldIn, tooltip, flagIn);
+        tooltip.add(new TranslationTextComponent("tooltip.caiocesarbiomes.chainsaw").mergeStyle(TextFormatting.GRAY));
+
     }
 }

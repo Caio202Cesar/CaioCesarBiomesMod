@@ -1313,10 +1313,13 @@
   "item.caiocesarbiomes.colihue_bamboo": "Vara de bambu-colihue",
   "item.caiocesarbiomes.ficus_latex": "Latex de figueira",
   "item.caiocesarbiomes.sticky_latex": "Latex pegajoso",
+  "item.caiocesarbiomes.chainsaw": "Serra para motosserra",
+  "item.caiocesarbiomes.redstone_chainsaw": "Motoserra de redstone",
 
   "biome.caiocesarbiomes.tropical_island": "Ilha Tropical",
 
   "tooltip.caiocesarbiomes.privet_berries": "☠ Altamente tóxico!!! Não coma. ☠",
+  "tooltip.caiocesarbiomes.chainsaw": "Use para cortar folhas permanentes e troncos enormes.",
 
 
 
