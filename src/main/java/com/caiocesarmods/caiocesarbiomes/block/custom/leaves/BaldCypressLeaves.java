@@ -67,22 +67,25 @@ public class BaldCypressLeaves extends LeavesBlock implements IForgeShearable {
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
-
-        if (pattern == null) {
-            return;
-        }
-
-        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-        float dryness = 1.0F - rainChance;
-
         //Tropical drought response
-        if (dryTropicalStage != null && temp > 0.9F && !isRiver && dryness > 0.85F && random.nextFloat() < dryness) {
+        if (dryTropicalStage != null && temp > 0.9F && !isRiver) {
 
-            BlockState newState = dryTropicalStage.get().getDefaultState()
-                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            DroughtPattern pattern = DroughtPatternRegistry.get(biome);
 
-            worldIn.setBlockState(pos, newState, 2);
+            if (pattern == null) {
+                return;
+            }
+
+            float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
+            float dryness = 1.0F - rainChance;
+
+            if (dryness > 0.85F && random.nextFloat() < dryness) {
+
+                BlockState newState = dryTropicalStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
+                        .with(LeavesBlock.PERSISTENT, persistent);
+
+                worldIn.setBlockState(pos, newState, 2);
+            }
         }
 
         if (fallStage != null) {
