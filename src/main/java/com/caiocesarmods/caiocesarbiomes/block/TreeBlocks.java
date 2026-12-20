@@ -221,14 +221,13 @@ public class TreeBlocks {
     public static final RegistryObject<Block> POHUTUKAWA_LEAVES = registerBlock("pohutukawa_leaves",
             () -> new PohutukawaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.POHUTUKAWA_FLOWERING_LEAVES, ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
+                    TreeBlocks.POHUTUKAWA_FLOWERING_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     public static final RegistryObject<Block> POHUTUKAWA_FLOWERING_LEAVES = registerBlock("pohutukawa_flowering_leaves",
-            () -> new BuddingLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new PohutukawaFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     TreeBlocks.POHUTUKAWA_LEAVES,
-                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) <= 11,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 8));
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
     public static final RegistryObject<Block> POHUTUKAWA_BEARD = registerBlock("pohutukawa_beard",
             () -> new PohutukawaBeardBlock(AbstractBlock.Properties.create(Material.PLANTS, MaterialColor.BROWN)
                     .tickRandomly().hardnessAndResistance(0.4F).notSolid().sound(SoundType.VINE)));
@@ -2487,6 +2486,9 @@ public class TreeBlocks {
 
     public static final RegistryObject<Block> MOCK_PRIVET_LEAVES = registerBlock("mock_privet_leaves",
             () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_FLOWERING_LEAVES));
+    public static final RegistryObject<Block> MOCK_PRIVET_FLOWERING_LEAVES = registerBlock("mock_privet_flowering_leaves",
+            () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_FRUITING_LEAVES));
     public static final RegistryObject<Block> MOCK_PRIVET_FRUITING_LEAVES = registerBlock("mock_privet_fruiting_leaves",
             () -> new PrivetFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -2494,6 +2496,14 @@ public class TreeBlocks {
     public static final RegistryObject<Block> MOCK_PRIVET_SAPLING = registerBlock("mock_privet_sapling",
             MockPrivetSapling::new);
 
+    public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_LEAVES = registerBlock("narrow_leaved_mock_privet_leaves",
+            () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.NARROW_LEAVED_MOCK_PRIVET_FRUITING_LEAVES));
+    public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_FRUITING_LEAVES = registerBlock("narrow_leaved_mock_privet_fruiting_leaves",
+            () -> new PrivetFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.NARROW_LEAVED_MOCK_PRIVET_LEAVES));
+    public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_SAPLING = registerBlock("narrow_leaved_mock_privet_sapling",
+            MockPrivetSapling::new);
 
     //Subtropical Laurel Forest
     public static final RegistryObject<Block> LYCHEE_LEAVES = registerBlock("lychee_leaves",
