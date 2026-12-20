@@ -1,5 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
@@ -51,43 +53,63 @@ public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable 
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
+        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
+
         //Branches cannot be harvested as blocks (they drop stick and saplings only).
         //Branches only regrow where there are no frosts to kill them.
         if (nextStage != null) {
-            if ("SPRING".equals(currentSeason)) {
-                if (temp > 0.5 && random.nextInt(45) == 0) {
-
-                    BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-                    worldIn.setBlockState(pos, newState, 2);
-
+            if (temp > 0.9F) {
+                if (pattern == null) {
+                    return;
                 }
 
-                if (temp > 0.7 && random.nextInt(15) == 0) {
+                float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
 
-                    BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+                if (rainChance > 0.29F && random.nextFloat() < rainChance) {
+
+                    BlockState newState = nextStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
-
                 }
 
-            } else if ("SUMMER".equals(currentSeason) || "FALL".equals(currentSeason)) {
-                if (random.nextInt(5) == 0) {
+            }
+
+            if (temp < 0.89F){
+                if ("SPRING".equals(currentSeason)) {
+                    if (temp > 0.5 && random.nextInt(45) == 0) {
 
                     BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                     worldIn.setBlockState(pos, newState, 2);
+
+                    }
+
+                    if (temp > 0.7 && random.nextInt(15) == 0) {
+
+                    BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+
+                    }
+
+                } else if ("SUMMER".equals(currentSeason) || "FALL".equals(currentSeason)) {
+                    if (random.nextInt(5) == 0) {
+
+                    BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                    }
                 }
             }
         }
 
-        if (frostDamage != null && random.nextInt(15) == 0) {
-            if (temp < 0.5F) {
-                if ("WINTER".equals(currentSeason) || "LATE_FALL".equals(currentPhase)) {
-                    BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+        if (frostDamage != null && temp < 0.5F && random.nextInt(15) == 0) {
+            if ("WINTER".equals(currentSeason) || "LATE_FALL".equals(currentPhase)) {
+                BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
+                        .with(LeavesBlock.PERSISTENT, persistent);
 
-                    worldIn.setBlockState(pos, newState, 2);
-                }
+                worldIn.setBlockState(pos, newState, 2);
             }
         }
     }

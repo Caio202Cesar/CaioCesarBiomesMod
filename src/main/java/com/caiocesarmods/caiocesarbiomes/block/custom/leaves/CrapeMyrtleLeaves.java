@@ -55,18 +55,19 @@ public class CrapeMyrtleLeaves extends LeavesBlock implements IForgeShearable {
 
         DroughtPattern pattern = DroughtPatternRegistry.get(biome);
 
-        if (pattern == null) {
-            return;
-        }
-
-        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-        float dryness = 1.0F - rainChance;
-
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
         //Pattern for tropical zones (flowering year around, only going dormant when it is dry enough)
         if (temp > 0.9F) {
+
+            if (pattern == null) {
+                return;
+            }
+
+            float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
+            float dryness = 1.0F - rainChance;
+
             //Drought Response
             if (dormantStage != null && dryness > 0.85F && random.nextFloat() < dryness) {
 
