@@ -58,8 +58,8 @@ public class MachillusLeaves extends LeavesBlock implements IForgeShearable {
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
         if (floweringStage != null) {
-            if (("LATE_WINTER".equals(currentPhase) && random.nextInt(55) == 0)
-                    || ("SPRING".equals(currentSeason) || "EARLY_SUMMER".equals(currentPhase))) {
+            if (("LATE_WINTER".equals(currentPhase) || "SPRING".equals(currentSeason) || "EARLY_SUMMER".equals(currentPhase))
+                    && random.nextInt(55) == 0) {
 
                 BlockState newState = floweringStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
