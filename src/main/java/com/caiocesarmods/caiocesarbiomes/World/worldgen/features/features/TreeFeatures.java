@@ -2553,7 +2553,7 @@ public class TreeFeatures {
         protected static final BlockState PHOEBE_ZHENNAN_LEAVES = TreeBlocks.PHOEBE_ZHENNAN_LEAVES.get().getDefaultState();
 
         protected static final BlockState AGATHIS_LOG = ModWood.AGATHIS_LOG.get().getDefaultState();
-        protected static final BlockState AGATHIS_LEAVES = TreeBlocks.AGATHIS_LEAVES.get().getDefaultState();
+        protected static final BlockState AGATHIS_LEAVES = Conifers.AGATHIS_LEAVES.get().getDefaultState();
 
         protected static final BlockState BLACKWOOD_ACACIA_LOG = ModWood.BLACKWOOD_ACACIA_LOG.get().getDefaultState();
         protected static final BlockState BLACKWOOD_ACACIA_LEAVES = TreeBlocks.BLACKWOOD_ACACIA_LEAVES.get().getDefaultState();

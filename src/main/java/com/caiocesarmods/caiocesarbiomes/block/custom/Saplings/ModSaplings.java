@@ -1,5 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.Saplings;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
 import net.minecraft.client.renderer.RenderType;
@@ -12,6 +14,10 @@ public class ModSaplings {
     public static void registerRenderLayer() {
         RenderTypeLookup.setRenderLayer(FruitTrees.ACEROLA_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(FruitTrees.POTTED_ACEROLA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.AGATHIS_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(TreeBlocks.ALEPPO_PINE_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Deciduous.JAPANESE_MAPLE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Deciduous.POTTED_JAPANESE_MAPLE_SAPLING.get(), RenderType.getCutout());
