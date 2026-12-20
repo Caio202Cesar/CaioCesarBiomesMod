@@ -78,7 +78,7 @@ public class PohutukawaFloweringLeaves extends LeavesBlock implements IGrowable 
 
         if (nextStage != null) {
             if ((temp > 0.95F && age == 0 && random.nextInt(55) == 0)
-                    || (!"SUMMER".equals(currentSeason) && random.nextInt(5) == 0)) {
+                    || (!"SUMMER".equals(currentSeason) && random.nextInt(25) == 0)) {
 
                 BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 

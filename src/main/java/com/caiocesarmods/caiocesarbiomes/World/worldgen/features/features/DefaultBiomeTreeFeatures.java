@@ -259,11 +259,11 @@ public class DefaultBiomeTreeFeatures {
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(10, 0.5F, 6))));
 
-    public static final ConfiguredFeature<?, ?> LOWLAND_BADLANDS_VEGETATION = register("lowland_badlands_vegetation",
+    public static final ConfiguredFeature<?, ?> BADLANDS_RIPARIAN_VEGETATION = register("badlands_lowlands_vegetation",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(JUNIPER_TREE.withChance(0.3F),
-                            MESQUITE_TREE.withChance(0.2F), MESQUITE_FANCY_TREE.withChance(0.2F),
-                            FREMONT_POPLAR_TREE.withChance(0.34F)), PINYON_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
-                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(6, 0.1F, 1))));
+                            MESQUITE_TREE.withChance(0.2F), MESQUITE_FANCY_TREE.withChance(0.2F), PINYON_TREE.withChance(0.3F),
+                            ANCIENT_FREMONT_POPLAR_TREE.withChance(0.34F)), FREMONT_POPLAR_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
+                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(35, 0.1F, 5))));
 
     public static final ConfiguredFeature<?, ?> WOODED_BADLANDS_VEGETATION = register("wooded_badlands_vegetation",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(PONDEROSA_PINE_TREE_TALL.withChance(0.42F),

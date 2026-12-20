@@ -118,8 +118,10 @@ public class CaioCesarBiomesMod
         TussockTundraBiome.register(eventBus);
         SubtropicalEucalyptusForestBiome.register(eventBus);
         EucalyptusPlainsBiome.register(eventBus);
+
         EucalyptusPlainsBeach.register(eventBus);
         EucalyptusPlainsRiver.register(eventBus);
+
         HotMediterraneanBeachBiome.register(eventBus);
 
         HotLaurelSubtropicalForestBiome.register(eventBus);
@@ -196,6 +198,8 @@ public class CaioCesarBiomesMod
         AspenForest.register(eventBus);
 
         SavannaRiver.register(eventBus);
+
+        BadlandsRiver.register(eventBus);
 
         // Register ourselves for server and other game events we are interested in
         MinecraftForge.EVENT_BUS.register(this);

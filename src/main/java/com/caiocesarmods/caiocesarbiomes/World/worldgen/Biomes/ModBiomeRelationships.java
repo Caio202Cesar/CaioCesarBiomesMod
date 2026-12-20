@@ -456,6 +456,26 @@ public class ModBiomeRelationships {
                 ModBiomes.SUBTROPICAL_DESERT_OASIS,
                 ModBiomes.SUBTROPICAL_DESERT_RIVER);
 
+        /// Badlands
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.BADLANDS,
+                ModBiomes.BADLANDS_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.BADLANDS_PLATEAU,
+                ModBiomes.BADLANDS_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.ERODED_BADLANDS,
+                ModBiomes.BADLANDS_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.MODIFIED_BADLANDS_PLATEAU,
+                ModBiomes.BADLANDS_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.WOODED_BADLANDS_PLATEAU,
+                ModBiomes.BADLANDS_RIVER);
+        BiomeRelationshipRegistry.registerRiver(
+                Biomes.MODIFIED_WOODED_BADLANDS_PLATEAU,
+                ModBiomes.BADLANDS_RIVER);
+
         /// Tundra
         BiomeRelationshipRegistry.registerBeach(
                 ModBiomes.TUSSOCK_TUNDRA,

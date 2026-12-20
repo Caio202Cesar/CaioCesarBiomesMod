@@ -71,6 +71,9 @@ public class ModBiomes {
     public static final ResourceLocation SAHEL_RIVER =
             new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "sahel_river");
 
+    public static final ResourceLocation BADLANDS_RIVER =
+            new ResourceLocation(CaioCesarBiomesMod.MOD_ID, "badlands_river");
+
     ///Tropical domain
     //Humid Tropical
     public static final ResourceLocation TROPICAL_BAMBOO_MARSH =
