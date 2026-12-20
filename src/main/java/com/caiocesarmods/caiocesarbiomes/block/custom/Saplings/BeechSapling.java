@@ -124,9 +124,9 @@ public class BeechSapling extends SaplingBlock {
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
             if (random.nextInt(10) == 0) {
-                return TreeFeatures.COOPER_BEECH_TREE;
+                return TreeFeatures.WEEPING_COOPER_BEECH_TREE;
             } else {
-                return TreeFeatures.BEECH_TREE;
+                return TreeFeatures.WEEPING_BEECH_TREE;
             }
         }
 

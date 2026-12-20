@@ -1267,34 +1267,44 @@ public class TreeFeatures {
                     new TwoLayerFeature(1, 1, 2)))
                     .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build()));
 
-    //Cooper Beech Tree
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BEECH_TREE = register("beech_big_tree",
+    ///Beech Tree
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BEECH_BIG_TREE = register("big_beech_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.BEECH_LEAVES),
                     new YewFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
-                    new StraightTrunkPlacer(8, 3, 2),
+                    new GiantTrunkPlacer(8, 3, 2),
                     new TwoLayerFeature(2, 0, 2))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BEECH_BIG_TREE = register("beech_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
-                    new SimpleBlockStateProvider(States.BEECH_LEAVES),
-                    new WeepingFoliagePlacer(FeatureSpread.create(1), FeatureSpread.create(0)),
-                    new BigFancyTrunkPlacer(4, 11, 0),
-                    new TwoLayerFeature(0, 0, 0, OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COOPER_BEECH_BIG_TREE = register("cooper_beech_big_tree",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> WEEPING_BEECH_TREE = register("weeping_beech_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.WILLOW_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.WEEPING_WILLOW_LEAVES),
+                    new WeepingFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
+                    new FancyTrunkPlacer(3, 11, 0),
+                    new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
+                    .setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+    //Cooper variant
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COOPER_BEECH_BIG_TREE = register("big_cooper_beech_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.COOPER_BEECH_LEAVES),
                     new YewFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
                     new GiantTrunkPlacer(8, 3, 2),
                     new TwoLayerFeature(2, 0, 2))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COOPER_BEECH_TREE = register("cooper_beech_tree",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> WEEPING_COOPER_BEECH_TREE = register("weeping_cooper_beech_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BEECH_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.COOPER_BEECH_LEAVES),
+                    new WeepingFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0)),
+                    new FancyTrunkPlacer(3, 11, 0),
+                    new TwoLayerFeature(0, 0, 0, OptionalInt.of(4))))
+                    .setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+   /* Unused model
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> OLD_BEECH_MODEL = register("old_beech_model",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.COOPER_BEECH_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 4),
                     new MegaJungleTrunkPlacer(6, 2, 0),
                     new TwoLayerFeature(0, 0, 0,
-                            OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                            OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));*/
 
     //mediterranean dry scrub
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> SYCAMORE_FIG_TREE = register("sycamore_fig_tree",
