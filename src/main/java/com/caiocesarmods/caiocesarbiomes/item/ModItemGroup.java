@@ -4,6 +4,7 @@ import com.caiocesarmods.caiocesarbiomes.block.MiscBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 
@@ -45,7 +46,42 @@ public class ModItemGroup {
 
     };
 
-    public static final ItemGroup TREES = new ItemGroup("CaioCesarBiomes:Trees")
+    public static final ItemGroup CONIFER = new ItemGroup("CaioCesarBiomes:ConiferTrees")
+    {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(Conifers.COOK_PINE_SAPLING.get());
+        }
+    };
+
+    public static final ItemGroup EVERGREEN = new ItemGroup("CaioCesarBiomes:EvergreenTrees")
+    {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(TreeBlocks.DATE_SAPLING.get());
+        }
+
+    };
+
+    public static final ItemGroup FRUIT_TREE = new ItemGroup("CaioCesarBiomes:FruitTrees")
+    {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(TreeBlocks.DATE_SAPLING.get());
+        }
+
+    };
+
+    public static final ItemGroup FLOWERING = new ItemGroup("CaioCesarBiomes:FloweringTrees")
+    {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(TreeBlocks.DATE_SAPLING.get());
+        }
+
+    };
+
+    public static final ItemGroup DECIDUOUS = new ItemGroup("CaioCesarBiomes:DeciduousTrees")
     {
         @Override
         public ItemStack createIcon() {

@@ -24,6 +24,7 @@ public class CaiocesarbiomesModBlocks$BlocksClientSideHandler {
 
     @SubscribeEvent
     public static void clientSetup(FMLClientSetupEvent event) {
+        ModSaplings.registerRenderLayer();
 
         DesertRosePlant.registerRenderLayer();
         CreepingFigVine.registerRenderLayer();

@@ -7,6 +7,8 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -2529,7 +2531,7 @@ public class TreeFeatures {
 
     public static final class States {
         protected static final BlockState ACEROLA_LOG = ModWood.ACEROLA_LOG.get().getDefaultState();
-        protected static final BlockState ACEROLA_LEAVES = TreeBlocks.ACEROLA_LEAVES.get().getDefaultState();
+        protected static final BlockState ACEROLA_LEAVES = FruitTrees.ACEROLA_LEAVES.get().getDefaultState();
 
         protected static final BlockState MYRTACEAE_LOG = ModWood.MYRTACEAE_LOG.get().getDefaultState();
         protected static final BlockState LILLY_PILLY_LEAVES = TreeBlocks.LILLY_PILLY_LEAVES.get().getDefaultState();
@@ -2664,8 +2666,8 @@ public class TreeFeatures {
         protected static final BlockState BAOBAB_LEAVES = TreeBlocks.BAOBAB_LEAVES.get().getDefaultState();
 
         protected static final BlockState ASPEN_LOG = ModWood.ASPEN_LOG.get().getDefaultState();
-        protected static final BlockState ASPEN_LEAVES = TreeBlocks.ASPEN_LEAVES.get().getDefaultState();
-        protected static final BlockState ASPEN_TAIGA_SPRING_BRANCHES = TreeBlocks.ASPEN_BRANCHES.get().getDefaultState();
+        protected static final BlockState ASPEN_LEAVES = Deciduous.ASPEN_LEAVES.get().getDefaultState();
+        protected static final BlockState ASPEN_TAIGA_SPRING_BRANCHES = Deciduous.ASPEN_BRANCHES.get().getDefaultState();
 
         protected static final BlockState BISMARCK_PALM_LOG = ModWood.BISMARCK_PALM_LOG.get().getDefaultState();
         protected static final BlockState BISMARCK_PALM_LEAVES = TreeBlocks.BISMARCK_PALM_LEAVES.get().getDefaultState();
@@ -2849,8 +2851,8 @@ public class TreeFeatures {
         protected static final BlockState OAK_LEAVES = Blocks.OAK_LEAVES.getDefaultState();
 
         protected static final BlockState JAPANESE_MAPLE_LOG = ModWood.MAPLE_LOG.get().getDefaultState();
-        protected static final BlockState JAPANESE_MAPLE_LEAVES = TreeBlocks.JAPANESE_MAPLE_LEAVES.get().getDefaultState();
-        protected static final BlockState RED_MAPLE_LEAVES = TreeBlocks.RED_MAPLE_LEAVES.get().getDefaultState();
+        protected static final BlockState JAPANESE_MAPLE_LEAVES = Deciduous.JAPANESE_MAPLE_LEAVES.get().getDefaultState();
+        protected static final BlockState RED_MAPLE_LEAVES = Deciduous.RED_MAPLE_LEAVES.get().getDefaultState();
 
         protected static final BlockState MULBERRY_LOG = ModWood.MULBERRY_LOG.get().getDefaultState();
         protected static final BlockState MULBERRY_LEAVES = TreeBlocks.MULBERRY_LEAVES.get().getDefaultState();

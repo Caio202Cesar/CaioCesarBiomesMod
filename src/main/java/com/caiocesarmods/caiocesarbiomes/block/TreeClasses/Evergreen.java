@@ -32,7 +32,7 @@ public class Evergreen {
 
     private static <T extends Block> void registerBlockItem(String name, RegistryObject<T> block) {
         ModItems.ITEMS.register(name, () -> new BlockItem(block.get(),
-                new Item.Properties().group(ModItemGroup.TREES)));
+                new Item.Properties().group(ModItemGroup.EVERGREEN)));
     }
 
     public static void register(IEventBus eventBus) {
