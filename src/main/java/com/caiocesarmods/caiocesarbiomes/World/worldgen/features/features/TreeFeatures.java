@@ -6,6 +6,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.*;
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -2596,7 +2597,7 @@ public class TreeFeatures {
         protected static final BlockState COLIHUE_BAMBOO_LEAVES = TreeBlocks.COLIHUE_BAMBOO_LEAVES.get().getDefaultState();
 
         protected static final BlockState PATAGONIAN_CYPRESS_LOG = ModWood.PATAGONIAN_CYPRESS_LOG.get().getDefaultState();
-        protected static final BlockState PATAGONIAN_CYPRESS_LEAVES = TreeBlocks.PATAGONIAN_CYPRESS_LEAVES.get().getDefaultState();
+        protected static final BlockState PATAGONIAN_CYPRESS_LEAVES = Conifers.PATAGONIAN_CYPRESS_LEAVES.get().getDefaultState();
 
         protected static final BlockState TEAK_LOG = ModWood.TEAK_LOG.get().getDefaultState();
         protected static final BlockState TEAK_LEAVES = TreeBlocks.TEAK_LEAVES.get().getDefaultState();
@@ -2757,11 +2758,11 @@ public class TreeFeatures {
         protected static final BlockState MOUNTAIN_HEMLOCK_LEAVES = TreeBlocks.MOUNTAIN_HEMLOCK_LEAVES.get().getDefaultState();
 
         protected static final BlockState ARAUCARIA_LOG = ModWood.ARAUCARIA_LOG.get().getDefaultState();
-        protected static final BlockState COOK_PINE_LEAVES = TreeBlocks.COOK_PINE_LEAVES.get().getDefaultState();
-        protected static final BlockState NORFOLK_PINE_LEAVES = TreeBlocks.NORFOLK_PINE_LEAVES.get().getDefaultState();
-        protected static final BlockState MONKEY_PUZZLE_LEAVES = TreeBlocks.MONKEY_PUZZLE_LEAVES.get().getDefaultState();
-        protected static final BlockState BUNYA_PINE_LEAVES = TreeBlocks.BUNYA_PINE_LEAVES.get().getDefaultState();
-        protected static final BlockState HOOP_PINE_LEAVES = TreeBlocks.HOOP_PINE_LEAVES.get().getDefaultState();
+        protected static final BlockState COOK_PINE_LEAVES = Conifers.COOK_PINE_LEAVES.get().getDefaultState();
+        protected static final BlockState NORFOLK_PINE_LEAVES = Conifers.NORFOLK_PINE_LEAVES.get().getDefaultState();
+        protected static final BlockState MONKEY_PUZZLE_LEAVES = Conifers.MONKEY_PUZZLE_LEAVES.get().getDefaultState();
+        protected static final BlockState BUNYA_PINE_LEAVES = Conifers.BUNYA_PINE_LEAVES.get().getDefaultState();
+        protected static final BlockState HOOP_PINE_LEAVES = Conifers.HOOP_PINE_LEAVES.get().getDefaultState();
 
         protected static final BlockState HOLM_OAK_LOG = ModWood.HOLM_OAK_LOG.get().getDefaultState();
         protected static final BlockState HOLM_OAK_LEAVES = TreeBlocks.HOLM_OAK_LEAVES.get().getDefaultState();
@@ -2835,7 +2836,7 @@ public class TreeFeatures {
         protected static final BlockState STRAWBERRY_TREE_LEAVES = TreeBlocks.STRAWBERRY_TREE_LEAVES.get().getDefaultState();
 
         protected static final BlockState ITALIAN_CYPRESS_LOG = ModWood.ITALIAN_CYPRESS_LOG.get().getDefaultState();
-        protected static final BlockState ITALIAN_CYPRESS_LEAVES = TreeBlocks.ITALIAN_CYPRESS_LEAVES.get().getDefaultState();
+        protected static final BlockState ITALIAN_CYPRESS_LEAVES = Conifers.ITALIAN_CYPRESS_LEAVES.get().getDefaultState();
 
         protected static final BlockState RED_KAPOK_LEAVES = TreeBlocks.RED_KAPOK_LEAVES.get().getDefaultState();
         protected static final BlockState JUNGLE_LOG = Blocks.JUNGLE_LOG.getDefaultState();

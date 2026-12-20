@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.Saplings;
 
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import net.minecraft.block.*;
 import net.minecraft.block.trees.Tree;
 import net.minecraft.client.renderer.RenderType;
@@ -33,8 +34,8 @@ public class ItalianCypressSapling extends SaplingBlock {
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
 
     }
 
