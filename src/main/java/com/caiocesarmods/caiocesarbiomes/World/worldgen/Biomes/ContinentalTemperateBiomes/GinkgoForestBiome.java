@@ -26,10 +26,10 @@ public class GinkgoForestBiome {
             = DeferredRegister.create(ForgeRegistries.BIOMES, CaioCesarBiomesMod.MOD_ID);
 
     public static final RegistryObject<Biome> GINKGO_FOREST = BIOMES.register("ginkgo_forest",
-            () -> makeGinkgoForestBiome(() -> ConfiguredSurfaceBuilders.MOUNTAIN, 0.1F, 0.2F, false));
+            () -> makeGinkgoForestBiome(() -> ConfiguredSurfaceBuilders.GRASS, 0.1F, 0.2F, false));
 
     public static final RegistryObject<Biome> GIANT_GINKGO_FOREST = BIOMES.register("giant_ginkgo_forest",
-            () -> makeGinkgoForestBiome(() -> ConfiguredSurfaceBuilders.MOUNTAIN, 0.1F, 0.2F, true));
+            () -> makeGinkgoForestBiome(() -> ConfiguredSurfaceBuilders.GRASS, 0.1F, 0.2F, true));
 
     private static Biome makeGinkgoForestBiome(final Supplier<ConfiguredSurfaceBuilder<?>> surfaceBuilder, float depth, float scale, boolean isGiantVariant) {
 
