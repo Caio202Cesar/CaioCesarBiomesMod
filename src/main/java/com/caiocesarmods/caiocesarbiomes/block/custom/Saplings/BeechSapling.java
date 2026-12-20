@@ -123,7 +123,11 @@ public class BeechSapling extends SaplingBlock {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
+            if (random.nextInt(10) == 0) {
                 return TreeFeatures.COOPER_BEECH_TREE;
+            } else {
+                return TreeFeatures.BEECH_TREE;
+            }
         }
 
         /**
@@ -134,7 +138,11 @@ public class BeechSapling extends SaplingBlock {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getHugeTreeFeature(Random rand) {
-            return TreeFeatures.COOPER_BEECH_BIG_TREE;
+            if (rand.nextInt(10) == 0) {
+                return TreeFeatures.COOPER_BEECH_BIG_TREE;
+            } else {
+                return TreeFeatures.BEECH_BIG_TREE;
+            }
         }
     }
 }

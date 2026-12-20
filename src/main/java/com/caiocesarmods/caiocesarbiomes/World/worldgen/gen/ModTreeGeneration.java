@@ -156,7 +156,7 @@ public class ModTreeGeneration {
             base.add(() -> DefaultBiomeTreeFeatures.BIRCH_FOREST_EXTRA_VEGETATION
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(
-                            new AtSurfaceWithExtraConfig(6, 0.1f, 1))));
+                            new AtSurfaceWithExtraConfig(1, 0.1f, 1))));
         }
 
         if (key.equals(RegistryKey.getOrCreateKey(Registry.BIOME_KEY, Biomes.MOUNTAINS.getLocation()))
