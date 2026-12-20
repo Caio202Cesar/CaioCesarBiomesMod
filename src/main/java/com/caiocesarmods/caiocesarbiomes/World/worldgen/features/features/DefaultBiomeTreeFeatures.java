@@ -353,7 +353,7 @@ public class DefaultBiomeTreeFeatures {
                             APPLE_TREE1.withChance(0.2F), APPLE_TREE2.withChance(0.2F), PLANE_TREE.withChance(0.2F),
                             WEEPING_COOPER_BEECH_TREE.withChance(0.2F), WEEPING_BEECH_TREE.withChance(0.2F), COOPER_BEECH_BIG_TREE.withChance(0.2F),
                             BEECH_BIG_TREE.withChance(0.2F)), PLANE_FANCY_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
-                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(5, 0.1F, 1))));
+                    .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(30, 0.1F, 1))));
 
     public static final ConfiguredFeature<?, ?> TEMPERATE_FRUIT_TREES = register("temperate_fruit_trees", Feature.RANDOM_SELECTOR
             .withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(PINK_CRABAPPLE_TREE.withChance(0.5F), CHERRY_PLUM_TREE.withChance(0.1F),
