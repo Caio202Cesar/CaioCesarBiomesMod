@@ -476,6 +476,19 @@ public class ModBiomeRelationships {
                 Biomes.MODIFIED_WOODED_BADLANDS_PLATEAU,
                 ModBiomes.BADLANDS_RIVER);
 
+        /// Moutain
+        BiomeRelationshipRegistry.register(
+                Biomes.MOUNTAINS,
+                Biomes.WOODED_HILLS,
+                RelationshipType.EDGE,
+                2,
+                25,
+                6,
+                0,
+                false,
+                false,
+                null);
+
         /// Tundra
         BiomeRelationshipRegistry.registerBeach(
                 ModBiomes.TUSSOCK_TUNDRA,
