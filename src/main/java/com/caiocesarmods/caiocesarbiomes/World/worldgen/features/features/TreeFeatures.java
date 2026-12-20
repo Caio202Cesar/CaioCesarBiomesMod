@@ -2535,7 +2535,7 @@ public class TreeFeatures {
 
         protected static final BlockState LAUREL_LOG = ModWood.LAUREL_LOG.get().getDefaultState();
         protected static final BlockState AVOCADO_LEAVES = TreeBlocks.AVOCADO_LEAVES.get().getDefaultState();
-        protected static final BlockState MACHILLUS_LEAVES = TreeBlocks.MACHILLUS_LEAVES.get().getDefaultState();
+        protected static final BlockState MACHILLUS_LEAVES = TreeBlocks.MACHILLUS_FLOWERING_LEAVES.get().getDefaultState();
         protected static final BlockState OCOTEA_LEAVES = TreeBlocks.OCOTEA_LEAVES.get().getDefaultState();
         protected static final BlockState CALIFORNIA_LAUREL_LEAVES = TreeBlocks.CALIFORNIA_LAUREL_LEAVES.get().getDefaultState();
         protected static final BlockState REDBAY_LEAVES = TreeBlocks.REDBAY_LEAVES.get().getDefaultState();

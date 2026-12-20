@@ -1,5 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -7,6 +9,7 @@ import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
+import net.minecraft.world.World;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
@@ -25,6 +28,11 @@ public class PohutukawaLeaves extends LeavesBlock implements IForgeShearable {
 
     }
 
+    private static boolean isSummerColdBurning(World world, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(world, pos));
+        return heat == SummerHeat.ICY || heat == SummerHeat.TUNDRA_COLD;
+    }
+
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
@@ -41,10 +49,13 @@ public class PohutukawaLeaves extends LeavesBlock implements IForgeShearable {
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
 
-        if ("SUMMER".equals(currentSeason) && floweringStage != null && random.nextInt(15) == 0) {
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature(pos);
 
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
+        if ("SUMMER".equals(currentSeason) && floweringStage != null && random.nextInt(15) == 0) {
 
             BlockState newState = floweringStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
@@ -52,18 +63,13 @@ public class PohutukawaLeaves extends LeavesBlock implements IForgeShearable {
 
         }
 
-        Biome biome = worldIn.getBiome(pos);
-        float temp = biome.getTemperature(pos);
-
-        if (temp < 0.74 && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(35) == 0) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        //Frost damage
+        if (frostDamage != null && (("WINTER".equals(currentSeason) && temp < 0.75F) ||
+                isSummerColdBurning(worldIn, pos)) && random.nextInt(15) == 0) {
 
             BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
-
         }
     }
 

@@ -477,13 +477,14 @@ public class TreeBlocks {
     //Machillus
     public static final RegistryObject<Block> MACHILLUS_LEAVES = registerBlock("machillus_leaves",
             () -> new MachillusLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MACHILLUS_FLOWERING_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.MACHILLUS_FLOWERING_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> MACHILLUS_FLOWERING_LEAVES = registerBlock("machillus_flowering_leaves",
-            () -> new BuddingLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MACHILLUS_LEAVES,
-                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) <= 11,
-                    (world, pos) -> HardinessZones.getZone(world, pos) <= 7));
+            () -> new MachillusFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.MACHILLUS_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> MACHILLUS_SAPLING = registerBlock("machillus_sapling",
             MachillusSapling::new);
     //Cinnamon
@@ -843,8 +844,11 @@ public class TreeBlocks {
             () -> new FremontPoplarAutumnLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.FREMONT_POPLAR_BRANCHES));
     public static final RegistryObject<Block> FREMONT_POPLAR_BRANCHES = registerBlock("fremont_poplar_branches",
-            () -> new FremontPoplarWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.FREMONT_POPLAR_LEAVES));
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    TreeBlocks.FREMONT_POPLAR_LEAVES,
+                    ModBlocks.DEAD_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
     public static final RegistryObject<Block> FREMONT_POPLAR_SAPLING = registerBlock("fremont_poplar_sapling",
             FremontPoplarSapling::new);
     @SuppressWarnings("deprecation")

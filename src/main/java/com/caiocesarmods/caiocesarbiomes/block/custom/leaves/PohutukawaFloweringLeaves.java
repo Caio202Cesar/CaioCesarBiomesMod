@@ -94,7 +94,7 @@ public class PohutukawaFloweringLeaves extends LeavesBlock implements IGrowable 
         }
 
         //Frost damage
-        if (frostDamage != null && (("WINTER".equals(currentSeason) && temp < 0.74F) ||
+        if (frostDamage != null && (("WINTER".equals(currentSeason) && temp < 0.75F) ||
                 isSummerColdBurning(worldIn, pos)) && random.nextInt(15) == 0) {
 
             BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
