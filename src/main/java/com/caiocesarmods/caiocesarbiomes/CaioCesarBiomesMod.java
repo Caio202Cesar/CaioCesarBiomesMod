@@ -24,7 +24,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.ModTreeDecorators;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.gen.ModBiomeGeneration;
 import com.caiocesarmods.caiocesarbiomes.block.*;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.*;
 import com.caiocesarmods.caiocesarbiomes.client.renderer.entity.DesertMerchantRenderer;
 import com.caiocesarmods.caiocesarbiomes.client.renderer.entity.MediterraneanMerchantRenderer;
 import com.caiocesarmods.caiocesarbiomes.container.ModContainers;
@@ -81,6 +81,10 @@ public class CaioCesarBiomesMod
         ModPlants.register(eventBus);
         TreeBlocks.register(eventBus);
         Conifers.register(eventBus);
+        Deciduous.register(eventBus);
+        Evergreen.register(eventBus);
+        FloweringTrees.register(eventBus);
+        FruitTrees.register(eventBus);
         ModWood.register(eventBus);
         MiscBlocks.register(eventBus);
         ModTreeDecorators.register(eventBus);

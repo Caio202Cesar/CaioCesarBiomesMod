@@ -1,7 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.ModLeaves;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.MonkeyPuzzleLeaves;
@@ -110,6 +109,4 @@ public class Conifers {
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
     }
-
-
 }
