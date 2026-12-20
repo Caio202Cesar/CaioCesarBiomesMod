@@ -463,7 +463,8 @@ public class DefaultBiomeTreeFeatures {
     public static final ConfiguredFeature<?, ?> TREES_TEMPERATE_RAINFOREST = register("trees_temperate_rainforest",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(
                     COOPER_BEECH_TREE.withChance(0.2F), BEECH_TREE.withChance(0.2F), COOPER_BEECH_BIG_TREE.withChance(0.2F),
-                            BEECH_BIG_TREE.withChance(0.2F), OAK_TREE_WITH_IVY.withChance(0.2F),
+                            BEECH_BIG_TREE.withChance(0.2F), OAK_TREE_WITH_IVY.withChance(0.2F), WALNUT_TREE.withChance(0.2F),
+                            WALNUT_FANCY_TREE.withChance(0.2F),
                             FANCY_OAK_TREE_WITH_IVY.withChance(0.2F), FANCY_OAK.withChance(0.2F),
                             OAK_BEES_002.withChance(0.2F), FANCY_OAK_BEES_005.withChance(0.2F),
                             RED_OAK_FANCY_TREE.withChance(0.2F), HAZELNUT_TREE.withChance(0.2F),
@@ -484,9 +485,15 @@ public class DefaultBiomeTreeFeatures {
     ///Mountain
     public static final ConfiguredFeature<?, ?> MOUNTAIN_EXTRA_VEGETATION = register("mountain_extra_vegetation",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(BLUE_SPRUCE.withChance(0.078F),
-                            HAWTHORN_TREE.withChance(0.012F), ROWAN_TREE.withChance(0.012F),
+                            HAWTHORN_TREE.withChance(0.012F), ROWAN_TREE.withChance(0.012F), COOPER_BEECH_TREE.withChance(0.012F),
+                            BEECH_TREE.withChance(0.012F), COOPER_BEECH_BIG_TREE.withChance(0.012F),
+                            BEECH_BIG_TREE.withChance(0.012F), BIG_YEW_TREE.withChance(0.012F), YOUNG_YEW_TREE.withChance(0.012F),
+                            ANCIENT_YEW_TREE.withChance(0.012F), APPLE_TREE1.withChance(0.012F),
+                            APPLE_TREE2.withChance(0.012F), PINK_CRABAPPLE_TREE.withChance(0.012F),
+                            WHITE_CRABAPPLE_TREE.withChance(0.012F), RED_CRABAPPLE_TREE.withChance(0.012F),
                             MOUNTAIN_HEMLOCK_TREE.withChance(0.5F), MOUNTAIN_HEMLOCK_TREE_TALL.withChance(0.5F),
-                            SUBALPINE_FIR.withChance(0.7F), JUNIPER_SHRUB.withChance(0.25F), MUGO_PINE_TREE.withChance(0.13F)), MUGO_PINE_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
+                            SUBALPINE_FIR.withChance(0.7F), JUNIPER_SHRUB.withChance(0.25F),
+                            MUGO_PINE_TREE.withChance(0.13F)), MUGO_PINE_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(6, 0.1F, 1))));
 
     /// Tropical
