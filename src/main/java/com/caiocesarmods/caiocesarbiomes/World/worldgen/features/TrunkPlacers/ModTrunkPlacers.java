@@ -65,6 +65,13 @@ public class ModTrunkPlacers {
                     new TrunkPlacerType<>(GiantLiveOakTrunkPlacer.CODEC)
             );
 
+    public static final TrunkPlacerType<BigFancyTrunkPlacer> BIG_FANCY_TRUNK =
+            Registry.register(
+                    Registry.TRUNK_REPLACER,
+                    "caiocesarbiomes:big_fancy_trunk",
+                    new TrunkPlacerType<>(BigFancyTrunkPlacer.CODEC)
+            );
+
     static {
         System.out.println("REGISTERING CUSTOM TRUNK PLACERS");
     }

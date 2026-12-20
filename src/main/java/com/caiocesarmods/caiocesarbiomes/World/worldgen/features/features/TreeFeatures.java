@@ -1283,14 +1283,14 @@ public class TreeFeatures {
                     .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build()));
 
     //Cooper Beech Tree
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BEECH_BIG_TREE = register("beech_big_tree",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BEECH_TREE = register("beech_big_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.BEECH_LEAVES),
                     new YewFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
-                    new GiantTrunkPlacer(8, 3, 2),
+                    new StraightTrunkPlacer(8, 3, 2),
                     new TwoLayerFeature(2, 0, 2))
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BEECH_TREE = register("beech_tree",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BEECH_BIG_TREE = register("beech_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
                     new SimpleBlockStateProvider(States.BEECH_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 4),
