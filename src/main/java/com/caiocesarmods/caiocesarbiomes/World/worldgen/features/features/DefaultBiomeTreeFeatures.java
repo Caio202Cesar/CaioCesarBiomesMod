@@ -37,10 +37,9 @@ public class DefaultBiomeTreeFeatures {
 
     public static final ConfiguredFeature<?, ?> MEDITERRANEAN_OAK_SHRUBS = register("mediterranean_oak_shrubs",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(
-                    COMMON_MYRTLE_SHRUB.withChance(0.3F), MOCK_PRIVET_SHRUB.withChance(0.3F), MASTIC_SHRUB.withChance(0.24F)
-                    //,MEDITERRANEAN_JUNIPER_SHRUB.withChance(0.24F)
-            ), KERMES_OAK_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
-                    .configure(new AtSurfaceWithExtraConfig(10, 0.1F, 1))));
+                    COMMON_MYRTLE_SHRUB.withChance(0.3F), MOCK_PRIVET_SHRUB.withChance(0.3F), MASTIC_SHRUB.withChance(0.3F),
+                    KERMES_OAK_SHRUB.withChance(0.3F)), OAK_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
+                    .configure(new AtSurfaceWithExtraConfig(15, 0.1F, 5))));
 
     public static final ConfiguredFeature<?, ?> MEDITERRANEAN_SPARSE_OAK_TREES = register("mediterranean_sparse_oak_trees",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(CORK_OAK_TREE.withChance(0.3F),
