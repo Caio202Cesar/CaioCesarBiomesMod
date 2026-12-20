@@ -338,8 +338,8 @@ public class DefaultBiomeTreeFeatures {
                             BEECH_BIG_TREE.withChance(0.2F), HOLLY_TREE1.withChance(0.2F), BLACK_POPLAR_FANCY_TREE.withChance(0.2F),
                             LOMBARDY_POPLAR_TREE.withChance(0.2F),
                             JUNIPER_SHRUB.withChance(0.2F), ELDERBERRY_TREE.withChance(0.2F), HAWTHORN_TREE.withChance(0.2F),
-                            ANCIENT_YEW_TREE.withChance(0.2F), YOUNG_YEW_TREE.withChance(0.2F), BIG_YEW_TREE.withChance(0.2F),
-                            ANCIENT_YEW_TREE_WITH_IVY.withChance(0.2F), BIG_YEW_TREE_WITH_IVY.withChance(0.2F)), HAZELNUT_TREE))
+                            ANCIENT_YEW_TREE.withChance(0.2F), YOUNG_YEW_TREE.withChance(0.2F),
+                            ANCIENT_YEW_TREE_WITH_IVY.withChance(0.2F)), HAZELNUT_TREE))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(1, 0.1F, 0))));
 
@@ -382,8 +382,7 @@ public class DefaultBiomeTreeFeatures {
                             CHERRY_PLUM_FANCY_TREE.withChance(0.2F), CHERRY_PLUM_TREE.withChance(0.2F),
                             COOPER_BEECH_TREE.withChance(0.2F),
                             BEECH_TREE.withChance(0.2F), COOPER_BEECH_BIG_TREE.withChance(0.2F),
-                            BEECH_BIG_TREE.withChance(0.2F), YOUNG_YEW_TREE.withChance(0.2F), BIG_YEW_TREE.withChance(0.2F),
-                            BIG_YEW_TREE_WITH_IVY.withChance(0.2F), RED_OAK_SHRUB.withChance(0.2F),
+                            BEECH_BIG_TREE.withChance(0.2F), YOUNG_YEW_TREE.withChance(0.2F), RED_OAK_SHRUB.withChance(0.2F),
                             HOLLY_TREE1.withChance(0.2F), HOLLY_TREE2.withChance(0.2F), ROWAN_TREE.withChance(0.2F), APPLE_TREE1.withChance(0.2F),
                             APPLE_TREE2.withChance(0.2F), RED_OAK_FANCY_TREE.withChance(0.2F), RED_OAK_TREE.withChance(0.2F), OAK_SHRUB.withChance(0.2F),
                             RED_OAK_FANCY_TREE_WITH_IVY.withChance(0.2F), RED_OAK_TREE_WITH_IVY.withChance(0.2F)),
@@ -400,7 +399,6 @@ public class DefaultBiomeTreeFeatures {
                             HAZELNUT_TREE.withChance(0.2F), APPLE_TREE1.withChance(0.2F),
                             APPLE_TREE2.withChance(0.2F), RED_OAK_TREE.withChance(0.2F), RED_MAPLE_TREE.withChance(0.2F),
                             RED_MAPLE_FANCY_TREE.withChance(0.2F), ROWAN_TREE.withChance(0.2F), YOUNG_YEW_TREE.withChance(0.2F),
-                            BIG_YEW_TREE.withChance(0.2F), BIG_YEW_TREE_WITH_IVY.withChance(0.2F),
                             ANCIENT_YEW_TREE.withChance(0.2F), DARK_OAK_WITH_IVY.withChance(0.2F), CHERRY_PLUM_FANCY_TREE.withChance(0.2F),
                             CHERRY_PLUM_TREE.withChance(0.2F),  COOPER_BEECH_TREE.withChance(0.2F), BEECH_TREE.withChance(0.2F),
                             COOPER_BEECH_BIG_TREE.withChance(0.2F), BEECH_BIG_TREE.withChance(0.2F)), ANCIENT_YEW_TREE_WITH_IVY))
@@ -469,8 +467,7 @@ public class DefaultBiomeTreeFeatures {
                             OAK_BEES_002.withChance(0.2F), FANCY_OAK_BEES_005.withChance(0.2F),
                             RED_OAK_FANCY_TREE.withChance(0.2F), HAZELNUT_TREE.withChance(0.2F),
                             RED_MAPLE_TREE.withChance(0.2F), APPLE_TREE1.withChance(0.2F),
-                            APPLE_TREE2.withChance(0.2F), BIG_YEW_TREE.withChance(0.2F),
-                            BIG_YEW_TREE_WITH_IVY.withChance(0.2F), OAK.withChance(0.2F),
+                            APPLE_TREE2.withChance(0.2F), OAK.withChance(0.2F),
                             OAK_TREE_WITH_KIWI.withChance(0.2F), RED_MAPLE_FANCY_TREE.withChance(0.2F),
                             YOUNG_YEW_TREE.withChance(0.2F), ANCIENT_YEW_TREE.withChance(0.2F),
                             HAWTHORN_TREE.withChance(0.2F), JAPANESE_MAPLE_TREE.withChance(0.2F),
@@ -487,7 +484,7 @@ public class DefaultBiomeTreeFeatures {
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(BLUE_SPRUCE.withChance(0.078F),
                             HAWTHORN_TREE.withChance(0.012F), ROWAN_TREE.withChance(0.012F), COOPER_BEECH_TREE.withChance(0.012F),
                             BEECH_TREE.withChance(0.012F), COOPER_BEECH_BIG_TREE.withChance(0.012F),
-                            BEECH_BIG_TREE.withChance(0.012F), BIG_YEW_TREE.withChance(0.012F), YOUNG_YEW_TREE.withChance(0.012F),
+                            BEECH_BIG_TREE.withChance(0.012F), YOUNG_YEW_TREE.withChance(0.012F),
                             ANCIENT_YEW_TREE.withChance(0.012F), APPLE_TREE1.withChance(0.012F),
                             APPLE_TREE2.withChance(0.012F), PINK_CRABAPPLE_TREE.withChance(0.012F),
                             WHITE_CRABAPPLE_TREE.withChance(0.012F), RED_CRABAPPLE_TREE.withChance(0.012F),
