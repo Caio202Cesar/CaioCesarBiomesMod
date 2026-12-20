@@ -13,7 +13,6 @@ import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.TreeFeature;
 import net.minecraft.world.gen.foliageplacer.FoliagePlacer;
 import net.minecraft.world.gen.trunkplacer.AbstractTrunkPlacer;
-import net.minecraft.world.gen.trunkplacer.FancyTrunkPlacer;
 import net.minecraft.world.gen.trunkplacer.TrunkPlacerType;
 
 import java.util.List;
@@ -94,14 +93,23 @@ public class BigFancyTrunkPlacer extends AbstractTrunkPlacer {
                     double d1 = 1.0D;
                     double d2 = 1.0D * (double)f * ((double)rand.nextFloat() + 0.328D);
                     double d3 = (double)(rand.nextFloat() * 2.0F) * Math.PI;
-                    double d4 = d2 * Math.sin(d3) + 0.5D;
-                    double d5 = d2 * Math.cos(d3) + 0.5D;
-                    BlockPos blockpos = p_230382_4_.add(d4, (double)(j1 - 1), d5);
+                    double centerX = p_230382_4_.getX() + 0.5D;
+                    double centerZ = p_230382_4_.getZ() + 0.5D;
+
+                    double x = centerX + d2 * Math.sin(d3);
+                    double z = centerZ + d2 * Math.cos(d3);
+
+                    BlockPos blockpos = new BlockPos(
+                            x,
+                            p_230382_4_.getY() + j1 - 1,
+                            z
+                    );
                     BlockPos blockpos1 = blockpos.up(5);
                     if (this.func_236887_a_(reader, rand, blockpos, blockpos1, false, p_230382_5_, p_230382_6_, p_230382_7_)) {
-                        int l1 = p_230382_4_.getX() - blockpos.getX();
-                        int i2 = p_230382_4_.getZ() - blockpos.getZ();
-                        double d6 = (double)blockpos.getY() - Math.sqrt((double)(l1 * l1 + i2 * i2)) * 0.381D;
+                        double dx = centerX - (blockpos.getX() + 0.5D);
+                        double dz = centerZ - (blockpos.getZ() + 0.5D);
+
+                        double d6 = blockpos.getY() - Math.sqrt(dx * dx + dz * dz) * 0.381D;
                         int j2 = d6 > (double)i1 ? i1 : (int)d6;
                         BlockPos blockpos2 = this.getNearestTrunkPos(
                                 p_230382_4_,
@@ -201,10 +209,28 @@ public class BigFancyTrunkPlacer extends AbstractTrunkPlacer {
                     i,
                     fancytrunkplacer$foliage.field_236892_a_.func_236763_a_());
             if (!blockpos.equals(fancytrunkplacer$foliage.field_236892_a_.func_236763_a_()) && this.func_236885_a_(p_236886_3_, i - p_236886_4_.getY())) {
-                this.func_236887_a_(p_236886_1_, p_236886_2_, blockpos, fancytrunkplacer$foliage.field_236892_a_.func_236763_a_(), true, p_236886_6_, p_236886_7_, p_236886_8_);
+                this.placeBranch(
+                        p_236886_1_,
+                        p_236886_2_,
+                        blockpos,
+                        fancytrunkplacer$foliage.field_236892_a_.func_236763_a_(),
+                        p_236886_6_,
+                        p_236886_7_,
+                        p_236886_8_);
             }
         }
+    }
 
+    private int getBranchThickness(BlockPos start, BlockPos end) {
+        double length = Math.sqrt(start.distanceSq(end));
+
+        if (length <= 3.0D) {
+            return 2;
+        } else if (length <= 6.0D) {
+            return 1; // 2 logs wide (1×2 or 2×1)
+        } else {
+            return 0; // single log
+        }
     }
 
     private float func_236890_b_(int p_236890_1_, int p_236890_2_) {
@@ -221,6 +247,49 @@ public class BigFancyTrunkPlacer extends AbstractTrunkPlacer {
             }
 
             return f2 * 0.5F;
+        }
+    }
+
+    private void placeBranch(IWorldGenerationReader reader,
+                             Random rand,
+                             BlockPos start,
+                             BlockPos end,
+                             Set<BlockPos> logs,
+                             MutableBoundingBox box,
+                             BaseTreeFeatureConfig config) {
+
+        int thickness = getBranchThickness(start, end);
+
+        if (thickness == 0) {
+            this.func_236887_a_(reader, rand, start, end, true, logs, box, config);
+            return;
+        }
+
+        if (thickness == 1) {
+            Direction.Axis axis = this.func_236889_a_(start, end);
+
+            if (axis == Direction.Axis.X) {
+                this.func_236887_a_(reader, rand, start, end, true, logs, box, config);
+                this.func_236887_a_(reader, rand, start.south(), end.south(), true, logs, box, config);
+            } else {
+                this.func_236887_a_(reader, rand, start, end, true, logs, box, config);
+                this.func_236887_a_(reader, rand, start.east(), end.east(), true, logs, box, config);
+            }
+
+            return;
+        }
+
+        for (BlockPos offset : TRUNK_OFFSETS) {
+            this.func_236887_a_(
+                    reader,
+                    rand,
+                    start.add(offset),
+                    end.add(offset),
+                    true,
+                    logs,
+                    box,
+                    config
+            );
         }
     }
 
