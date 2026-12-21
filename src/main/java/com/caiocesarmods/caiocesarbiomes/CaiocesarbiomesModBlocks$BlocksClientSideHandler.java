@@ -157,7 +157,7 @@ public class CaiocesarbiomesModBlocks$BlocksClientSideHandler {
         SweetChestnutSapling.registerRenderLayer();
         PlaneSapling.registerRenderLayer();
         DouglasFirSapling.registerRenderLayer();
-        ChineseRedPineSapling.registerRenderLayer();
+        MassonPineSapling.registerRenderLayer();
         CanaryPineSapling.registerRenderLayer();
         CarobSapling.registerRenderLayer();
         PonderosaPineSapling.registerRenderLayer();

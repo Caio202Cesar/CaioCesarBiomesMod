@@ -28,9 +28,9 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class ChineseRedPineSapling extends SaplingBlock {
-    public ChineseRedPineSapling() {
-        super(new ChineseRedPineSapling.ChineseRedPineTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class MassonPineSapling extends SaplingBlock {
+    public MassonPineSapling() {
+        super(new MassonPineSapling.ChineseRedPineTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 

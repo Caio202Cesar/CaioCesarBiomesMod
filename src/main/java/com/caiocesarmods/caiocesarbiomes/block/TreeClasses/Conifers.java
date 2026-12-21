@@ -1,7 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.ModLeaves;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.MonkeyPuzzleLeaves;
@@ -111,7 +110,7 @@ public class Conifers {
     public static final RegistryObject<Block> MASSON_PINE_LEAVES = registerBlock("masson_pine_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> MASSON_PINE_SAPLING = registerBlock("masson_pine_sapling",
-            ChineseRedPineSapling::new);
+            MassonPineSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_MASSON_PINE_SAPLING = BLOCKS.register("potted_masson_pine_sapling",
             () -> new FlowerPotBlock(Conifers.MASSON_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)

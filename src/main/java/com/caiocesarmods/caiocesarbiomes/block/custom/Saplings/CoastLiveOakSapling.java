@@ -34,11 +34,6 @@ public class CoastLiveOakSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.COAST_LIVE_OAK_SAPLING.get(), RenderType.getCutout());
-    }
-
     //Hardy to zone 7 to 10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

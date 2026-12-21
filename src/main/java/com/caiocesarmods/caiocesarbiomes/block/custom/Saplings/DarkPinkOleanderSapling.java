@@ -31,13 +31,6 @@ public class DarkPinkOleanderSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.OLEANDER_DARK_PINK_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_OLEANDER_DARK_PINK_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     public boolean ticksRandomly(BlockState state) {
         return true;
     }

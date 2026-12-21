@@ -34,13 +34,6 @@ public class DouglasFirSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.DOUGLAS_FIR_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_DOUGLAS_FIR_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Since it is no the coastal variant, it is hardy between zone 4 and 6.
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

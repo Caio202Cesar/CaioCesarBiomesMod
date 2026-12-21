@@ -34,12 +34,6 @@ public class HawthornSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.HAWTHORN_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_HAWTHORN_SAPLING.get(), RenderType.getCutout());
-    }
-
     //Hardy to zone 4 to 9
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

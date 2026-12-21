@@ -35,13 +35,6 @@ public class FremontPoplarSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.FREMONT_POPLAR_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_FREMONT_POPLAR_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 4 to 10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
