@@ -246,13 +246,13 @@ public class Evergreen {
     //Mock Privet
     public static final RegistryObject<Block> MOCK_PRIVET_LEAVES = registerBlock("mock_privet_leaves",
             () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_FLOWERING_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.MOCK_PRIVET_FLOWERING_LEAVES));
     public static final RegistryObject<Block> MOCK_PRIVET_FLOWERING_LEAVES = registerBlock("mock_privet_flowering_leaves",
             () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_FRUITING_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.MOCK_PRIVET_FRUITING_LEAVES));
     public static final RegistryObject<Block> MOCK_PRIVET_FRUITING_LEAVES = registerBlock("mock_privet_fruiting_leaves",
             () -> new PrivetFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.MOCK_PRIVET_LEAVES));
     public static final RegistryObject<Block> MOCK_PRIVET_SAPLING = registerBlock("mock_privet_sapling",
             MockPrivetSapling::new);
 
@@ -260,12 +260,23 @@ public class Evergreen {
     //Narrow Leaved Mock Privet
     public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_LEAVES = registerBlock("narrow_leaved_mock_privet_leaves",
             () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.NARROW_LEAVED_MOCK_PRIVET_FRUITING_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.NARROW_LEAVED_MOCK_PRIVET_FRUITING_LEAVES));
     public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_FRUITING_LEAVES = registerBlock("narrow_leaved_mock_privet_fruiting_leaves",
             () -> new PrivetFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.NARROW_LEAVED_MOCK_PRIVET_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.NARROW_LEAVED_MOCK_PRIVET_LEAVES));
     public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_SAPLING = registerBlock("narrow_leaved_mock_privet_sapling",
             NarrowLeavedMockPrivetSapling::new);
+
+    ///O
+    //Ocotea
+    public static final RegistryObject<Block> OCOTEA_LEAVES = registerBlock("ocotea_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> OCOTEA_SAPLING = registerBlock("ocotea_sapling",
+            OcoteaSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_OCOTEA_SAPLING = BLOCKS.register("potted_ocotea_sapling",
+            () -> new FlowerPotBlock(Evergreen.OCOTEA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

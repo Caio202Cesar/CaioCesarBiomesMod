@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -52,12 +53,12 @@ public class OilPalmFruitBunchBlock extends Block implements IForgeShearable {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.OIL_PALM_LEAVES.get();
+        return above.getBlock() == OrchardTrees.OIL_PALM_LEAVES.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.OIL_PALM_FRUIT_BUNCH.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.OIL_PALM_FRUIT_BUNCH.get(), RenderType.getCutout());
 
     }
 

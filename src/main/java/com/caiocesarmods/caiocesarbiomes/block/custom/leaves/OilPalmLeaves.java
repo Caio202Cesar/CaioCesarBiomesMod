@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -30,7 +31,7 @@ public class OilPalmLeaves extends LeavesBlock {
 
             // Check if the space below is air
             if (belowState.isAir()) {
-                world.setBlockState(belowPos, TreeBlocks.OIL_PALM_FRUIT_BUNCH.get().getDefaultState(), 2);
+                world.setBlockState(belowPos, OrchardTrees.OIL_PALM_FRUIT_BUNCH.get().getDefaultState(), 2);
             }
         }
     }
