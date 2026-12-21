@@ -34,6 +34,7 @@ public class OrchardTrees {
     public static final DeferredRegister<Block> BLOCKS
             = DeferredRegister.create(ForgeRegistries.BLOCKS, CaioCesarBiomesMod.MOD_ID);
 
+    /// A
     //Acerola
     public static final RegistryObject<Block> ACEROLA_LEAVES = registerBlock("acerola_leaves",
             () -> new AcerolaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -127,6 +128,7 @@ public class OrchardTrees {
             () -> new FlowerPotBlock(OrchardTrees.AVOCADO_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// B
     //Banana
     public static final RegistryObject<Block> BANANA_LOG = registerBlock("banana_log",
             BananaLog::new);
@@ -182,6 +184,7 @@ public class OrchardTrees {
             () -> new FlowerPotBlock(OrchardTrees.BUDDHA_HAND_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// C
     //Carob
     public static final RegistryObject<Block> CAROB_LEAVES = registerBlock("carob_leaves",
             () -> new CarobLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -255,6 +258,7 @@ public class OrchardTrees {
             () -> new FlowerPotBlock(OrchardTrees.COCONUT_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// D
     //Date
     public static final RegistryObject<Block> DATE_LEAVES = registerBlock("date_leaves",
             () -> new DateLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
@@ -285,15 +289,15 @@ public class OrchardTrees {
             () -> new FlowerPotBlock(OrchardTrees.DURIAN_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-    ///Fig = don't use normal TemperateCropBlock because it release latex too
-    //Normal
+    /// F
+    //Fig
     public static final RegistryObject<Block> FIG_LEAVES = registerBlock("fig_leaves",
             () -> new FigLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
     public static final RegistryObject<Block> FIG_FRUITING_LEAVES = registerBlock("fig_fruiting_leaves",
             () -> new FigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    OrchardTrees.FIG_LEAVES));
+                    OrchardTrees.FIG_LEAVES)); //don't use normal TemperateCropBlock because it drops latex too
     public static final RegistryObject<Block> FIG_FALL_LEAVES = registerBlock("fig_fall_leaves",
             () -> new FigFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -302,7 +306,7 @@ public class OrchardTrees {
             () -> new FigWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     OrchardTrees.FIG_LEAVES));
-    //White Fig
+
     public static final RegistryObject<Block> WHITE_FIG_LEAVES = registerBlock("fig_white_leaves",
             () -> new WhiteFigLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
@@ -395,6 +399,8 @@ public class OrchardTrees {
     public static final RegistryObject<Block> POTTED_LEMON_SAPLING = BLOCKS.register("potted_lemon_sapling",
             () -> new FlowerPotBlock(OrchardTrees.LEMON_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
+
+
 
     //Peach
     public static final RegistryObject<Block> PEACH_LEAVES = registerBlock("peach_leaves",
