@@ -3,10 +3,7 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CastanopsisFloweringLeaves;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CastanopsisLeaves;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.DateLeaves;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.ModLeaves;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.block.AbstractBlock;
@@ -121,6 +118,74 @@ public class Evergreen {
             () -> new FlowerPotBlock(Evergreen.CORK_OAK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// D
+    //Dragon Blood Tree
+    public static final RegistryObject<Block> DRAGON_BLOOD_LEAVES = registerBlock("dragon_blood_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> DRAGON_BLOOD_SAPLING = registerBlock("dragon_blood_sapling",
+            DragonBloodSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_DRAGON_BLOOD_SAPLING = BLOCKS.register("potted_dragon_blood_sapling",
+            () -> new FlowerPotBlock(Evergreen.DRAGON_BLOOD_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    /// E
+    //Eucalyptus
+    public static final RegistryObject<Block> EUCALYPTUS_LEAVES = registerBlock("eucalyptus_leaves",
+            EucalyptusLeaves::new);
+    public static final RegistryObject<Block> EUCALYPTUS_SAPLING = registerBlock("eucalyptus_sapling",
+            EucalyptusSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_EUCALYPTUS_SAPLING = BLOCKS.register("potted_eucalyptus_sapling",
+            () -> new FlowerPotBlock(Evergreen.EUCALYPTUS_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+    public static final RegistryObject<Block> RUSTY_GUM_LEAVES = registerBlock("rusty_gum_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> RUSTY_GUM_SAPLING = registerBlock("rusty_gum_sapling",
+            RustyGumSapling::new);
+
+    /// H
+    //Holly
+    public static final RegistryObject<Block> HOLLY_LEAVES = registerBlock("holly_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> HOLLY_SAPLING = registerBlock("holly_sapling",
+            HollySapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_HOLLY_SAPLING = BLOCKS.register("potted_holly_sapling",
+            () -> new FlowerPotBlock(Evergreen.HOLLY_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    //Holm Oak
+    public static final RegistryObject<Block> HOLM_OAK_LEAVES = registerBlock("holm_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> HOLM_OAK_SAPLING = registerBlock("holm_oak_sapling",
+            HolmOakSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_HOLM_OAK_SAPLING = BLOCKS.register("potted_holm_oak_sapling",
+            () -> new FlowerPotBlock(Evergreen.HOLM_OAK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    /// I
+    //Indian laurel
+    public static final RegistryObject<Block> INDIAN_LAUREL_LEAVES = registerBlock("indian_laurel_leaves",
+            UrostigmaLeaves::new);
+    public static final RegistryObject<Block> INDIAN_LAUREL_SAPLING = registerBlock("indian_laurel_sapling",
+            IndianLaurelSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_INDIAN_LAUREL_SAPLING = BLOCKS.register("potted_indian_laurel_sapling",
+            () -> new FlowerPotBlock(Evergreen.INDIAN_LAUREL_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    /// J
+    //Jackalberry
+    public static final RegistryObject<Block> JACKALBERRY_LEAVES = registerBlock("jackalberry_leaves",
+            JackalberryLeaves::new);
+    public static final RegistryObject<Block> JACKALBERRY_SAPLING = registerBlock("jackalberry_sapling",
+            JackalberrySapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_JACKALBERRY_SAPLING = BLOCKS.register("potted_jackalberry_sapling",
+            () -> new FlowerPotBlock(Evergreen.JACKALBERRY_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

@@ -351,8 +351,8 @@ public class ModSaplings {
 
         RenderTypeLookup.setRenderLayer(Evergreen.RING_CUPPED_OAK_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(FloweringTrees.ROWAN_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ROWAN_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.ROWAN_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_ROWAN_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(FloweringTrees.ROYAL_POINCIANA_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ROYAL_POINCIANA_SAPLING.get(), RenderType.getCutout());
