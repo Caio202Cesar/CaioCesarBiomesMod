@@ -91,7 +91,7 @@ public class LillyPillyFruitingLeaves extends LeavesBlock implements IForgeShear
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, Evergreen.LILLY_PILLY_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, Evergreen.COMMON_LILLY_PILLY_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 
