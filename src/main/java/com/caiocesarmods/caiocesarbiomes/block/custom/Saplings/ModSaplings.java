@@ -106,6 +106,9 @@ public class ModSaplings {
 
         RenderTypeLookup.setRenderLayer(Evergreen.COLIHUE_BAMBOO_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(Conifers.COMMON_JUNIPER_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_COMMON_JUNIPER_SAPLING.get(), RenderType.getCutout());
+
         RenderTypeLookup.setRenderLayer(FloweringTrees.COMMON_MYRTLE_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Conifers.COOK_PINE_SAPLING.get(), RenderType.getCutout());
@@ -191,9 +194,6 @@ public class ModSaplings {
 
         RenderTypeLookup.setRenderLayer(Conifers.JAPANESE_PINE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Conifers.POTTED_JAPANESE_PINE_SAPLING.get(), RenderType.getCutout());
-
-        RenderTypeLookup.setRenderLayer(Conifers.JUNIPER_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(Conifers.POTTED_JUNIPER_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Evergreen.KERMES_OAK_SAPLING.get(), RenderType.getCutout());
 

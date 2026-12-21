@@ -643,25 +643,7 @@ public class TreeBlocks {
                     .zeroHardnessAndResistance().notSolid()));
 
 
-    ///Larch
-    public static final RegistryObject<Block> LARCH_LEAVES = registerBlock("larch_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.LARCH_FALL_LEAVES,
-                    ModBlocks.SCORCHED_CONIFER_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 1));
-    public static final RegistryObject<Block> LARCH_FALL_LEAVES = registerBlock("larch_fall_leaves",
-            () -> new LarchFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.LARCH_BRANCHES));
-    public static final RegistryObject<Block> LARCH_BRANCHES = registerBlock("larch_branches",
-            () -> new LarchWinterLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.LARCH_LEAVES));
-    public static final RegistryObject<Block> LARCH_SAPLING = registerBlock("larch_sapling",
-            LarchSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_LARCH_SAPLING = BLOCKS.register("potted_larch_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.LARCH_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
     ///Mango
     public static final RegistryObject<Block> MANGO_LEAVES = registerBlock("mango_leaves",

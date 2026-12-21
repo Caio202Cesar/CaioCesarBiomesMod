@@ -15,9 +15,9 @@ import net.minecraft.world.gen.feature.ConfiguredFeature;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class JuniperSapling extends SaplingBlock {
-    public JuniperSapling() {
-        super(new JuniperSapling.JuniperTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class CommonJuniperSapling extends SaplingBlock {
+    public CommonJuniperSapling() {
+        super(new CommonJuniperSapling.JuniperTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
@@ -35,7 +35,7 @@ public class JuniperSapling extends SaplingBlock {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-                return TreeFeatures.JUNIPER_SHRUB;
+                return TreeFeatures.COMMON_JUNIPER_SHRUB;
         }
 
         /**
@@ -46,7 +46,7 @@ public class JuniperSapling extends SaplingBlock {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getHugeTreeFeature(Random rand) {
-            return TreeFeatures.JUNIPER_TREE;
+            return TreeFeatures.COMMON_JUNIPER_TREE;
         }
     }
 }

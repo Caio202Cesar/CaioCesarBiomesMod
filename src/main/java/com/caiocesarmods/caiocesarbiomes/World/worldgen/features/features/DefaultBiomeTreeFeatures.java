@@ -300,12 +300,12 @@ public class DefaultBiomeTreeFeatures {
     /// Taiga
     public static final ConfiguredFeature<?, ?> TAIGA_EXTRA_VEGETATION = register("taiga_extra_vegetation",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(TAIGA_ASPEN_TREE.withChance(0.2F),
-                            JUNIPER_SHRUB.withChance(0.089F)), TAIGA_LARCH_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
+                            COMMON_JUNIPER_SHRUB.withChance(0.089F), COMMON_JUNIPER_TREE.withChance(0.045F)), TAIGA_LARCH_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(5, 0.1F, 1))));
 
     public static final ConfiguredFeature<?, ?> MEGA_TAIGA_EXTRA_VEGETATION = register("mega_taiga_extra_vegetation",
             Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(TAIGA_ASPEN_TREE.withChance(0.15F),
-                            JUNIPER_SHRUB.withChance(0.089F), TAIGA_LARCH_TREE.withChance(0.2F)), TAIGA_TALL_LARCH_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
+                            COMMON_JUNIPER_SHRUB.withChance(0.089F), COMMON_JUNIPER_TREE.withChance(0.045F), TAIGA_LARCH_TREE.withChance(0.2F)), TAIGA_TALL_LARCH_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(5, 0.1F, 1))));
 
     /// Temperate
@@ -336,7 +336,7 @@ public class DefaultBiomeTreeFeatures {
                             COOPER_BEECH_BIG_TREE.withChance(0.2F),
                             BEECH_BIG_TREE.withChance(0.2F), HOLLY_TREE1.withChance(0.2F), BLACK_POPLAR_FANCY_TREE.withChance(0.2F),
                             LOMBARDY_POPLAR_TREE.withChance(0.2F),
-                            JUNIPER_SHRUB.withChance(0.2F), ELDERBERRY_TREE.withChance(0.2F), HAWTHORN_TREE.withChance(0.2F),
+                            COMMON_JUNIPER_SHRUB.withChance(0.089F), COMMON_JUNIPER_TREE.withChance(0.045F), ELDERBERRY_TREE.withChance(0.2F), HAWTHORN_TREE.withChance(0.2F),
                             ANCIENT_YEW_TREE.withChance(0.2F), YOUNG_YEW_TREE.withChance(0.2F),
                             ANCIENT_YEW_TREE_WITH_IVY.withChance(0.2F)), HAZELNUT_TREE))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
@@ -348,7 +348,7 @@ public class DefaultBiomeTreeFeatures {
                             PINK_CRABAPPLE_TREE.withChance(0.2F), RED_CRABAPPLE_TREE.withChance(0.2F), RED_MAPLE_TREE.withChance(0.2F),
                             RED_MAPLE_FANCY_TREE.withChance(0.2F), WALNUT_TREE.withChance(0.2F), WALNUT_FANCY_TREE.withChance(0.2F),
                             RED_OAK_TREE.withChance(0.2F), RED_OAK_FANCY_TREE.withChance(0.2F), HAWTHORN_TREE.withChance(0.2F),
-                            ROWAN_TREE.withChance(0.2F), BLACK_POPLAR_FANCY_TREE.withChance(0.2F), JUNIPER_SHRUB.withChance(0.2F),
+                            ROWAN_TREE.withChance(0.2F), BLACK_POPLAR_FANCY_TREE.withChance(0.2F),
                             CHERRY_PLUM_FANCY_TREE.withChance(0.2F), CHERRY_PLUM_TREE.withChance(0.2F), HAZELNUT_TREE.withChance(0.2F),
                             APPLE_TREE1.withChance(0.2F), APPLE_TREE2.withChance(0.2F), PLANE_TREE.withChance(0.2F),
                             WEEPING_COOPER_BEECH_TREE.withChance(0.2F), WEEPING_BEECH_TREE.withChance(0.2F), COOPER_BEECH_BIG_TREE.withChance(0.2F),
@@ -487,7 +487,7 @@ public class DefaultBiomeTreeFeatures {
                             APPLE_TREE2.withChance(0.012F), PINK_CRABAPPLE_TREE.withChance(0.012F),
                             WHITE_CRABAPPLE_TREE.withChance(0.012F), RED_CRABAPPLE_TREE.withChance(0.012F),
                             MOUNTAIN_HEMLOCK_TREE.withChance(0.5F), MOUNTAIN_HEMLOCK_TREE_TALL.withChance(0.5F),
-                            SUBALPINE_FIR.withChance(0.7F), JUNIPER_SHRUB.withChance(0.25F),
+                            SUBALPINE_FIR.withChance(0.7F),COMMON_JUNIPER_SHRUB.withChance(0.19F), COMMON_JUNIPER_TREE.withChance(0.145F),
                             MUGO_PINE_TREE.withChance(0.13F)), MUGO_PINE_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(6, 0.1F, 1))));
 

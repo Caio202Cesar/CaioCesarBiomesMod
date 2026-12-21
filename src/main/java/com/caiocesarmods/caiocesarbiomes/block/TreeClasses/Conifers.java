@@ -1,13 +1,14 @@
 package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.plants.BaldCypressAerialRoot;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
+import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerPotBlock;
@@ -109,6 +110,16 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.CANARY_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    // Common Juniper (taiga biomes)
+    public static final RegistryObject<Block> COMMON_JUNIPER_LEAVES = registerBlock("common_juniper_leaves",
+            JuniperLeaves::new);
+    public static final RegistryObject<Block> COMMON_JUNIPER_SAPLING = registerBlock("common_juniper_sapling",
+            CommonJuniperSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_COMMON_JUNIPER_SAPLING = BLOCKS.register("potted_common_juniper_sapling",
+            () -> new FlowerPotBlock(Conifers.COMMON_JUNIPER_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
     //Cook Pine
     public static final RegistryObject<Block> COOK_PINE_LEAVES = registerBlock("cook_pine_leaves",
             ModLeaves::new);
@@ -159,14 +170,24 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.JAPANESE_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-    // Juniper
-    public static final RegistryObject<Block> JUNIPER_LEAVES = registerBlock("juniper_leaves",
-            JuniperLeaves::new);
-    public static final RegistryObject<Block> JUNIPER_SAPLING = registerBlock("juniper_sapling",
-            JuniperSapling::new);
+    //Larch
+    public static final RegistryObject<Block> LARCH_LEAVES = registerBlock("larch_leaves",
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Conifers.LARCH_FALL_LEAVES,
+                    ModBlocks.SCORCHED_CONIFER_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 1));
+    public static final RegistryObject<Block> LARCH_FALL_LEAVES = registerBlock("larch_fall_leaves",
+            () -> new LarchFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Conifers.LARCH_BRANCHES));
+    public static final RegistryObject<Block> LARCH_BRANCHES = registerBlock("larch_branches",
+            () -> new LarchWinterLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Conifers.LARCH_LEAVES));
+    public static final RegistryObject<Block> LARCH_SAPLING = registerBlock("larch_sapling",
+            LarchSapling::new);
     @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_JUNIPER_SAPLING = BLOCKS.register("potted_juniper_sapling",
-            () -> new FlowerPotBlock(Conifers.JUNIPER_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+    public static final RegistryObject<Block> POTTED_LARCH_SAPLING = BLOCKS.register("potted_larch_sapling",
+            () -> new FlowerPotBlock(Conifers.LARCH_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
 

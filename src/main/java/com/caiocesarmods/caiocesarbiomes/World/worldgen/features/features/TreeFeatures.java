@@ -1563,16 +1563,24 @@ public class TreeFeatures {
                     new TwoLayerFeature(1, 0, 1))).setIgnoreVines().build()));
 
     //Juniper
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> JUNIPER_TREE = register("juniper_tree", Feature.TREE.withConfiguration((
+    /*
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> UTAH_JUNIPER_TREE = register("juniper_tree", Feature.TREE.withConfiguration((
             new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.JUNIPER_LOG),
                     new SimpleBlockStateProvider(States.JUNIPER_LEAVES),
-                    new MegaPineFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0), FeatureSpread.create(13, 4)),
-                    new GiantTrunkPlacer(6, 2, 14),
-                    new TwoLayerFeature(1, 1, 2)))
-            .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> JUNIPER_SHRUB = register("juniper_shrub",
+                    new YewFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
+                    new GiantTrunkPlacer(8, 3, 2),
+                    new TwoLayerFeature(2, 0, 2))
+            .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build()));*/
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COMMON_JUNIPER_TREE = register("common_juniper_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.JUNIPER_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.JUNIPER_LEAVES),
+                    new SimpleBlockStateProvider(States.COMMON_JUNIPER_LEAVES),
+                    new YewFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
+                    new GiantTrunkPlacer(6, 2, 0),
+                    new TwoLayerFeature(2, 0, 2)).setIgnoreVines()
+                    .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build())));
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COMMON_JUNIPER_SHRUB = register("common_juniper_shrub",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.JUNIPER_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.COMMON_JUNIPER_LEAVES),
                     new BushFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(1), 2),
                     new StraightTrunkPlacer(1, 0, 0),
                     new TwoLayerFeature(0, 0, 0))).setIgnoreVines()
@@ -2694,7 +2702,7 @@ public class TreeFeatures {
         protected static final BlockState APPLE_SPRING = OrchardTrees.APPLE_BLOSSOM.get().getDefaultState();
 
         protected static final BlockState JUNIPER_LOG = ModWood.JUNIPER_LOG.get().getDefaultState();
-        protected static final BlockState JUNIPER_LEAVES = Conifers.JUNIPER_LEAVES.get().getDefaultState();
+        protected static final BlockState COMMON_JUNIPER_LEAVES = Conifers.COMMON_JUNIPER_LEAVES.get().getDefaultState();
 
         protected static final BlockState PONDEROSA_PINE_LOG = ModWood.PONDEROSA_PINE_LOG.get().getDefaultState();
         protected static final BlockState PONDEROSA_PINE_LEAVES = Conifers.PONDEROSA_PINE_LEAVES.get().getDefaultState();
