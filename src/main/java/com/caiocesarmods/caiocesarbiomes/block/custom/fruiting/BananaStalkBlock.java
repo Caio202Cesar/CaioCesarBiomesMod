@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -39,7 +40,7 @@ public class BananaStalkBlock extends Block {
 
             // Check if the space below is air
             if (belowState.isAir()) {
-                world.setBlockState(belowPos, TreeBlocks.BANANA_FLOWER.get().getDefaultState(), 2);
+                world.setBlockState(belowPos, OrchardTrees.BANANA_FLOWER.get().getDefaultState(), 2);
             }
         }
     }
@@ -48,12 +49,12 @@ public class BananaStalkBlock extends Block {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.BANANA_LEAVES.get();
+        return above.getBlock() == OrchardTrees.BANANA_LEAVES.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BANANA_STALK.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.BANANA_STALK.get(), RenderType.getCutout());
 
     }
 

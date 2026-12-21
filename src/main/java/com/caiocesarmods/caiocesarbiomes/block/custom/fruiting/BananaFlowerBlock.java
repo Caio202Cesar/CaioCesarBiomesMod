@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.*;
 import net.minecraft.block.material.PushReaction;
 import net.minecraft.client.renderer.RenderType;
@@ -42,7 +43,7 @@ public class BananaFlowerBlock extends Block {
         double chance = 0.025f;
 
         if (random.nextDouble() < chance) {
-            worldIn.setBlockState(pos, TreeBlocks.BANANA_GREEN_BUNCH.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.BANANA_GREEN_BUNCH.get().getDefaultState());
 
         }
     }
@@ -51,14 +52,14 @@ public class BananaFlowerBlock extends Block {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.BANANA_STALK.get()
-                || above.getBlock() == TreeBlocks.BANANA_GREEN_BUNCH.get()
-                || above.getBlock() == TreeBlocks.BANANA_BUNCH.get();
+        return above.getBlock() == OrchardTrees.BANANA_STALK.get()
+                || above.getBlock() == OrchardTrees.BANANA_GREEN_BUNCH.get()
+                || above.getBlock() == OrchardTrees.BANANA_BUNCH.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BANANA_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.BANANA_FLOWER.get(), RenderType.getCutout());
 
     }
 

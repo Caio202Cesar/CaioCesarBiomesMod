@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.*;
 import net.minecraft.block.material.PushReaction;
 import net.minecraft.client.renderer.RenderType;
@@ -20,7 +21,7 @@ public class BananaBunchBlock extends Block {
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BANANA_BUNCH.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.BANANA_BUNCH.get(), RenderType.getCutout());
 
     }
 

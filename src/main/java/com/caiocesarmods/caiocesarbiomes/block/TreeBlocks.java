@@ -258,22 +258,7 @@ public class TreeBlocks {
 
 
     ///Lauraceae laurel-based trees (camphor is actually an exception)
-    //Avocado
-    public static final RegistryObject<Block> AVOCADO_LEAVES = registerBlock("avocado_leaves",
-            () -> new AvocadoLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.AVOCADO_FLOWERING_LEAVES));
-    public static final RegistryObject<Block> AVOCADO_FLOWERING_LEAVES = registerBlock("avocado_flowering_leaves",
-            () -> new AvocadoFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.AVOCADO_FRUITING_LEAVES));
-    public static final RegistryObject<Block> AVOCADO_FRUITING_LEAVES = registerBlock("avocado_fruiting_leaves",
-            () -> new AvocadoFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.AVOCADO_LEAVES));
-    public static final RegistryObject<Block> AVOCADO_SAPLING = registerBlock("avocado_sapling",
-            AvocadoSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_AVOCADO_SAPLING = BLOCKS.register("potted_avocado_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.AVOCADO_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
     //Ocotea
     public static final RegistryObject<Block> OCOTEA_LEAVES = registerBlock("ocotea_leaves",
             ModLeaves::new);
@@ -431,32 +416,7 @@ public class TreeBlocks {
             () -> new FlowerPotBlock(TreeBlocks.WHITE_CRABAPPLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-    public static final RegistryObject<Block> APPLE_LEAVES = registerBlock("apple_leaves",
-            () -> new AppleLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.APPLE_FALL_LEAVES, ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
-    public static final RegistryObject<Block> APPLE_BLOSSOM = registerBlock("apple_blossom",
-            () -> new AppleBlossom(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.APPLE_FRUITING_LEAVES,
-                    TreeBlocks.APPLE_BRANCHES,
-                    TreeBlocks.APPLE_BRANCHES));
-    public static final RegistryObject<Block> APPLE_FRUITING_LEAVES = registerBlock("apple_fruiting_leaves",
-            () -> new TemperateCropLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.APPLE_LEAVES,
-                    () -> Items.APPLE,
-                    false));
-    public static final RegistryObject<Block> APPLE_FALL_LEAVES = registerBlock("apple_fall_leaves",
-            () -> new AppleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.APPLE_BRANCHES));
-    public static final RegistryObject<Block> APPLE_BRANCHES = registerBlock("apple_branches",
-            () -> new AppleWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.APPLE_BLOSSOM,
-                    ModBlocks.DEAD_BRANCHES));
-    public static final RegistryObject<Block> APPLE_SAPLING = registerBlock("apple_sapling",
-            AppleSapling::new);
+
 
     //Hawthorn
     public static final RegistryObject<Block> HAWTHORN_LEAVES = registerBlock("hawthorn_leaves",
@@ -628,28 +588,6 @@ public class TreeBlocks {
             () -> new FlowerPotBlock(TreeBlocks.BALD_CYPRESS_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-
-
-    ///Banana
-    public static final RegistryObject<Block> BANANA_LOG = registerBlock("banana_log",
-            BananaLog::new);
-    public static final RegistryObject<Block> BANANA_LEAVES = registerBlock("banana_leaves",
-            () -> new BananaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
-                    .tickRandomly().notSolid().sound(SoundType.PLANT)));
-    public static final RegistryObject<Block> BANANA_SAPLING = registerBlock("banana_sapling",
-            BananaSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_BANANA_SAPLING = BLOCKS.register("potted_banana_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.BANANA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-    public static final RegistryObject<Block> BANANA_FLOWER = registerBlock("banana_flower",
-            BananaFlowerBlock::new); //Can be harvested and cooked
-    public static final RegistryObject<Block> BANANA_BUNCH = registerBlock("banana_bunch",
-            BananaBunchBlock::new);
-    public static final RegistryObject<Block> BANANA_GREEN_BUNCH = registerBlock("banana_green_bunch",
-            BananaGreenBunchBlock::new);
-    public static final RegistryObject<Block> BANANA_STALK = registerBlock("banana_stalk",
-            BananaStalkBlock::new);
 
 
 
