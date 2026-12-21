@@ -595,15 +595,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> WAX_PALM_SAPLING = registerBlock("wax_palm_sapling",
             WaxPalmSapling::new);
 
-    ///Casuarina
-    public static final RegistryObject<Block> CASUARINA_LEAVES = registerBlock("casuarina_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> CASUARINA_SAPLING = registerBlock("casuarina_sapling",
-            CasuarinaSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_CASUARINA_SAPLING = BLOCKS.register("potted_casuarina_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.CASUARINA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
     ///Citrus
@@ -1953,11 +1945,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> LYCHEE_SAPLING = registerBlock("lychee_sapling",
             LycheeSapling::new);
 
-    //Jungle and laurel forest
-    public static final RegistryObject<Block> CHAMPAK_LEAVES = registerBlock("champak_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> CHAMPAK_SAPLING = registerBlock("champak_sapling",
-            ChampakSapling::new);
+
 
     //Chilean forests
     public static final RegistryObject<Block> COLIHUE_BAMBOO_LEAVES = registerBlock("colihue_bamboo_leaves",

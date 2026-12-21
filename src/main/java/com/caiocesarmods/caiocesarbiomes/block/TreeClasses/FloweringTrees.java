@@ -2,10 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.BlackwoodAcaciaSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.CallistemonSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.CamelliaSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.PohutukawaSapling;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.PohutukawaBeardBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.ModLeaves;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.PohutukawaFloweringLeaves;
@@ -59,9 +56,15 @@ public class FloweringTrees {
             () -> new FlowerPotBlock(FloweringTrees.CAMELLIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    //Champak
+    public static final RegistryObject<Block> CHAMPAK_LEAVES = registerBlock("champak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> CHAMPAK_SAPLING = registerBlock("champak_sapling",
+            ChampakSapling::new);
 
 
-    ///Pohutukawa
+
+    //Pohutukawa
     public static final RegistryObject<Block> POHUTUKAWA_LEAVES = registerBlock("pohutukawa_leaves",
             () -> new PohutukawaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),

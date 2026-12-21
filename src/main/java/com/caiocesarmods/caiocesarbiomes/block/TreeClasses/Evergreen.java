@@ -75,12 +75,23 @@ public class Evergreen {
     public static final RegistryObject<Block> CASTANOPSIS_SAPLING = registerBlock("castanopsis_sapling",
             CastanopsisSapling::new); //Hardy from zone 7 to 10
 
+    //Casuarina
+    public static final RegistryObject<Block> CASUARINA_LEAVES = registerBlock("casuarina_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> CASUARINA_SAPLING = registerBlock("casuarina_sapling",
+            CasuarinaSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_CASUARINA_SAPLING = BLOCKS.register("potted_casuarina_sapling",
+            () -> new FlowerPotBlock(Evergreen.CASUARINA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
 
     //Cinnamon
     public static final RegistryObject<Block> CINNAMON_LEAVES = registerBlock("cinnamon_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> CINNAMON_SAPLING = registerBlock("cinnamon_sapling",
             CinnamonSapling::new);
+
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);
