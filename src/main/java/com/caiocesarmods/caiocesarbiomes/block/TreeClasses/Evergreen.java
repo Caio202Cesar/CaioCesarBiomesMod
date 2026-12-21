@@ -109,6 +109,16 @@ public class Evergreen {
     public static final RegistryObject<Block> COLIHUE_BAMBOO_SAPLING = registerBlock("colihue_bamboo_sapling",
             ColihueBambooSapling::new);
 
+    //Common Lilly Pilly
+    public static final RegistryObject<Block> COMMON_LILLY_PILLY_LEAVES = registerBlock("common_lilly_pilly_leaves",
+            () -> new LillyPillyLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.COMMON_LILLY_PILLY_FRUITING_LEAVES));
+    public static final RegistryObject<Block> COMMON_LILLY_PILLY_FRUITING_LEAVES = registerBlock("common_lilly_pilly_fruiting_leaves",
+            () -> new LillyPillyFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.COMMON_LILLY_PILLY_LEAVES));
+    public static final RegistryObject<Block> COMMON_LILLY_PILLY_SAPLING = registerBlock("common_lilly_pilly_sapling",
+            CommonLillyPillySapling::new);
+
     //Cork Oak
     public static final RegistryObject<Block> CORK_OAK_LEAVES = registerBlock("cork_oak_leaves",
             ModLeaves::new);
@@ -196,16 +206,6 @@ public class Evergreen {
             KermesOakSapling::new);
 
     /// L
-    //Lilly Pilly
-    public static final RegistryObject<Block> COMMON_LILLY_PILLY_LEAVES = registerBlock("common_lilly_pilly_leaves",
-            () -> new LillyPillyLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.COMMON_LILLY_PILLY_FRUITING_LEAVES));
-    public static final RegistryObject<Block> COMMON_LILLY_PILLY_FRUITING_LEAVES = registerBlock("common_lilly_pilly_fruiting_leaves",
-            () -> new LillyPillyFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.COMMON_LILLY_PILLY_LEAVES));
-    public static final RegistryObject<Block> COMMON_LILLY_PILLY_SAPLING = registerBlock("common_lilly_pilly_sapling",
-            LillyPillySapling::new);
-
     //Live Oak
     public static final RegistryObject<Block> LIVE_OAK_LEAVES = registerBlock("live_oak_leaves",
             ModLeaves::new);
