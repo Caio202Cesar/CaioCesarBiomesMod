@@ -1564,13 +1564,15 @@ public class TreeFeatures {
 
     //Juniper
     /*
+    //Badlands' Utah juniper
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> UTAH_JUNIPER_TREE = register("juniper_tree", Feature.TREE.withConfiguration((
             new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.JUNIPER_LOG),
-                    new SimpleBlockStateProvider(States.JUNIPER_LEAVES),
+                    new SimpleBlockStateProvider(States.UTAH_JUNIPER_LEAVES),
                     new YewFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
                     new GiantTrunkPlacer(8, 3, 2),
                     new TwoLayerFeature(2, 0, 2))
             .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build()));*/
+    //Taiga and birch forest's common juniper
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> COMMON_JUNIPER_TREE = register("common_juniper_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.JUNIPER_LOG),
                     new SimpleBlockStateProvider(States.COMMON_JUNIPER_LEAVES),
