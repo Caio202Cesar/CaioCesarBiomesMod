@@ -4,8 +4,7 @@ import com.caiocesarmods.caiocesarbiomes.block.MiscBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.*;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 
@@ -47,35 +46,32 @@ public class ModItemGroup {
 
     };
 
-    public static final ItemGroup CONIFER = new ItemGroup("CaioCesarBiomes:ConiferTrees")
-    {
+    //Conifers
+    public static final ItemGroup CONIFER = new ItemGroup("CaioCesarBiomes:ConiferTrees") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(Conifers.COOK_PINE_SAPLING.get());
+            return new ItemStack(Conifers.CANARY_PINE_SAPLING.get());
         }
     };
 
-    public static final ItemGroup EVERGREEN = new ItemGroup("CaioCesarBiomes:EvergreenTrees")
-    {
+    //Evergreen trees
+    public static final ItemGroup EVERGREEN = new ItemGroup("CaioCesarBiomes:EvergreenTrees") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(TreeBlocks.DATE_SAPLING.get());
+            return new ItemStack(Evergreen.CASTANOPSIS_SAPLING.get());
         }
-
     };
 
     public static final ItemGroup ORCHARD = new ItemGroup("CaioCesarBiomes:OrchardTrees") {
         @Override
-        public ItemStack createIcon() {
-            return new ItemStack(OrchardTrees.APPLE_SAPLING.get());
-        }
+        public ItemStack createIcon() {return new ItemStack(OrchardTrees.APPLE_SAPLING.get());}
     };
 
     public static final ItemGroup FLOWERING = new ItemGroup("CaioCesarBiomes:FloweringTrees")
     {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(TreeBlocks.DATE_SAPLING.get());
+            return new ItemStack(FloweringTrees.POHUTUKAWA_SAPLING.get());
         }
 
     };
@@ -84,7 +80,7 @@ public class ModItemGroup {
     {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(TreeBlocks.DATE_SAPLING.get());
+            return new ItemStack(Deciduous.RED_MAPLE_SAPLING.get());
         }
 
     };

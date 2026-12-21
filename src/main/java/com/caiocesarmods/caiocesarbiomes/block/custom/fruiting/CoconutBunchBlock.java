@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -52,13 +53,13 @@ public class CoconutBunchBlock extends Block implements IForgeShearable {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.COCONUT_LEAVES.get();
+        return above.getBlock() == OrchardTrees.COCONUT_LEAVES.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.COCONUT_BUNCH.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.COCONUT_INFLORESCENCE.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.COCONUT_BUNCH.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.COCONUT_INFLORESCENCE.get(), RenderType.getCutout());
 
     }
 

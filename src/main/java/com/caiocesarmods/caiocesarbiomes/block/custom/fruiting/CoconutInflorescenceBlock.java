@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -46,7 +47,7 @@ public class CoconutInflorescenceBlock extends Block implements IForgeShearable 
         double chance = 0.00035f;
 
         if (random.nextDouble() < chance) {
-            worldIn.setBlockState(pos, TreeBlocks.COCONUT_BUNCH.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.COCONUT_BUNCH.get().getDefaultState());
 
         }
     }
@@ -55,7 +56,7 @@ public class CoconutInflorescenceBlock extends Block implements IForgeShearable 
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.COCONUT_LEAVES.get();
+        return above.getBlock() == OrchardTrees.COCONUT_LEAVES.get();
     }
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {

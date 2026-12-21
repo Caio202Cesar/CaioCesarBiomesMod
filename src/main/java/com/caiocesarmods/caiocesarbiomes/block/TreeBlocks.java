@@ -58,18 +58,7 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.LILLY_PILLY_LEAVES));
     public static final RegistryObject<Block> LILLY_PILLY_SAPLING = registerBlock("lilly_pilly_sapling",
             LillyPillySapling::new);
-    //Common Myrtle
-    public static final RegistryObject<Block> COMMON_MYRTLE_LEAVES = registerBlock("common_myrtle_leaves",
-            () -> new CommonMyrtleLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.COMMON_MYRTLE_FLOWERING_LEAVES));
-    public static final RegistryObject<Block> COMMON_MYRTLE_FLOWERING_LEAVES = registerBlock("common_myrtle_flowering_leaves",
-            () -> new CommonMyrtleFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.COMMON_MYRTLE_FRUITING_LEAVES));
-    public static final RegistryObject<Block> COMMON_MYRTLE_FRUITING_LEAVES = registerBlock("common_myrtle_fruiting_leaves",
-            () -> new CommonMyrtleFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.COMMON_MYRTLE_LEAVES));
-    public static final RegistryObject<Block> COMMON_MYRTLE_SAPLING = registerBlock("common_myrtle_sapling",
-            CommonMyrtleSapling::new);
+
 
     //Eucalyptus
     public static final RegistryObject<Block> EUCALYPTUS_LEAVES = registerBlock("eucalyptus_leaves",
@@ -547,20 +536,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> DATE_BUNCH = registerBlock("date_bunch",
             DateBunchBlock::new);
 
-    //Coconut
-    public static final RegistryObject<Block> COCONUT_LEAVES = registerBlock("coconut_leaves",
-            () -> new CoconutLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT)));
-    public static final RegistryObject<Block> COCONUT_INFLORESCENCE = registerBlock("coconut_inflorescence",
-            CoconutInflorescenceBlock::new);
-    public static final RegistryObject<Block> COCONUT_BUNCH = registerBlock("coconut_bunch",
-            CoconutBunchBlock::new);
-    public static final RegistryObject<Block> COCONUT_SAPLING = registerBlock("coconut_sapling",
-            CoconutSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_COCONUT_SAPLING = BLOCKS.register("potted_coconut_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.COCONUT_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
     //Oil Palm
     public static final RegistryObject<Block> OIL_PALM_LEAVES = registerBlock("oil_palm_leaves",
             () -> new OilPalmLeaves(AbstractBlock.Properties.create(Material.LEAVES)
@@ -822,15 +798,7 @@ public class TreeBlocks {
                     .zeroHardnessAndResistance().notSolid()));
 
 
-    //Coast Cottonwood
-    public static final RegistryObject<Block> COAST_COTTONWOOD_LEAVES = registerBlock("coast_cottonwood_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> COAST_COTTONWOOD_SAPLING = registerBlock("coast_cottonwood_sapling",
-            CoastCottonwoodSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_COAST_COTTONWOOD_SAPLING = BLOCKS.register("potted_coast_cottonwood_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.COAST_COTTONWOOD_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
     //Cork Oak
@@ -1343,11 +1311,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> LENGA_YELLOW_SAPLING = registerBlock("lenga_yellow_sapling",
             LengaYellowSapling::new);
 
-    //Coihue
-    public static final RegistryObject<Block> COIHUE_LEAVES = registerBlock("coihue_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> COIHUE_SAPLING = registerBlock("coihue_sapling",
-            CoihueSapling::new);
+
 
 
 
@@ -1947,11 +1911,7 @@ public class TreeBlocks {
 
 
 
-    //Chilean forests
-    public static final RegistryObject<Block> COLIHUE_BAMBOO_LEAVES = registerBlock("colihue_bamboo_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> COLIHUE_BAMBOO_SAPLING = registerBlock("colihue_bamboo_sapling",
-            ColihueBambooSapling::new);
+
 
 
     //Jungle
@@ -2008,10 +1968,7 @@ public class TreeBlocks {
 
 
     //Cool-mediterranean Coastal Grove
-    public static final RegistryObject<Block> COAST_LIVE_OAK_LEAVES = registerBlock("coast_live_oak_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> COAST_LIVE_OAK_SAPLING = registerBlock("coast_live_oak_sapling",
-            CoastLiveOakSapling::new);
+
 
     public static final RegistryObject<Block> SANTA_BARBARA_CEANOTHUS_LEAVES = registerBlock("santa_barbara_ceanothus_leaves",
             ModLeaves::new);

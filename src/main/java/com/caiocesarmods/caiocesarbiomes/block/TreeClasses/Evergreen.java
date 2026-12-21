@@ -32,6 +32,7 @@ public class Evergreen {
     public static final DeferredRegister<Block> BLOCKS
             = DeferredRegister.create(ForgeRegistries.BLOCKS, CaioCesarBiomesMod.MOD_ID);
 
+    /// B
     //Bismarck Palm
     public static final RegistryObject<Block> BISMARCK_PALM_LEAVES = registerBlock("bismarck_palm_leaves",
             ModLeaves::new);
@@ -42,6 +43,7 @@ public class Evergreen {
             () -> new FlowerPotBlock(Evergreen.BISMARCK_PALM_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// C
     //California Laurel
     public static final RegistryObject<Block> CALIFORNIA_LAUREL_LEAVES = registerBlock("california_laurel_leaves",
             ModLeaves::new);
@@ -90,6 +92,24 @@ public class Evergreen {
             ModLeaves::new);
     public static final RegistryObject<Block> CINNAMON_SAPLING = registerBlock("cinnamon_sapling",
             CinnamonSapling::new);
+
+    //Coast Live Oak
+    public static final RegistryObject<Block> COAST_LIVE_OAK_LEAVES = registerBlock("coast_live_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> COAST_LIVE_OAK_SAPLING = registerBlock("coast_live_oak_sapling",
+            CoastLiveOakSapling::new);
+
+    //Coihue
+    public static final RegistryObject<Block> COIHUE_LEAVES = registerBlock("coihue_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> COIHUE_SAPLING = registerBlock("coihue_sapling",
+            CoihueSapling::new);
+
+    //Colihue bamboo
+    public static final RegistryObject<Block> COLIHUE_BAMBOO_LEAVES = registerBlock("colihue_bamboo_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> COLIHUE_BAMBOO_SAPLING = registerBlock("colihue_bamboo_sapling",
+            ColihueBambooSapling::new);
 
 
 

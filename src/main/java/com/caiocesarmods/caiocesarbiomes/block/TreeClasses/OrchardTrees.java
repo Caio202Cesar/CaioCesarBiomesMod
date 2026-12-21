@@ -3,10 +3,7 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
-import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BananaBunchBlock;
-import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BananaFlowerBlock;
-import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BananaGreenBunchBlock;
-import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BananaStalkBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.logs.BananaLog;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
@@ -226,8 +223,6 @@ public class OrchardTrees {
             () -> new FlowerPotBlock(OrchardTrees.CHERRY_PLUM_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-
-
     //Citron
     public static final RegistryObject<Block> CITRON_LEAVES = registerBlock("citron_leaves",
             () -> new CitronLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -244,6 +239,23 @@ public class OrchardTrees {
     public static final RegistryObject<Block> POTTED_CITRON_SAPLING = BLOCKS.register("potted_citron_sapling",
             () -> new FlowerPotBlock(OrchardTrees.CITRON_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
+
+    //Coconut
+    public static final RegistryObject<Block> COCONUT_LEAVES = registerBlock("coconut_leaves",
+            () -> new CoconutLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT)));
+    public static final RegistryObject<Block> COCONUT_INFLORESCENCE = registerBlock("coconut_inflorescence",
+            CoconutInflorescenceBlock::new);
+    public static final RegistryObject<Block> COCONUT_BUNCH = registerBlock("coconut_bunch",
+            CoconutBunchBlock::new);
+    public static final RegistryObject<Block> COCONUT_SAPLING = registerBlock("coconut_sapling",
+            CoconutSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_COCONUT_SAPLING = BLOCKS.register("potted_coconut_sapling",
+            () -> new FlowerPotBlock(OrchardTrees.COCONUT_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+
 
 
 
