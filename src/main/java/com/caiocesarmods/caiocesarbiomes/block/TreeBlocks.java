@@ -51,109 +51,13 @@ public class TreeBlocks {
 
 
 
-    ///Milkwood = Apocynaceae
-    //Plumeria
-    public static final RegistryObject<Block> RED_PLUMERIA_LEAVES = registerBlock("plumeria_red_leaves",
-            () -> new TropicalSubtropicalDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.RED_PLUMERIA_BRANCHES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> RED_PLUMERIA_BRANCHES = registerBlock("plumeria_red_branches",
-            () -> new TropicalSubtropicalDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.RED_PLUMERIA_LEAVES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> RED_PLUMERIA_SAPLING = registerBlock("plumeria_red_sapling",
-            PlumeriaRedSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_RED_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_red_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.RED_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
-    public static final RegistryObject<Block> WHITE_PLUMERIA_LEAVES = registerBlock("plumeria_white_leaves",
-            () -> new TropicalSubtropicalDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.WHITE_PLUMERIA_BRANCHES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> WHITE_PLUMERIA_BRANCHES = registerBlock("plumeria_white_branches",
-            () -> new TropicalSubtropicalDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.WHITE_PLUMERIA_LEAVES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> WHITE_PLUMERIA_SAPLING = registerBlock("plumeria_white_sapling",
-            PlumeriaWhiteSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_WHITE_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_white_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.WHITE_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
-    public static final RegistryObject<Block> YELLOW_PLUMERIA_LEAVES = registerBlock("plumeria_yellow_leaves",
-            () -> new TropicalSubtropicalDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.YELLOW_PLUMERIA_BRANCHES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> YELLOW_PLUMERIA_BRANCHES = registerBlock("plumeria_yellow_branches",
-            () -> new TropicalSubtropicalDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.YELLOW_PLUMERIA_LEAVES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> YELLOW_PLUMERIA_SAPLING = registerBlock("plumeria_yellow_sapling",
-            PlumeriaYellowSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_YELLOW_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_yellow_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.YELLOW_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
-    public static final RegistryObject<Block> PINK_PLUMERIA_LEAVES = registerBlock("plumeria_pink_leaves",
-            () -> new TropicalSubtropicalDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PINK_PLUMERIA_BRANCHES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> PINK_PLUMERIA_BRANCHES = registerBlock("plumeria_pink_branches",
-            () -> new TropicalSubtropicalDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PINK_PLUMERIA_LEAVES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> PINK_PLUMERIA_SAPLING = registerBlock("plumeria_pink_sapling",
-            PlumeriaPinkSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_PINK_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_pink_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.PINK_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
-    public static final RegistryObject<Block> ORANGE_PLUMERIA_LEAVES = registerBlock("plumeria_orange_leaves",
-            () -> new TropicalSubtropicalDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.ORANGE_PLUMERIA_BRANCHES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> ORANGE_PLUMERIA_BRANCHES = registerBlock("plumeria_orange_branches",
-            () -> new TropicalSubtropicalDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.ORANGE_PLUMERIA_LEAVES,
-                    ModBlocks.DEAD_PLUMERIA_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 10));
-    public static final RegistryObject<Block> ORANGE_PLUMERIA_SAPLING = registerBlock("plumeria_orange_sapling",
-            PlumeriaOrangeSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_ORANGE_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_orange_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.ORANGE_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
 
 
 
 
-    ///Lauraceae laurel-based trees (camphor is actually an exception)
+
 
 
 
@@ -170,11 +74,6 @@ public class TreeBlocks {
             ModLeaves::new);
     public static final RegistryObject<Block> SWAMPBAY_SAPLING = registerBlock("swampbay_sapling",
             SwampbaySapling::new);
-    //Phoebe Zhennan (Laurel Jungle Tree)
-    public static final RegistryObject<Block> PHOEBE_ZHENNAN_LEAVES = registerBlock("phoebe_zhennan_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> PHOEBE_ZHENNAN_SAPLING = registerBlock("phoebe_zhennan_sapling",
-            PhoebeZhennanSapling::new);
 
 
 
@@ -182,7 +81,7 @@ public class TreeBlocks {
 
 
 
-    ///Sorbus (Malinae trees, like apple, crabapple, rowan, loquat, hawthorn, quince, pear)
+
 
 
 
@@ -541,76 +440,16 @@ public class TreeBlocks {
 
 
 
-    ///Pecan
-    public static final RegistryObject<Block> PECAN_LEAVES = registerBlock("pecan_leaves",
-            () -> new PecanLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> PECAN_FRUITING_LEAVES = registerBlock("pecan_fruiting_leaves",
-            () -> new PecanFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PECAN_LEAVES));
-    public static final RegistryObject<Block> PECAN_FALL_LEAVES = registerBlock("pecan_fall_leaves",
-            () -> new PecanFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PECAN_BRANCHES));
-    public static final RegistryObject<Block> PECAN_BRANCHES = registerBlock("pecan_branches",
-            () -> new PecanWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PECAN_LEAVES));
-    public static final RegistryObject<Block> PECAN_SAPLING = registerBlock("pecan_sapling",
-            PecanSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_PECAN_SAPLING = BLOCKS.register("potted_pecan_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.PECAN_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
-
-    ///Diospyros
-    //Persimmon
-    public static final RegistryObject<Block> PERSIMMON_LEAVES = registerBlock("persimmon_leaves",
-            () -> new PersimmonLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> PERSIMMON_FALL_LEAVES = registerBlock("persimmon_fall_leaves",
-            () -> new PersimmonFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PERSIMMON_BRANCHES));
-    public static final RegistryObject<Block> PERSIMMON_FRUITING_LEAVES = registerBlock("persimmon_fruiting_leaves",
-            () -> new TemperateCropLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PERSIMMON_LEAVES,
-                    ModItems.PERSIMMON,
-                    true));
-    public static final RegistryObject<Block> PERSIMMON_FALL_FRUITING_LEAVES = registerBlock("persimmon_fall_fruiting_leaves",
-            () -> new PersimmonFallFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PERSIMMON_FRUITING_BRANCHES));
-    public static final RegistryObject<Block> PERSIMMON_BRANCHES = registerBlock("persimmon_branches",
-            () -> new PersimmonWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PERSIMMON_LEAVES));
-    public static final RegistryObject<Block> PERSIMMON_FRUITING_BRANCHES = registerBlock("persimmon_fruiting_branches",
-            () -> new PersimmonWinterFruitingBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PERSIMMON_BRANCHES));
-    public static final RegistryObject<Block> PERSIMMON_SAPLING = registerBlock("persimmon_sapling",
-            PersimmonSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_PERSIMMON_SAPLING = BLOCKS.register("potted_persimmon_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.PERSIMMON_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
 
 
-    ///Pistachio
-    public static final RegistryObject<Block> PISTACHIO_LEAVES = registerBlock("pistachio_leaves",
-            () -> new PistachioLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> PISTACHIO_FRUITING_LEAVES = registerBlock("pistachio_fruiting_leaves",
-            () -> new PistachioFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PISTACHIO_LEAVES));
-    public static final RegistryObject<Block> PISTACHIO_BRANCHES = registerBlock("pistachio_branches",
-            () -> new PistachioWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PISTACHIO_LEAVES));
-    public static final RegistryObject<Block> PISTACHIO_SAPLING = registerBlock("pistachio_sapling",
-            PistachioSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_PISTACHIO_SAPLING = BLOCKS.register("potted_pistachio_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.PISTACHIO_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
+
+
+
+
+
     //Terebinth
     public static final RegistryObject<Block> TEREBINTH_LEAVES = registerBlock("terebinth_leaves",
             () -> new TerebinthLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -633,25 +472,7 @@ public class TreeBlocks {
 
 
 
-    ///Plane
-    public static final RegistryObject<Block> PLANE_LEAVES = registerBlock("plane_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.PLANE_FALL_LEAVES,
-                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
-    public static final RegistryObject<Block> PLANE_FALL_LEAVES = registerBlock("plane_fall_leaves",
-            () -> new PlaneFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PLANE_BRANCHES));
-    public static final RegistryObject<Block> PLANE_BRANCHES = registerBlock("plane_branches",
-            () -> new PlaneWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PLANE_LEAVES));
-    public static final RegistryObject<Block> PLANE_SAPLING = registerBlock("plane_sapling",
-            PlaneSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_PLANE_SAPLING = BLOCKS.register("potted_plane_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.PLANE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
 
@@ -982,42 +803,9 @@ public class TreeBlocks {
 
 
 
-    ///Pink Ivory
-    public static final RegistryObject<Block> PINK_IVORY_LEAVES = registerBlock("pink_ivory_leaves",
-            () -> new PinkIvoryLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> PINK_IVORY_FALL_LEAVES = registerBlock("pink_ivory_fall_leaves",
-            () -> new PinkIvoryFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PINK_IVORY_BRANCHES));
-    public static final RegistryObject<Block> PINK_IVORY_FRUITING_LEAVES = registerBlock("pink_ivory_fruiting_leaves",
-            () -> new PinkIvoryFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PINK_IVORY_LEAVES));
-    public static final RegistryObject<Block> PINK_IVORY_BRANCHES = registerBlock("pink_ivory_branches",
-            () -> new PinkIvoryDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.PINK_IVORY_LEAVES));
-    public static final RegistryObject<Block> PINK_IVORY_SAPLING = registerBlock("pink_ivory_sapling",
-            PinkIvorySapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_PINK_IVORY_SAPLING = BLOCKS.register("potted_pink_ivory_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.PINK_IVORY_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
-    ///Orchid tree
-    public static final RegistryObject<Block> ORCHID_TREE_LEAVES = registerBlock("orchid_tree_leaves",
-            () -> new OrchidTreeLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> ORCHID_TREE_BRANCHES = registerBlock("orchid_tree_branches",
-            () -> new OrchidTreeDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.ORCHID_TREE_FLOWERING_BRANCHES));
-    public static final RegistryObject<Block> ORCHID_TREE_FLOWERING_BRANCHES = registerBlock("orchid_tree_flowering_branches",
-            () -> new OrchidTreeFloweringBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.ORCHID_TREE_LEAVES));
-    public static final RegistryObject<Block> ORCHID_TREE_SAPLING = registerBlock("orchid_tree_sapling",
-            OrchidTreeSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_ORCHID_TREE_SAPLING = BLOCKS.register("potted_orchid_tree_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.ORCHID_TREE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
+
 
     ///Teak
     public static final RegistryObject<Block> TEAK_LEAVES = registerBlock("teak_leaves",

@@ -278,6 +278,14 @@ public class Evergreen {
             () -> new FlowerPotBlock(Evergreen.OCOTEA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// P
+    //Phoebe Zhennan (Laurel Jungle Tree)
+    public static final RegistryObject<Block> PHOEBE_ZHENNAN_LEAVES = registerBlock("phoebe_zhennan_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> PHOEBE_ZHENNAN_SAPLING = registerBlock("phoebe_zhennan_sapling",
+            PhoebeZhennanSapling::new);
+
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);

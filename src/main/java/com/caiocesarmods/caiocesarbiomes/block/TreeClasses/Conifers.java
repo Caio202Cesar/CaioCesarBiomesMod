@@ -261,18 +261,12 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.NORFOLK_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-
-
-
-
-
+    /// P
     // Patagonian Cypress
     public static final RegistryObject<Block> PATAGONIAN_CYPRESS_LEAVES = registerBlock("patagonian_cypress_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> PATAGONIAN_CYPRESS_SAPLING = registerBlock("patagonian_cypress_sapling",
             PatagonianCypressSapling::new);
-
-
 
     //Pinyon
     public static final RegistryObject<Block> PINYON_LEAVES = registerBlock("pinyon_leaves",
@@ -284,7 +278,21 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.PINYON_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-    //Mediterranean Pines
+    //Ponderosa Pine
+    public static final RegistryObject<Block> PONDEROSA_PINE_LEAVES = registerBlock("ponderosa_pine_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> PONDEROSA_PINE_SAPLING = registerBlock("ponderosa_pine_sapling",
+            PonderosaPineSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_PONDEROSA_PINE_SAPLING = BLOCKS.register("potted_ponderosa_pine_sapling",
+            () -> new FlowerPotBlock(Conifers.PONDEROSA_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+
+
+
+
+
     public static final RegistryObject<Block> STONE_PINE_LEAVES = registerBlock("stone_pine_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> STONE_PINE_SAPLING = registerBlock("stone_pine_sapling",
@@ -296,7 +304,6 @@ public class Conifers {
 
 
 
-    //Yellow pines
     public static final RegistryObject<Block> SLASH_PINE_LEAVES = registerBlock("slash_pine_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> SLASH_PINE_SAPLING = registerBlock("slash_pine_sapling",
@@ -306,15 +313,7 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.SLASH_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
-    //Ponderosa Pine
-    public static final RegistryObject<Block> PONDEROSA_PINE_LEAVES = registerBlock("ponderosa_pine_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> PONDEROSA_PINE_SAPLING = registerBlock("ponderosa_pine_sapling",
-            PonderosaPineSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_PONDEROSA_PINE_SAPLING = BLOCKS.register("potted_ponderosa_pine_sapling",
-            () -> new FlowerPotBlock(Conifers.PONDEROSA_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
 
