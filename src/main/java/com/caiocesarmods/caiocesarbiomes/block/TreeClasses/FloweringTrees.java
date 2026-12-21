@@ -2,8 +2,12 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.BlackwoodAcaciaSapling;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.CallistemonSapling;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.CamelliaSapling;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.PohutukawaSapling;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.PohutukawaBeardBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.ModLeaves;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.PohutukawaFloweringLeaves;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.PohutukawaLeaves;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
@@ -32,6 +36,29 @@ public class FloweringTrees {
 
     public static final DeferredRegister<Block> BLOCKS
             = DeferredRegister.create(ForgeRegistries.BLOCKS, CaioCesarBiomesMod.MOD_ID);
+
+    //Blackwood acacia
+    public static final RegistryObject<Block> BLACKWOOD_ACACIA_LEAVES = registerBlock("blackwood_acacia_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> BLACKWOOD_ACACIA_SAPLING = registerBlock("blackwood_acacia_sapling",
+            BlackwoodAcaciaSapling::new);
+
+    //Callistemon
+    public static final RegistryObject<Block> CALLISTEMON_LEAVES = registerBlock("callistemon_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> CALLISTEMON_SAPLING = registerBlock("callistemon_sapling",
+            CallistemonSapling::new);
+
+    //Camellia
+    public static final RegistryObject<Block> CAMELLIA_LEAVES = registerBlock("camellia_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> CAMELLIA_SAPLING = registerBlock("camellia_sapling",
+            CamelliaSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_CAMELLIA_SAPLING = BLOCKS.register("potted_camellia_sapling",
+            () -> new FlowerPotBlock(FloweringTrees.CAMELLIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
 
     ///Pohutukawa

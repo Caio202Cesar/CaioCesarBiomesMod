@@ -6,10 +6,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.*;
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FloweringTrees;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.*;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -2546,18 +2543,18 @@ public class TreeFeatures {
 
         protected static final BlockState LAUREL_LOG = ModWood.LAUREL_LOG.get().getDefaultState();
         protected static final BlockState AVOCADO_LEAVES = OrchardTrees.AVOCADO_LEAVES.get().getDefaultState();
-        protected static final BlockState MACHILLUS_LEAVES = TreeBlocks.MACHILLUS_LEAVES.get().getDefaultState();
-        protected static final BlockState OCOTEA_LEAVES = TreeBlocks.OCOTEA_LEAVES.get().getDefaultState();
-        protected static final BlockState CALIFORNIA_LAUREL_LEAVES = TreeBlocks.CALIFORNIA_LAUREL_LEAVES.get().getDefaultState();
-        protected static final BlockState REDBAY_LEAVES = TreeBlocks.REDBAY_LEAVES.get().getDefaultState();
-        protected static final BlockState SWAMPBAY_LEAVES = TreeBlocks.SWAMPBAY_LEAVES.get().getDefaultState();
-        protected static final BlockState PHOEBE_ZHENNAN_LEAVES = TreeBlocks.PHOEBE_ZHENNAN_LEAVES.get().getDefaultState();
+        protected static final BlockState MACHILLUS_LEAVES = Evergreen.MACHILLUS_LEAVES.get().getDefaultState();
+        protected static final BlockState OCOTEA_LEAVES = Evergreen.OCOTEA_LEAVES.get().getDefaultState();
+        protected static final BlockState CALIFORNIA_LAUREL_LEAVES = Evergreen.CALIFORNIA_LAUREL_LEAVES.get().getDefaultState();
+        protected static final BlockState REDBAY_LEAVES = Evergreen.REDBAY_LEAVES.get().getDefaultState();
+        protected static final BlockState SWAMPBAY_LEAVES = Evergreen.SWAMPBAY_LEAVES.get().getDefaultState();
+        protected static final BlockState PHOEBE_ZHENNAN_LEAVES = Evergreen.PHOEBE_ZHENNAN_LEAVES.get().getDefaultState();
 
         protected static final BlockState AGATHIS_LOG = ModWood.AGATHIS_LOG.get().getDefaultState();
         protected static final BlockState AGATHIS_LEAVES = Conifers.AGATHIS_LEAVES.get().getDefaultState();
 
         protected static final BlockState BLACKWOOD_ACACIA_LOG = ModWood.BLACKWOOD_ACACIA_LOG.get().getDefaultState();
-        protected static final BlockState BLACKWOOD_ACACIA_LEAVES = TreeBlocks.BLACKWOOD_ACACIA_LEAVES.get().getDefaultState();
+        protected static final BlockState BLACKWOOD_ACACIA_LEAVES = FloweringTrees.BLACKWOOD_ACACIA_LEAVES.get().getDefaultState();
 
         protected static final BlockState STONE_OAK_LOG = ModWood.STONE_OAK_LOG.get().getDefaultState();
         protected static final BlockState STONE_OAK_LEAVES = TreeBlocks.STONE_OAK_LEAVES.get().getDefaultState();
@@ -2572,7 +2569,7 @@ public class TreeFeatures {
         protected static final BlockState RAINBOW_EUCALYPTUS_LEAVES = TreeBlocks.RAINBOW_EUCALYPTUS_LEAVES.get().getDefaultState();
 
         protected static final BlockState CAMPHOR_LOG = ModWood.CAMPHOR_LOG.get().getDefaultState();
-        protected static final BlockState CAMPHOR_LEAVES = TreeBlocks.CAMPHOR_LEAVES.get().getDefaultState();
+        protected static final BlockState CAMPHOR_LEAVES = Evergreen.CAMPHOR_LEAVES.get().getDefaultState();
 
 
 
@@ -2671,7 +2668,7 @@ public class TreeFeatures {
         protected static final BlockState ASPEN_TAIGA_SPRING_BRANCHES = Deciduous.ASPEN_BRANCHES.get().getDefaultState();
 
         protected static final BlockState BISMARCK_PALM_LOG = ModWood.BISMARCK_PALM_LOG.get().getDefaultState();
-        protected static final BlockState BISMARCK_PALM_LEAVES = TreeBlocks.BISMARCK_PALM_LEAVES.get().getDefaultState();
+        protected static final BlockState BISMARCK_PALM_LEAVES = Evergreen.BISMARCK_PALM_LEAVES.get().getDefaultState();
 
         protected static final BlockState MARULA_LOG = ModWood.MARULA_LOG.get().getDefaultState();
         protected static final BlockState MARULA_LEAVES = TreeBlocks.MARULA_LEAVES.get().getDefaultState();
@@ -2862,7 +2859,7 @@ public class TreeFeatures {
         protected static final BlockState STARFRUIT_LEAVES = TreeBlocks.STARFRUIT_LEAVES.get().getDefaultState();
 
         protected static final BlockState TEA_LOG = ModWood.TEA_LOG.get().getDefaultState();
-        protected static final BlockState CAMELLIA_LEAVES = TreeBlocks.CAMELLIA_LEAVES.get().getDefaultState();
+        protected static final BlockState CAMELLIA_LEAVES = FloweringTrees.CAMELLIA_LEAVES.get().getDefaultState();
         protected static final BlockState TEA_LEAVES = TreeBlocks.TEA_LEAVES.get().getDefaultState();
         protected static final BlockState SCHIMA_LEAVES = TreeBlocks.SCHIMA_LEAVES.get().getDefaultState();
 
@@ -2894,15 +2891,15 @@ public class TreeFeatures {
 
 
         protected static final BlockState COTTONWOOD_LOG = ModWood.COTTONWOOD_LOG.get().getDefaultState();
-        protected static final BlockState BLACK_POPLAR_LEAVES = TreeBlocks.BLACK_POPLAR_LEAVES.get().getDefaultState();
-        protected static final BlockState FREMONT_POPLAR_LEAVES = TreeBlocks.FREMONT_POPLAR_LEAVES.get().getDefaultState();
+        protected static final BlockState BLACK_POPLAR_LEAVES = Deciduous.BLACK_POPLAR_LEAVES.get().getDefaultState();
+        protected static final BlockState FREMONT_POPLAR_LEAVES = Deciduous.FREMONT_POPLAR_LEAVES.get().getDefaultState();
 
         protected static final BlockState NOTHOFAGUS_LOG = ModWood.NOTHOFAGUS_LOG.get().getDefaultState();
-        protected static final BlockState SOUTHERN_BEECH_LEAVES = TreeBlocks.SOUTHERN_BEECH_LEAVES.get().getDefaultState();
-        protected static final BlockState COIHUE_LEAVES = TreeBlocks.COIHUE_LEAVES.get().getDefaultState();
-        protected static final BlockState RED_AUTUMN_LENGA_LEAVES = TreeBlocks.RED_LENGA_LEAVES.get().getDefaultState();
-        protected static final BlockState ORANGE_AUTUMN_LENGA_LEAVES = TreeBlocks.ORANGE_LENGA_LEAVES.get().getDefaultState();
-        protected static final BlockState YELLOW_AUTUMN_LENGA_LEAVES = TreeBlocks.YELLOW_LENGA_LEAVES.get().getDefaultState();
+        protected static final BlockState SOUTHERN_BEECH_LEAVES = Deciduous.SOUTHERN_BEECH_LEAVES.get().getDefaultState();
+        protected static final BlockState COIHUE_LEAVES = Evergreen.COIHUE_LEAVES.get().getDefaultState();
+        protected static final BlockState RED_AUTUMN_LENGA_LEAVES = Deciduous.RED_LENGA_LEAVES.get().getDefaultState();
+        protected static final BlockState ORANGE_AUTUMN_LENGA_LEAVES = Deciduous.ORANGE_LENGA_LEAVES.get().getDefaultState();
+        protected static final BlockState YELLOW_AUTUMN_LENGA_LEAVES = Deciduous.YELLOW_LENGA_LEAVES.get().getDefaultState();
 
         protected static final BlockState ILEX_LOG = ModWood.ILEX_LOG.get().getDefaultState();
         protected static final BlockState HOLLY_LEAVES = TreeBlocks.HOLLY_LEAVES.get().getDefaultState();
@@ -2920,7 +2917,7 @@ public class TreeFeatures {
         protected static final BlockState CANARY_PINE_LEAVES = Conifers.CANARY_PINE_LEAVES.get().getDefaultState();
 
         protected static final BlockState SPRUCE_LOG = Blocks.SPRUCE_LOG.getDefaultState();
-        protected static final BlockState BLUE_SPRUCE_LEAVES = TreeBlocks.BLUE_SPRUCE_LEAVES.get().getDefaultState();
+        protected static final BlockState BLUE_SPRUCE_LEAVES = Conifers.BLUE_SPRUCE_LEAVES.get().getDefaultState();
 
         protected static final BlockState DARK_OAK_LOG = Blocks.DARK_OAK_LOG.getDefaultState();
         protected static final BlockState DARK_OAK_LEAVES = Blocks.DARK_OAK_LEAVES.getDefaultState();

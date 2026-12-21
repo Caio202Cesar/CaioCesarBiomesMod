@@ -522,7 +522,7 @@ public class ModWood {
             ModPlanks::new);
 
 
-    /// Cottonwood
+    /// Cottonwood (https://www.theeyrye.com/populus.html)
     public static final RegistryObject<Block> COTTONWOOD_LOG = registerBlock("cottonwood_log",
             ModLogs::new);
     public static final RegistryObject<Block> COTTONWOOD_WOOD = registerBlock("cottonwood_wood",

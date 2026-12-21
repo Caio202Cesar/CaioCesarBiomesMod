@@ -70,6 +70,32 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.BALD_CYPRESS_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    //Blue Spruce
+    public static final RegistryObject<Block> BLUE_SPRUCE_LEAVES = registerBlock("blue_spruce_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> BLUE_SPRUCE_SAPLING = registerBlock("blue_spruce_sapling",
+            BlueSpruceSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_BLUE_SPRUCE_SAPLING = BLOCKS.register("potted_blue_spruce_sapling",
+            () -> new FlowerPotBlock(Conifers.BLUE_SPRUCE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    //Brutia Pine
+    public static final RegistryObject<Block> BRUTIA_PINE_LEAVES = registerBlock("brutia_pine_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> BRUTIA_PINE_SAPLING = registerBlock("brutia_pine_sapling",
+            BrutiaPineSapling::new);
+
+    //Bunya Pine
+    public static final RegistryObject<Block> BUNYA_PINE_LEAVES = registerBlock("bunya_pine_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> BUNYA_PINE_SAPLING = registerBlock("bunya_pine_sapling",
+            BunyaPineSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_BUNYA_PINE_SAPLING = BLOCKS.register("potted_bunya_pine_sapling",
+            () -> new FlowerPotBlock(Conifers.BUNYA_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
     ///Araucaria
     //Cook Pine
@@ -100,15 +126,7 @@ public class Conifers {
     public static final RegistryObject<Block> POTTED_MONKEY_PUZZLE_SAPLING = BLOCKS.register("potted_monkey_puzzle_sapling",
             () -> new FlowerPotBlock(Conifers.MONKEY_PUZZLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
-    //Bunya Pine
-    public static final RegistryObject<Block> BUNYA_PINE_LEAVES = registerBlock("bunya_pine_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> BUNYA_PINE_SAPLING = registerBlock("bunya_pine_sapling",
-            BunyaPineSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_BUNYA_PINE_SAPLING = BLOCKS.register("potted_bunya_pine_sapling",
-            () -> new FlowerPotBlock(Conifers.BUNYA_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
     //Hoop Pine
     public static final RegistryObject<Block> HOOP_PINE_LEAVES = registerBlock("hoop_pine_leaves",
             ModLeaves::new);
@@ -184,10 +202,7 @@ public class Conifers {
             ModLeaves::new);
     public static final RegistryObject<Block> MARITIME_PINE_SAPLING = registerBlock("maritime_pine_sapling",
             MaritimePineSapling::new);
-    public static final RegistryObject<Block> BRUTIA_PINE_LEAVES = registerBlock("brutia_pine_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> BRUTIA_PINE_SAPLING = registerBlock("brutia_pine_sapling",
-            BrutiaPineSapling::new);
+
     //Yellow pines
     public static final RegistryObject<Block> SLASH_PINE_LEAVES = registerBlock("slash_pine_leaves",
             ModLeaves::new);

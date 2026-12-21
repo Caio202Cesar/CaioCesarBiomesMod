@@ -2,10 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.AspenSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.BaobabSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.BeechSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.JapaneseMapleSapling;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabBudBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabFlowerBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabFruitBlock;
@@ -122,6 +119,27 @@ public class Deciduous {
     public static final RegistryObject<Block> POTTED_BEECH_SAPLING = BLOCKS.register("potted_beech_sapling",
             () -> new FlowerPotBlock(Deciduous.BEECH_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
+
+    //Black Poplar
+    public static final RegistryObject<Block> BLACK_POPLAR_LEAVES = registerBlock("black_poplar_leaves",
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BLACK_POPLAR_FALL_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 2)); //May produce cottons => string source
+    public static final RegistryObject<Block> BLACK_POPLAR_FALL_LEAVES = registerBlock("black_poplar_fall_leaves",
+            () -> new BlackPoplarFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.BLACK_POPLAR_BRANCHES));
+    public static final RegistryObject<Block> BLACK_POPLAR_BRANCHES = registerBlock("black_poplar_branches",
+            () -> new BlackPoplarWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.BLACK_POPLAR_LEAVES));
+    public static final RegistryObject<Block> BLACK_POPLAR_SAPLING = registerBlock("black_poplar_sapling",
+            BlackPoplarSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_BLACK_POPLAR_SAPLING = BLOCKS.register("potted_black_poplar_sapling",
+            () -> new FlowerPotBlock(Deciduous.BLACK_POPLAR_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
     /// Maple
     //Japanese Maple
