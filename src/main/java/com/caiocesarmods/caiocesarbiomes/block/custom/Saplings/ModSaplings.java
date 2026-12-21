@@ -34,7 +34,7 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.BANANA_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_BANANA_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(OrchardTrees.BAOBAB_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.BAOBAB_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Deciduous.BEECH_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Deciduous.POTTED_BEECH_SAPLING.get(), RenderType.getCutout());
@@ -209,7 +209,7 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(Deciduous.RED_LENGA_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Deciduous.YELLOW_LENGA_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(OrchardTrees.LILLY_PILLY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.LILLY_PILLY_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Evergreen.LIVE_OAK_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Evergreen.POTTED_LIVE_OAK_SAPLING.get(), RenderType.getCutout());

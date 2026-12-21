@@ -2682,8 +2682,8 @@ public class TreeFeatures {
         protected static final BlockState SAUSAGE_TREE_LOG = ModWood.SAUSAGE_TREE_LOG.get().getDefaultState();
         protected static final BlockState SAUSAGE_TREE_LEAVES = TreeBlocks.SAUSAGE_TREE_LEAVES.get().getDefaultState();
 
-        protected static final BlockState BREADFRUIT_LEAVES = TreeBlocks.BREADFRUIT_LEAVES.get().getDefaultState();
-        protected static final BlockState DURIAN_LEAVES = TreeBlocks.DURIAN_LEAVES.get().getDefaultState();
+        protected static final BlockState BREADFRUIT_LEAVES = OrchardTrees.BREADFRUIT_LEAVES.get().getDefaultState();
+        protected static final BlockState DURIAN_LEAVES = OrchardTrees.DURIAN_LEAVES.get().getDefaultState();
 
         /// Sorbus
         protected static final BlockState SORBUS_LOG = ModWood.SORBUS_LOG.get().getDefaultState();
@@ -2867,13 +2867,13 @@ public class TreeFeatures {
         protected static final BlockState SCHIMA_LEAVES = TreeBlocks.SCHIMA_LEAVES.get().getDefaultState();
 
         protected static final BlockState CITRUS_LOG = ModWood.CITRUS_LOG.get().getDefaultState();
-        protected static final BlockState ORANGE_LEAVES = TreeBlocks.ORANGE_LEAVES.get().getDefaultState();
-        protected static final BlockState LEMON_LEAVES = TreeBlocks.LEMON_LEAVES.get().getDefaultState();
-        protected static final BlockState MANDARIN_LEAVES = TreeBlocks.MANDARIN_LEAVES.get().getDefaultState();
-        protected static final BlockState TAHITI_LIME_LEAVES = TreeBlocks.TAHITI_LIME_LEAVES.get().getDefaultState();
-        protected static final BlockState CITRON_LEAVES = TreeBlocks.CITRON_LEAVES.get().getDefaultState();
-        protected static final BlockState BUDDAH_HAND_LEAVES = TreeBlocks.BUDDHA_HAND_LEAVES.get().getDefaultState();
-        protected static final BlockState GRAPEFRUIT_LEAVES = TreeBlocks.GRAPEFRUIT_LEAVES.get().getDefaultState();
+        protected static final BlockState ORANGE_LEAVES = OrchardTrees.ORANGE_LEAVES.get().getDefaultState();
+        protected static final BlockState LEMON_LEAVES = OrchardTrees.LEMON_LEAVES.get().getDefaultState();
+        protected static final BlockState MANDARIN_LEAVES = OrchardTrees.MANDARIN_LEAVES.get().getDefaultState();
+        protected static final BlockState TAHITI_LIME_LEAVES = OrchardTrees.TAHITI_LIME_LEAVES.get().getDefaultState();
+        protected static final BlockState CITRON_LEAVES = OrchardTrees.CITRON_LEAVES.get().getDefaultState();
+        protected static final BlockState BUDDAH_HAND_LEAVES = OrchardTrees.BUDDHA_HAND_LEAVES.get().getDefaultState();
+        protected static final BlockState GRAPEFRUIT_LEAVES = OrchardTrees.GRAPEFRUIT_LEAVES.get().getDefaultState();
 
         protected static final BlockState LIVE_OAK_LOG = ModWood.LIVE_OAK_LOG.get().getDefaultState();
         protected static final BlockState LIVE_OAK_LEAVES = TreeBlocks.LIVE_OAK_LEAVES.get().getDefaultState();
