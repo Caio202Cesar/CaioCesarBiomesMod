@@ -35,12 +35,6 @@ public class RainbowEucalyptusSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.RAINBOW_EUCALYPTUS_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 10 to 12 (1.2f), requires wet biomes.
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

@@ -30,12 +30,6 @@ public class WaxLeafPrivetSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.WAX_LEAF_PRIVET_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     public boolean ticksRandomly(BlockState state) {
         return true;
     }

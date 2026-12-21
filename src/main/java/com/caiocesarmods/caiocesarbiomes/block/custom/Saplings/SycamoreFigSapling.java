@@ -35,13 +35,6 @@ public class SycamoreFigSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 10 to 13 (2F)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

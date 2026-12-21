@@ -34,13 +34,6 @@ public class PonderosaPineSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.PONDEROSA_PINE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_PONDEROSA_PINE_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 3 to 8
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

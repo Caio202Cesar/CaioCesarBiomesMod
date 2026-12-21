@@ -15,7 +15,6 @@ import net.minecraft.util.math.BlockRayTraceResult;
 import net.minecraft.util.text.StringTextComponent;
 import net.minecraft.world.IBlockReader;
 import net.minecraft.world.World;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.ConfiguredFeature;
 import net.minecraft.world.server.ServerWorld;
@@ -25,19 +24,13 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class WhiteOleanderSapling extends SaplingBlock {
-    public WhiteOleanderSapling() {
-        super(new WhiteOleanderShrub(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
-                    .sound(SoundType.PLANT));
+public class OleanderPinkSapling extends SaplingBlock {
+    public OleanderPinkSapling() {
+        super(new PinkOleanderShrub(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+                .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.OLEANDER_WHITE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_OLEANDER_WHITE_SAPLING.get(), RenderType.getCutout());
-
-    }
-
+    //Hardy to zone 8
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
@@ -50,7 +43,6 @@ public class WhiteOleanderSapling extends SaplingBlock {
      * @param pos
      * @param random
      */
-    //Hardy to zone 8
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
@@ -187,16 +179,18 @@ public class WhiteOleanderSapling extends SaplingBlock {
     }
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
-            return 80;}
+        return 80;
+    }
 
     public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
-            return 60;}
+        return 60;
+    }
 
-    private static class WhiteOleanderShrub extends Tree {
+    private static class PinkOleanderShrub extends Tree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.WHITE_OLEANDER_SHRUB;
+            return TreeFeatures.PINK_OLEANDER_SHRUB;
         }
     }
 }

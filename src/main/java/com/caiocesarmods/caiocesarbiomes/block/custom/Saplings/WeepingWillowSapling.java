@@ -35,13 +35,6 @@ public class WeepingWillowSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.WEEPING_WILLOW_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_WEEPING_WILLOW_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 2 to 10 (includes both S. babylonica and S. alba
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

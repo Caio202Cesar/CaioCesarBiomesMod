@@ -34,12 +34,6 @@ public class PhoebeZhennanSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.PHOEBE_ZHENNAN_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 9 to 11
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

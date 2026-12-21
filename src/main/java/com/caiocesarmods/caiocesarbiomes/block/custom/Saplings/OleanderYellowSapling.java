@@ -15,7 +15,6 @@ import net.minecraft.util.math.BlockRayTraceResult;
 import net.minecraft.util.text.StringTextComponent;
 import net.minecraft.world.IBlockReader;
 import net.minecraft.world.World;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.ConfiguredFeature;
 import net.minecraft.world.server.ServerWorld;
@@ -25,36 +24,17 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class PinkOleanderSapling extends SaplingBlock {
-    public PinkOleanderSapling() {
-        super(new PinkOleanderShrub(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class OleanderYellowSapling extends SaplingBlock {
+    public OleanderYellowSapling() {
+        super(new YellowOleanderTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.OLEANDER_PINK_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_OLEANDER_PINK_SAPLING.get(), RenderType.getCutout());
-
-    }
-
-    //Hardy to zone 8
-    public boolean ticksRandomly(BlockState state) {
-        return true;
-    }
-
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param world
-     * @param pos
-     * @param random
-     */
+    //Hardy to zone 9 (to be grown freely, since in real life, it can be grow in zone 8 in shattered or protected sites)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
-        float minTemp = 0.75f;
+        float minTemp = 0.8f;
         float maxTemp = 2f;
 
         boolean isProtectedByGlass = isUnderGlass(world, pos);
@@ -123,7 +103,7 @@ public class PinkOleanderSapling extends SaplingBlock {
             isProtectedByGlass = isUnderGlass((ServerWorld) world, pos);
         }
 
-        float minTemp = 0.75F;
+        float minTemp = 0.8F;
         float maxTemp = 2F;
 
         // If protected, ignore cold restriction
@@ -155,7 +135,7 @@ public class PinkOleanderSapling extends SaplingBlock {
         if (!worldIn.isRemote) {
 
             float temp = worldIn.getBiome(pos).getTemperature(pos);
-            float minTemp = 0.75f;
+            float minTemp = 0.8f;
             float maxTemp = 2f;
 
             boolean isProtectedByGlass = false;
@@ -194,11 +174,13 @@ public class PinkOleanderSapling extends SaplingBlock {
         return 60;
     }
 
-    private static class PinkOleanderShrub extends Tree {
+    private static class YellowOleanderTree extends Tree {
         @Nullable
         @Override
-        protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.PINK_OLEANDER_SHRUB;
+        protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean b) {
+            return TreeFeatures.YELLOW_OLEANDER_TREE;
         }
     }
 }
+
+

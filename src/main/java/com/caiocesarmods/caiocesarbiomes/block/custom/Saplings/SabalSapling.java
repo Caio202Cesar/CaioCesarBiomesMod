@@ -31,13 +31,6 @@ public class SabalSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.SABAL_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_SABAL_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to Zone 8
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

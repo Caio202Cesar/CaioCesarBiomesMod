@@ -25,25 +25,18 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class WhiteCrabappleSapling extends SaplingBlock {
-    public WhiteCrabappleSapling() {
-        super(new WhiteCrabappleTree(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class CrapeMyrtlePinkSapling extends SaplingBlock {
+    public CrapeMyrtlePinkSapling() {
+        super(new CrapeMyrtlePinkSapling.PinkCrapeMyrtleTree(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.WHITE_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_WHITE_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
-
-    }
-
-    //Hardy to zone 4 to 8
+    //Hardy to zone 7
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
-        float minTemp = 0.4f;
-        float maxTemp = 0.79f;
+        float minTemp = 0.7f;
+        float maxTemp = 1.6f;
 
         if (biomeTemp >= minTemp && biomeTemp <= maxTemp) {
             // Only attempt natural growth in suitable biomes
@@ -64,8 +57,8 @@ public class WhiteCrabappleSapling extends SaplingBlock {
         float temp = biome.getTemperature(pos);
 
         // ---- YOUR TEMPERATURE RESTRICTION LOGIC ----
-        boolean tooHot = temp > 0.79F;
-        boolean tooCold = temp < 0.4F;
+        boolean tooHot = temp > 1.6F;
+        boolean tooCold = temp < 0.7F;
 
         if (tooHot || tooCold) {
             return false;
@@ -84,7 +77,7 @@ public class WhiteCrabappleSapling extends SaplingBlock {
     public ActionResultType onBlockActivated(BlockState state, World worldIn, BlockPos pos, PlayerEntity player, Hand handIn, BlockRayTraceResult hit) {
         if (!worldIn.isRemote) {
             float temp = worldIn.getBiome(pos).getTemperature(pos);
-            float minTemp = 0.4f, maxTemp = 0.79f;
+            float minTemp = 0.7f, maxTemp = 1.6f;
 
             if (temp < minTemp) {
                 player.sendMessage(
@@ -114,15 +107,15 @@ public class WhiteCrabappleSapling extends SaplingBlock {
     }
 
     public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
+
         return 60;
     }
 
-    private static class WhiteCrabappleTree extends Tree {
+    private static class PinkCrapeMyrtleTree extends Tree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.WHITE_CRABAPPLE_TREE;
+            return TreeFeatures.PINK_CRAPE_MYRTLE_TREE;
         }
     }
 }
-

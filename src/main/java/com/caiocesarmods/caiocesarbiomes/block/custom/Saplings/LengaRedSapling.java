@@ -1,9 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.Saplings;
 
-import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.SaplingBlock;
@@ -30,16 +30,10 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class OrangeLengaSapling extends SaplingBlock {
-    public OrangeLengaSapling() {
+public class LengaRedSapling extends SaplingBlock {
+    public LengaRedSapling() {
         super(new LengaTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
-    }
-
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.ORANGE_LENGA_SAPLING.get(), RenderType.getCutout());
-
     }
 
     private static boolean isSummerAllowed(World world, BlockPos pos) {
@@ -143,7 +137,7 @@ public class OrangeLengaSapling extends SaplingBlock {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-                return TreeFeatures.ORANGE_AUTUMN_LENGA_TREE;
+                return TreeFeatures.RED_AUTUMN_LENGA_TREE;
         }
     }
 }

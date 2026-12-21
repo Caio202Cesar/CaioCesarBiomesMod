@@ -31,12 +31,6 @@ public class RedKapokSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.RED_KAPOK_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_RED_KAPOK_SAPLING.get(), RenderType.getCutout());
-    }
-
     //Hardy to zone 10 (9 if planted in sheltered areas)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

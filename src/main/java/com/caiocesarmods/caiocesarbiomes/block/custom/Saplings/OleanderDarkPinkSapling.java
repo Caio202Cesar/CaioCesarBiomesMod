@@ -1,11 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.Saplings;
 
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import net.minecraft.block.*;
 import net.minecraft.block.trees.Tree;
-import net.minecraft.client.renderer.RenderType;
-import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.util.ActionResultType;
 import net.minecraft.util.Direction;
@@ -15,35 +12,37 @@ import net.minecraft.util.math.BlockRayTraceResult;
 import net.minecraft.util.text.StringTextComponent;
 import net.minecraft.world.IBlockReader;
 import net.minecraft.world.World;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.ConfiguredFeature;
 import net.minecraft.world.server.ServerWorld;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class YellowOleanderSapling extends SaplingBlock {
-    public YellowOleanderSapling() {
-        super(new YellowOleanderTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class OleanderDarkPinkSapling extends SaplingBlock {
+    public OleanderDarkPinkSapling() {
+        super(new DarkPinkOleanderShrub(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.YELLOW_OLEANDER_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_YELLOW_OLEANDER_SAPLING.get(), RenderType.getCutout());
-
+    public boolean ticksRandomly(BlockState state) {
+        return true;
     }
 
-    //Hardy to zone 9 (to be grown freely, since in real life, it can be grow in zone 8 in shattered or protected sites)
+    /**
+     * Performs a random tick on a block.
+     *
+     * @param state
+     * @param world
+     * @param pos
+     * @param random
+     */
+    //Hardy to zone 8
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
-        float minTemp = 0.8f;
-        float maxTemp = 2f;
+        float minTemp = 0.75f;
+        float maxTemp = 1.6f;
 
         boolean isProtectedByGlass = isUnderGlass(world, pos);
 
@@ -111,8 +110,8 @@ public class YellowOleanderSapling extends SaplingBlock {
             isProtectedByGlass = isUnderGlass((ServerWorld) world, pos);
         }
 
-        float minTemp = 0.8F;
-        float maxTemp = 2F;
+        float minTemp = 0.75F;
+        float maxTemp = 1.6F;
 
         // If protected, ignore cold restriction
         if (!isProtectedByGlass) {
@@ -143,8 +142,8 @@ public class YellowOleanderSapling extends SaplingBlock {
         if (!worldIn.isRemote) {
 
             float temp = worldIn.getBiome(pos).getTemperature(pos);
-            float minTemp = 0.8f;
-            float maxTemp = 2f;
+            float minTemp = 0.75f;
+            float maxTemp = 1.6f;
 
             boolean isProtectedByGlass = false;
 
@@ -182,11 +181,11 @@ public class YellowOleanderSapling extends SaplingBlock {
         return 60;
     }
 
-    private static class YellowOleanderTree extends Tree {
+    private static class DarkPinkOleanderShrub extends Tree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean b) {
-            return TreeFeatures.YELLOW_OLEANDER_TREE;
+            return TreeFeatures.DARK_PINK_OLEANDER_SHRUB;
         }
     }
 }

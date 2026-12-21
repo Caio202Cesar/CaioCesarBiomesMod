@@ -34,12 +34,6 @@ public class RedOakSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.RED_OAK_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_RED_OAK_SAPLING.get(), RenderType.getCutout());
-    }
-
     //Hardy to zone 3 to 10 (represents several types of oaks with red fall foliage, inclu. Q. rubra, Q. texana, Q. falcata, Q. coccinea, Q. palustris), these species can vary in hardiness to 3 to 9(10)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

@@ -15,7 +15,6 @@ import net.minecraft.util.math.BlockRayTraceResult;
 import net.minecraft.util.text.StringTextComponent;
 import net.minecraft.world.IBlockReader;
 import net.minecraft.world.World;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.ConfiguredFeature;
 import net.minecraft.world.server.ServerWorld;
@@ -25,37 +24,18 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class RedOleanderSapling extends SaplingBlock {
-    public RedOleanderSapling() {
-        super(new RedOleanderShrub(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class PlumeriaPinkSapling extends SaplingBlock {
+    public PlumeriaPinkSapling() {
+        super(new PinkPlumeriaTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.OLEANDER_RED_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_OLEANDER_RED_SAPLING.get(), RenderType.getCutout());
-
-    }
-
-    public boolean ticksRandomly(BlockState state) {
-        return true;
-    }
-
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param world
-     * @param pos
-     * @param random
-     */
-    //Hardy to zone 8
+    //Hardy to zone 10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
-        float minTemp = 0.75f;
-        float maxTemp = 2f;
+        float minTemp = 0.85f;
+        float maxTemp = 1.6f;
 
         boolean isProtectedByGlass = isUnderGlass(world, pos);
 
@@ -90,7 +70,7 @@ public class RedOleanderSapling extends SaplingBlock {
         // (radius 2 → 5x5 small green house)
         // (radius 3 → 7x7 medium green house)
         // (radius 4 → 9x9 large green house)
-        int radius = 2;
+        int radius = 3;
 
         for (int x = -radius; x <= radius; x++) {
             for (int z = -radius; z <= radius; z++) {
@@ -109,7 +89,6 @@ public class RedOleanderSapling extends SaplingBlock {
 
     @Override
     public boolean canGrow(IBlockReader worldIn, BlockPos pos, BlockState state, boolean isClient) {
-
         if (!(worldIn instanceof World)) {
             return false;
         }
@@ -123,8 +102,9 @@ public class RedOleanderSapling extends SaplingBlock {
             isProtectedByGlass = isUnderGlass((ServerWorld) world, pos);
         }
 
-        float minTemp = 0.75F;
-        float maxTemp = 2F;
+        // ---- YOUR TEMPERATURE RESTRICTION LOGIC ----
+        float maxTemp = 1.6F;
+        float minTemp = 0.85F;
 
         // If protected, ignore cold restriction
         if (!isProtectedByGlass) {
@@ -148,15 +128,10 @@ public class RedOleanderSapling extends SaplingBlock {
     }
 
     @Override
-    public ActionResultType onBlockActivated(BlockState state, World worldIn,
-                                             BlockPos pos, PlayerEntity player,
-                                             Hand handIn, BlockRayTraceResult hit) {
-
+    public ActionResultType onBlockActivated(BlockState state, World worldIn, BlockPos pos, PlayerEntity player, Hand handIn, BlockRayTraceResult hit) {
         if (!worldIn.isRemote) {
-
             float temp = worldIn.getBiome(pos).getTemperature(pos);
-            float minTemp = 0.75f;
-            float maxTemp = 2f;
+            float minTemp = 0.85f, maxTemp = 1.6f;
 
             boolean isProtectedByGlass = false;
 
@@ -187,18 +162,22 @@ public class RedOleanderSapling extends SaplingBlock {
     }
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
+
         return 80;
     }
 
     public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
+
         return 60;
     }
 
-    private static class RedOleanderShrub extends Tree {
+    private static class PinkPlumeriaTree extends Tree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.RED_OLEANDER_SHRUB;
+            return TreeFeatures.PLUMERIA_PINK_TREE;
         }
     }
 }
+
+

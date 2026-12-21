@@ -3,7 +3,6 @@ package com.caiocesarmods.caiocesarbiomes.block;
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.FicusRootsPlantBlock;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.PohutukawaBeardBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.SocotraCucumberLeavesVineBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
@@ -104,7 +103,7 @@ public class TreeBlocks {
                     ModBlocks.DEAD_PLUMERIA_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 10));
     public static final RegistryObject<Block> RED_PLUMERIA_SAPLING = registerBlock("plumeria_red_sapling",
-            RedPlumeriaSapling::new);
+            PlumeriaRedSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_RED_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_red_sapling",
             () -> new FlowerPotBlock(TreeBlocks.RED_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -123,7 +122,7 @@ public class TreeBlocks {
                     ModBlocks.DEAD_PLUMERIA_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 10));
     public static final RegistryObject<Block> WHITE_PLUMERIA_SAPLING = registerBlock("plumeria_white_sapling",
-            WhitePlumeriaSapling::new);
+            PlumeriaWhiteSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_WHITE_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_white_sapling",
             () -> new FlowerPotBlock(TreeBlocks.WHITE_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -142,7 +141,7 @@ public class TreeBlocks {
                     ModBlocks.DEAD_PLUMERIA_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 10));
     public static final RegistryObject<Block> YELLOW_PLUMERIA_SAPLING = registerBlock("plumeria_yellow_sapling",
-            YellowPlumeriaSapling::new);
+            PlumeriaYellowSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_YELLOW_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_yellow_sapling",
             () -> new FlowerPotBlock(TreeBlocks.YELLOW_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -161,7 +160,7 @@ public class TreeBlocks {
                     ModBlocks.DEAD_PLUMERIA_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 10));
     public static final RegistryObject<Block> PINK_PLUMERIA_SAPLING = registerBlock("plumeria_pink_sapling",
-            PinkPlumeriaSapling::new);
+            PlumeriaPinkSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_PINK_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_pink_sapling",
             () -> new FlowerPotBlock(TreeBlocks.PINK_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -180,7 +179,7 @@ public class TreeBlocks {
                     ModBlocks.DEAD_PLUMERIA_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 10));
     public static final RegistryObject<Block> ORANGE_PLUMERIA_SAPLING = registerBlock("plumeria_orange_sapling",
-            OrangePlumeriaSapling::new);
+            PlumeriaOrangeSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_ORANGE_PLUMERIA_SAPLING = BLOCKS.register("potted_plumeria_orange_sapling",
             () -> new FlowerPotBlock(TreeBlocks.ORANGE_PLUMERIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -194,7 +193,7 @@ public class TreeBlocks {
             () -> new OleanderDiebackLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.OLEANDER_DARK_PINK_LEAVES));
     public static final RegistryObject<Block> OLEANDER_DARK_PINK_SAPLING = registerBlock("oleander_dark_pink_sapling",
-            DarkPinkOleanderSapling::new);
+            OleanderDarkPinkSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_OLEANDER_DARK_PINK_SAPLING = BLOCKS.register("potted_oleander_dark_pink_sapling",
             () -> new FlowerPotBlock(TreeBlocks.OLEANDER_DARK_PINK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -207,7 +206,7 @@ public class TreeBlocks {
             () -> new OleanderDiebackLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.OLEANDER_PINK_LEAVES));
     public static final RegistryObject<Block> OLEANDER_PINK_SAPLING = registerBlock("oleander_pink_sapling",
-            PinkOleanderSapling::new);
+            OleanderPinkSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_OLEANDER_PINK_SAPLING = BLOCKS.register("potted_oleander_pink_sapling",
             () -> new FlowerPotBlock(TreeBlocks.OLEANDER_PINK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -220,7 +219,7 @@ public class TreeBlocks {
             () -> new OleanderDiebackLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.OLEANDER_RED_LEAVES));
     public static final RegistryObject<Block> OLEANDER_RED_SAPLING = registerBlock("oleander_red_sapling",
-            RedOleanderSapling::new);
+            OleanderRedSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_OLEANDER_RED_SAPLING = BLOCKS.register("potted_oleander_red_sapling",
             () -> new FlowerPotBlock(TreeBlocks.OLEANDER_RED_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -233,7 +232,7 @@ public class TreeBlocks {
             () -> new OleanderDiebackLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.OLEANDER_WHITE_LEAVES));
     public static final RegistryObject<Block> OLEANDER_WHITE_SAPLING = registerBlock("oleander_white_sapling",
-            WhiteOleanderSapling::new);
+            OleanderWhiteSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_OLEANDER_WHITE_SAPLING = BLOCKS.register("potted_oleander_white_sapling",
             () -> new FlowerPotBlock(TreeBlocks.OLEANDER_WHITE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -243,7 +242,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> YELLOW_OLEANDER_LEAVES = registerBlock("yellow_oleander_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> YELLOW_OLEANDER_SAPLING = registerBlock("yellow_oleander_sapling",
-            YellowOleanderSapling::new);
+            OleanderYellowSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_YELLOW_OLEANDER_SAPLING = BLOCKS.register("potted_yellow_oleander_sapling",
             () -> new FlowerPotBlock(TreeBlocks.YELLOW_OLEANDER_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -251,7 +250,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> ORANGE_OLEANDER_LEAVES = registerBlock("orange_oleander_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> ORANGE_OLEANDER_SAPLING = registerBlock("orange_oleander_sapling",
-            OrangeOleanderSapling::new);
+            OleanderOrangeSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_ORANGE_OLEANDER_SAPLING = BLOCKS.register("potted_orange_oleander_sapling",
             () -> new FlowerPotBlock(TreeBlocks.ORANGE_OLEANDER_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -363,7 +362,7 @@ public class TreeBlocks {
                     TreeBlocks.PINK_CRABAPPLE_BLOSSOM,
                     ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> PINK_CRABAPPLE_SAPLING = registerBlock("crabapple_pink_sapling",
-            PinkCrabappleSapling::new);
+            CrabapplePinkSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_PINK_CRABAPPLE_SAPLING = BLOCKS.register("potted_crabapple_pink_sapling",
             () -> new FlowerPotBlock(TreeBlocks.PINK_CRABAPPLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -395,7 +394,7 @@ public class TreeBlocks {
                     TreeBlocks.RED_CRABAPPLE_BLOSSOM,
                     ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> RED_CRABAPPLE_SAPLING = registerBlock("crabapple_red_sapling",
-            RedCrabappleSapling::new);
+            CrabappleRedSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_RED_CRABAPPLE_SAPLING = BLOCKS.register("potted_crabapple_red_sapling",
             () -> new FlowerPotBlock(TreeBlocks.RED_CRABAPPLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -426,7 +425,7 @@ public class TreeBlocks {
                     TreeBlocks.WHITE_CRABAPPLE_BLOSSOM,
                     ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> WHITE_CRABAPPLE_SAPLING = registerBlock("crabapple_white_sapling",
-            WhiteCrabappleSapling::new);
+            CrabappleWhiteSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_WHITE_CRABAPPLE_SAPLING = BLOCKS.register("potted_crabapple_white_sapling",
             () -> new FlowerPotBlock(TreeBlocks.WHITE_CRABAPPLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -971,7 +970,7 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     TreeBlocks.RED_CRAPE_MYRTLE_LEAVES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> RED_CRAPE_MYRTLE_SAPLING = registerBlock("crape_myrtle_red_sapling",
-            RedCrapeMyrtleSapling::new);
+            CrapeMyrtleRedSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_RED_CRAPE_MYRTLE_SAPLING = BLOCKS.register("potted_crape_myrtle_red_sapling",
             () -> new FlowerPotBlock(TreeBlocks.RED_CRAPE_MYRTLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -998,7 +997,7 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     TreeBlocks.WHITE_CRAPE_MYRTLE_LEAVES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> WHITE_CRAPE_MYRTLE_SAPLING = registerBlock("crape_myrtle_white_sapling",
-            WhiteCrapeMyrtleSapling::new);
+            CrapeMyrtleWhiteSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_WHITE_CRAPE_MYRTLE_SAPLING = BLOCKS.register("potted_crape_myrtle_white_sapling",
             () -> new FlowerPotBlock(TreeBlocks.WHITE_CRAPE_MYRTLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -1025,7 +1024,7 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     TreeBlocks.PURPLE_CRAPE_MYRTLE_LEAVES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> PURPLE_CRAPE_MYRTLE_SAPLING = registerBlock("crape_myrtle_purple_sapling",
-            PurpleCrapeMyrtleSapling::new);
+            CrapeMyrtlePurpleSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_PURPLE_CRAPE_MYRTLE_SAPLING = BLOCKS.register("potted_crape_myrtle_purple_sapling",
             () -> new FlowerPotBlock(TreeBlocks.PURPLE_CRAPE_MYRTLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -1052,7 +1051,7 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     TreeBlocks.PINK_CRAPE_MYRTLE_LEAVES, ModBlocks.DEAD_BRANCHES));
     public static final RegistryObject<Block> PINK_CRAPE_MYRTLE_SAPLING = registerBlock("crape_myrtle_pink_sapling",
-            PinkCrapeMyrtleSapling::new);
+            CrapeMyrtlePinkSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_PINK_CRAPE_MYRTLE_SAPLING = BLOCKS.register("potted_crape_myrtle_pink_sapling",
             () -> new FlowerPotBlock(TreeBlocks.PINK_CRAPE_MYRTLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
@@ -1582,8 +1581,8 @@ public class TreeBlocks {
     public static final RegistryObject<Block> RED_LENGA_BRANCHES = registerBlock("lenga_red_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_LENGA_LEAVES));
-    public static final RegistryObject<Block> RED_LENGA_SAPLING = registerBlock("lenga_red_sapling",
-            RedLengaSapling::new);
+    public static final RegistryObject<Block> LENGA_RED_SAPLING = registerBlock("lenga_red_sapling",
+            LengaRedSapling::new);
 
     public static final RegistryObject<Block> ORANGE_LENGA_LEAVES = registerBlock("lenga_orange_leaves",
             () -> new LengaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -1594,8 +1593,8 @@ public class TreeBlocks {
     public static final RegistryObject<Block> ORANGE_LENGA_BRANCHES = registerBlock("lenga_orange_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.ORANGE_LENGA_LEAVES));
-    public static final RegistryObject<Block> ORANGE_LENGA_SAPLING = registerBlock("lenga_orange_sapling",
-            OrangeLengaSapling::new);
+    public static final RegistryObject<Block> LENGA_ORANGE_SAPLING = registerBlock("lenga_orange_sapling",
+            LengaOrangeSapling::new);
 
     public static final RegistryObject<Block> YELLOW_LENGA_LEAVES = registerBlock("lenga_yellow_leaves",
             () -> new LengaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -1606,8 +1605,8 @@ public class TreeBlocks {
     public static final RegistryObject<Block> YELLOW_LENGA_BRANCHES = registerBlock("lenga_yellow_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YELLOW_LENGA_LEAVES));
-    public static final RegistryObject<Block> YELLOW_LENGA_SAPLING = registerBlock("lenga_yellow_sapling",
-            YellowLengaSapling::new);
+    public static final RegistryObject<Block> LENGA_YELLOW_SAPLING = registerBlock("lenga_yellow_sapling",
+            LengaYellowSapling::new);
 
     //Coihue
     public static final RegistryObject<Block> COIHUE_LEAVES = registerBlock("coihue_leaves",

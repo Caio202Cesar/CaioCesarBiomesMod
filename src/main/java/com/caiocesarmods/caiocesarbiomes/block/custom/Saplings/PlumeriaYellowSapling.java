@@ -15,7 +15,6 @@ import net.minecraft.util.math.BlockRayTraceResult;
 import net.minecraft.util.text.StringTextComponent;
 import net.minecraft.world.IBlockReader;
 import net.minecraft.world.World;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.ConfiguredFeature;
 import net.minecraft.world.server.ServerWorld;
@@ -25,17 +24,10 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class OrangePlumeriaSapling extends SaplingBlock {
-    public OrangePlumeriaSapling() {
-        super(new OrangePlumeriaTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class PlumeriaYellowSapling extends SaplingBlock {
+    public PlumeriaYellowSapling() {
+        super(new YellowPlumeriaTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
-    }
-
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.ORANGE_PLUMERIA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_ORANGE_PLUMERIA_SAPLING.get(), RenderType.getCutout());
-
     }
 
     //Hardy to zone 10
@@ -179,11 +171,11 @@ public class OrangePlumeriaSapling extends SaplingBlock {
         return 60;
     }
 
-    private static class OrangePlumeriaTree extends Tree {
+    private static class YellowPlumeriaTree extends Tree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.PLUMERIA_ORANGE_TREE;
+            return TreeFeatures.PLUMERIA_YELLOW_TREE;
         }
     }
 }

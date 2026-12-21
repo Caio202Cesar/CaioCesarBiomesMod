@@ -34,13 +34,6 @@ public class PinyonSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.PINYON_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_PINYON_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Pinus edulis
     //Hardy from zone 4 to 8
     @Override

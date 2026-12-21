@@ -2,7 +2,12 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.Saplings;
 
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import net.minecraft.block.*;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
+import net.minecraft.block.BlockState;
+import net.minecraft.block.Blocks;
+import net.minecraft.block.SaplingBlock;
+import net.minecraft.block.SoundType;
 import net.minecraft.block.trees.Tree;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
@@ -25,30 +30,30 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class PurpleCrapeMyrtleSapling extends SaplingBlock {
-        public PurpleCrapeMyrtleSapling() {
-            super(new PurpleCrapeMyrtleTree(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
-                    .sound(SoundType.PLANT));
-        }
+public class LengaYellowSapling extends SaplingBlock {
+    public LengaYellowSapling() {
+        super(new LengaTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+                .sound(SoundType.PLANT));
+    }
 
-        @OnlyIn(Dist.CLIENT)
-        public static void registerRenderLayer() {
-            RenderTypeLookup.setRenderLayer(TreeBlocks.PURPLE_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
-            RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_PURPLE_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
-        }
+    private static boolean isSummerAllowed(World world, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(world, pos));
+        return heat == SummerHeat.WARM || heat == SummerHeat.COOLER;
+    }
 
-    //Hardy to zone 7
+    //Requires mild summers (hardy from zone 6 to zone 9)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
-        float minTemp = 0.7f;
-        float maxTemp = 1.6f;
+        float minTemp = 0.6f;
+        float maxTemp = 0.84f;
 
-        if (biomeTemp >= minTemp && biomeTemp <= maxTemp) {
-            // Only attempt natural growth in suitable biomes
-            super.randomTick(state, world, pos, random);
-        }
-        // If biome temperature is too low/high, do nothing (block natural growth)
+        if (biomeTemp >= minTemp && biomeTemp <= maxTemp) return;
+
+        // Summer heat check (NEW)
+        if (!isSummerAllowed(world, pos)) return;
+
+        super.randomTick(state, world, pos, random);
     }
 
     @Override
@@ -63,12 +68,14 @@ public class PurpleCrapeMyrtleSapling extends SaplingBlock {
         float temp = biome.getTemperature(pos);
 
         // ---- YOUR TEMPERATURE RESTRICTION LOGIC ----
-        boolean tooHot = temp > 1.6F;
-        boolean tooCold = temp < 0.7F;
+        boolean tooHot = temp > 0.84F;
+        boolean tooCold = temp < 0.6F;
 
         if (tooHot || tooCold) {
             return false;
         }
+
+        if (!isSummerAllowed(world, pos)) return false;
 
         return super.canGrow(worldIn, pos, state, isClient);
     }
@@ -83,7 +90,7 @@ public class PurpleCrapeMyrtleSapling extends SaplingBlock {
     public ActionResultType onBlockActivated(BlockState state, World worldIn, BlockPos pos, PlayerEntity player, Hand handIn, BlockRayTraceResult hit) {
         if (!worldIn.isRemote) {
             float temp = worldIn.getBiome(pos).getTemperature(pos);
-            float minTemp = 0.7f, maxTemp = 1.6f;
+            float minTemp = 0.6f, maxTemp = 0.84f;
 
             if (temp < minTemp) {
                 player.sendMessage(
@@ -101,6 +108,14 @@ public class PurpleCrapeMyrtleSapling extends SaplingBlock {
                 return ActionResultType.SUCCESS; // Prevent further processing if needed
             }
 
+            if (!isSummerAllowed(worldIn, pos)) {
+                player.sendMessage(
+                        new StringTextComponent("Summers are too hot for this sapling."),
+                        player.getUniqueID()
+                );
+                return ActionResultType.SUCCESS;
+            }
+
             // If temp is in range, optionally allow normal processing:
             // return super.onBlockActivated(...);
             return super.onBlockActivated(state, worldIn, pos, player, handIn, hit);
@@ -108,15 +123,21 @@ public class PurpleCrapeMyrtleSapling extends SaplingBlock {
         return ActionResultType.SUCCESS;
     }
 
-    public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {return 80;}
+    public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
 
-    public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {return 60;}
+        return 80;
+    }
 
-    private static class PurpleCrapeMyrtleTree extends Tree {
-            @Nullable
-            @Override
+    public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
+
+        return 60;
+    }
+
+    private static class LengaTree extends Tree {
+        @Nullable
+        @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.PURPLE_CRAPE_MYRTLE_TREE;
+                return TreeFeatures.YELLOW_AUTUMN_LENGA_TREE;
         }
     }
 }

@@ -8,6 +8,7 @@ import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FloweringTrees;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
@@ -2540,12 +2541,12 @@ public class TreeFeatures {
         protected static final BlockState PURPLE_GUAVA_LEAVES = TreeBlocks.PURPLE_GUAVA_LEAVES.get().getDefaultState();
 
         protected static final BlockState BOTTLEBRUSH_LOG = ModWood.BOTTLEBRUSH_LOG.get().getDefaultState();
-        protected static final BlockState POHUTUKAWA_LEAVES = TreeBlocks.POHUTUKAWA_LEAVES.get().getDefaultState();
-        protected static final BlockState CALLISTEMON_LEAVES = TreeBlocks.CALLISTEMON_LEAVES.get().getDefaultState();
+        protected static final BlockState POHUTUKAWA_LEAVES = FloweringTrees.POHUTUKAWA_LEAVES.get().getDefaultState();
+        protected static final BlockState CALLISTEMON_LEAVES = FloweringTrees.CALLISTEMON_LEAVES.get().getDefaultState();
 
         protected static final BlockState LAUREL_LOG = ModWood.LAUREL_LOG.get().getDefaultState();
         protected static final BlockState AVOCADO_LEAVES = TreeBlocks.AVOCADO_LEAVES.get().getDefaultState();
-        protected static final BlockState MACHILLUS_LEAVES = TreeBlocks.MACHILLUS_FLOWERING_LEAVES.get().getDefaultState();
+        protected static final BlockState MACHILLUS_LEAVES = TreeBlocks.MACHILLUS_LEAVES.get().getDefaultState();
         protected static final BlockState OCOTEA_LEAVES = TreeBlocks.OCOTEA_LEAVES.get().getDefaultState();
         protected static final BlockState CALIFORNIA_LAUREL_LEAVES = TreeBlocks.CALIFORNIA_LAUREL_LEAVES.get().getDefaultState();
         protected static final BlockState REDBAY_LEAVES = TreeBlocks.REDBAY_LEAVES.get().getDefaultState();

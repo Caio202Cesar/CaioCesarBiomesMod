@@ -30,12 +30,6 @@ public class PomegranateSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POMEGRANATE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_POMEGRANATE_SAPLING.get(), RenderType.getCutout());
-    }
-
     /**
      * Performs a random tick on a block.
      *

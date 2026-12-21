@@ -25,74 +25,24 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class YellowPlumeriaSapling extends SaplingBlock {
-    public YellowPlumeriaSapling() {
-        super(new YellowPlumeriaTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class CrabappleWhiteSapling extends SaplingBlock {
+    public CrabappleWhiteSapling() {
+        super(new WhiteCrabappleTree(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.YELLOW_PLUMERIA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_YELLOW_PLUMERIA_SAPLING.get(), RenderType.getCutout());
-
-    }
-
-    //Hardy to zone 10
+    //Hardy to zone 4 to 8
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
-        float minTemp = 0.85f;
-        float maxTemp = 1.6f;
+        float minTemp = 0.4f;
+        float maxTemp = 0.79f;
 
-        boolean isProtectedByGlass = isUnderGlass(world, pos);
-
-        if ((biomeTemp >= minTemp && biomeTemp <= maxTemp)
-                || (biomeTemp < minTemp && isProtectedByGlass)) {
-
+        if (biomeTemp >= minTemp && biomeTemp <= maxTemp) {
+            // Only attempt natural growth in suitable biomes
             super.randomTick(state, world, pos, random);
         }
         // If biome temperature is too low/high, do nothing (block natural growth)
-    }
-
-    private boolean isUnderGlass(ServerWorld world, BlockPos pos) {
-
-        BlockPos.Mutable mutable = new BlockPos.Mutable();
-
-        // Step 1: Find the first block above that blocks the sky (roof height)
-        int roofY = -1;
-
-        for (int y = pos.getY() + 1; y < world.getHeight(); y++) {
-            mutable.setPos(pos.getX(), y, pos.getZ());
-
-            if (!world.isAirBlock(mutable)) {
-                roofY = y;
-                break;
-            }
-        }
-
-        if (roofY == -1) {
-            return false; // No roof found
-        }
-
-        // (radius 2 → 5x5 small green house)
-        // (radius 3 → 7x7 medium green house)
-        // (radius 4 → 9x9 large green house)
-        int radius = 3;
-
-        for (int x = -radius; x <= radius; x++) {
-            for (int z = -radius; z <= radius; z++) {
-
-                mutable.setPos(pos.getX() + x, roofY, pos.getZ() + z);
-                BlockState state = world.getBlockState(mutable);
-
-                if (!(state.getBlock() instanceof GlassBlock)) {
-                    return false; // If any block is not glass → fail
-                }
-            }
-        }
-
-        return true; // Entire roof area is glass
     }
 
     @Override
@@ -102,28 +52,16 @@ public class YellowPlumeriaSapling extends SaplingBlock {
         }
 
         World world = (World) worldIn;
-        float temp = world.getBiome(pos).getTemperature(pos);
 
-        boolean isProtectedByGlass = false;
-
-        if (world instanceof ServerWorld) {
-            isProtectedByGlass = isUnderGlass((ServerWorld) world, pos);
-        }
+        Biome biome = world.getBiome(pos);
+        float temp = biome.getTemperature(pos);
 
         // ---- YOUR TEMPERATURE RESTRICTION LOGIC ----
-        float maxTemp = 1.6F;
-        float minTemp = 0.85F;
+        boolean tooHot = temp > 0.79F;
+        boolean tooCold = temp < 0.4F;
 
-        // If protected, ignore cold restriction
-        if (!isProtectedByGlass) {
-            if (temp < minTemp || temp > maxTemp) {
-                return false;
-            }
-        } else {
-            // Under glass → only block extreme heat
-            if (temp > maxTemp) {
-                return false;
-            }
+        if (tooHot || tooCold) {
+            return false;
         }
 
         return super.canGrow(worldIn, pos, state, isClient);
@@ -139,20 +77,14 @@ public class YellowPlumeriaSapling extends SaplingBlock {
     public ActionResultType onBlockActivated(BlockState state, World worldIn, BlockPos pos, PlayerEntity player, Hand handIn, BlockRayTraceResult hit) {
         if (!worldIn.isRemote) {
             float temp = worldIn.getBiome(pos).getTemperature(pos);
-            float minTemp = 0.85f, maxTemp = 1.6f;
+            float minTemp = 0.4f, maxTemp = 0.79f;
 
-            boolean isProtectedByGlass = false;
-
-            if (worldIn instanceof ServerWorld) {
-                isProtectedByGlass = isUnderGlass((ServerWorld) worldIn, pos);
-            }
-
-            if (temp < minTemp && !isProtectedByGlass) {
+            if (temp < minTemp) {
                 player.sendMessage(
                         new StringTextComponent("This biome is too cold for this sapling."),
                         player.getUniqueID()
                 );
-                return ActionResultType.SUCCESS;
+                return ActionResultType.SUCCESS; // Prevent further processing if needed
             }
 
             if (temp > maxTemp) {
@@ -160,32 +92,30 @@ public class YellowPlumeriaSapling extends SaplingBlock {
                         new StringTextComponent("This biome is too hot for this sapling."),
                         player.getUniqueID()
                 );
-                return ActionResultType.SUCCESS;
+                return ActionResultType.SUCCESS; // Prevent further processing if needed
             }
 
+            // If temp is in range, optionally allow normal processing:
+            // return super.onBlockActivated(...);
             return super.onBlockActivated(state, worldIn, pos, player, handIn, hit);
         }
-
         return ActionResultType.SUCCESS;
     }
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
-
         return 80;
     }
 
     public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
-
         return 60;
     }
 
-    private static class YellowPlumeriaTree extends Tree {
+    private static class WhiteCrabappleTree extends Tree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
-            return TreeFeatures.PLUMERIA_YELLOW_TREE;
+            return TreeFeatures.WHITE_CRABAPPLE_TREE;
         }
     }
 }
-
 

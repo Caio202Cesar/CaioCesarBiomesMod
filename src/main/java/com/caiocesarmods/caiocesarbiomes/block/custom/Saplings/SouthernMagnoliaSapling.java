@@ -31,13 +31,6 @@ public class SouthernMagnoliaSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.SOUTHERN_MAGNOLIA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_SOUTHERN_MAGNOLIA_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 6 to 10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

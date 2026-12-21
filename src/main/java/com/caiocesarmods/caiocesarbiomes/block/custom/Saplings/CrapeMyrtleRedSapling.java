@@ -25,16 +25,10 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class RedCrapeMyrtleSapling extends SaplingBlock {
-        public RedCrapeMyrtleSapling() {
+public class CrapeMyrtleRedSapling extends SaplingBlock {
+        public CrapeMyrtleRedSapling() {
             super(new RedCrapeMyrtleTree(), AbstractBlock.Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                     .sound(SoundType.PLANT));
-        }
-
-        @OnlyIn(Dist.CLIENT)
-        public static void registerRenderLayer() {
-            RenderTypeLookup.setRenderLayer(TreeBlocks.RED_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
-            RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_RED_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
         }
 
     //Hardy to zone 7

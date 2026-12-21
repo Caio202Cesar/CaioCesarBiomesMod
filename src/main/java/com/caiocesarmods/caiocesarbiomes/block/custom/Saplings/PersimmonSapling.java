@@ -34,12 +34,6 @@ public class PersimmonSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.PERSIMMON_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_PERSIMMON_SAPLING.get(), RenderType.getCutout());
-    }
-
     //Hardy to zone 4 to 10 (as it is a generic representative for both japanese and american persimmon)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

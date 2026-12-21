@@ -32,12 +32,6 @@ public class PohutukawaSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POHUTUKAWA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_POHUTUKAWA_SAPLING.get(), RenderType.getCutout());
-    }
-
     //Hardy from zone 9 to 11 (while in a sheltered location, such as against a warm or sunny wall, it can be hardy to zone 8, it may be implemented later)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

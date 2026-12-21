@@ -36,13 +36,6 @@ public class PeachSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.PEACH_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_PEACH_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 5 to 10 - this mimics the variation of chiling hours of peachs, going from high to low: https://www.gardenia.net/genus/prunus-persica
     private static boolean isSummerAllowed(World world, BlockPos pos) {
         SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(world, pos));

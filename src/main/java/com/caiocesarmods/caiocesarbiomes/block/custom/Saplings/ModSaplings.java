@@ -114,8 +114,21 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(Evergreen.CORK_OAK_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Evergreen.POTTED_CORK_OAK_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(FloweringTrees.OLEANDER_DARK_PINK_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_OLEANDER_DARK_PINK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.PINK_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_PINK_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.RED_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_RED_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.WHITE_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_WHITE_CRABAPPLE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.PINK_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_PINK_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.PURPLE_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_PURPLE_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.RED_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_RED_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.WHITE_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_WHITE_CRAPE_MYRTLE_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(OrchardTrees.DATE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_DATE_SAPLING.get(), RenderType.getCutout());
@@ -129,8 +142,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.DURIAN_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_DURIAN_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(OrchardTrees.ELDERBERRY_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_ELDERBERRY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.ELDERBERRY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ELDERBERRY_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Evergreen.EUCALYPTUS_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Evergreen.POTTED_EUCALYPTUS_SAPLING.get(), RenderType.getCutout());
@@ -147,8 +160,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.GRAPEFRUIT_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_GRAPEFRUIT_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(OrchardTrees.HAWTHORN_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_HAWTHORN_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.HAWTHORN_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_HAWTHORN_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(OrchardTrees.HAZELNUT_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_HAZELNUT_SAPLING.get(), RenderType.getCutout());
@@ -192,6 +205,10 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.LEMON_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_LEMON_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(Deciduous.LENGA_ORANGE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.RED_LENGA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.YELLOW_LENGA_SAPLING.get(), RenderType.getCutout());
+
         RenderTypeLookup.setRenderLayer(OrchardTrees.LILLY_PILLY_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Evergreen.LIVE_OAK_SAPLING.get(), RenderType.getCutout());
@@ -212,5 +229,227 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.MANDARIN_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_MANDARIN_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(OrchardTrees.MANGO_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_MANGO_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.MARITIME_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.MARULA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_MARULA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.MASSON_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_MASSON_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.MASTIC_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.MESQUITE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_MESQUITE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.MOCK_PRIVET_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.MONKEY_PUZZLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_MONKEY_PUZZLE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.MOUNTAIN_HEMLOCK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_MOUNTAIN_HEMLOCK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.MUGO_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_MUGO_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.MULBERRY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_MULBERRY_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.NORFOLK_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_NORFOLK_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.OCOTEA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_OCOTEA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.OIL_PALM_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_OIL_PALM_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.OLEANDER_DARK_PINK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_OLEANDER_DARK_PINK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.OLEANDER_PINK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_OLEANDER_PINK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.OLEANDER_RED_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_OLEANDER_RED_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.OLEANDER_WHITE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_OLEANDER_WHITE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.ORANGE_OLEANDER_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ORANGE_OLEANDER_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.YELLOW_OLEANDER_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_YELLOW_OLEANDER_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.OLIVE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_OLIVE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.ORANGE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_ORANGE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.ORCHID_TREE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ORCHID_TREE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.PATAGONIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.PEACH_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_PEACH_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.PECAN_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_PECAN_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.PERSIMMON_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_PERSIMMON_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.PHOEBE_ZHENNAN_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.PINK_IVORY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_PINK_IVORY_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.PINYON_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_PINYON_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.PISTACHIO_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_PISTACHIO_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.PLANE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_PLANE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.ORANGE_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ORANGE_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.PINK_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_PINK_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.RED_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_RED_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.WHITE_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_WHITE_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.YELLOW_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_YELLOW_PLUMERIA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POHUTUKAWA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_POHUTUKAWA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POMEGRANATE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_POMEGRANATE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.PONDEROSA_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_PONDEROSA_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.RAINBOW_EUCALYPTUS_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.REDBAY_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.RED_KAPOK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_RED_KAPOK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.RED_MAPLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_RED_MAPLE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.RED_OAK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_RED_OAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.RING_CUPPED_OAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.ROWAN_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ROWAN_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.ROYAL_POINCIANA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_ROYAL_POINCIANA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.RUBBER_TREE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_RUBBER_TREE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.RUSTY_GUM_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.SABAL_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_SABAL_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.SAND_LAUREL_OAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.SAUSAGE_TREE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_SAUSAGE_TREE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.SCHIMA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.SLASH_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_SLASH_PINE_SAPLING.get(), RenderType.getCutout());
+
+        //Deciduous on dryness and cooler seasons
+        RenderTypeLookup.setRenderLayer(Deciduous.SOCOTRA_CUCUMBER_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_SOCOTRA_CUCUMBER_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.SOCOTRA_DESERT_ROSE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_SOCOTRA_DESERT_ROSE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.SOUTHERN_BEECH_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_SOUTHERN_BEECH_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.SOUTHERN_MAGNOLIA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_SOUTHERN_MAGNOLIA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.SOUTHERN_WAX_MYRTLE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_SOUTHERN_WAX_MYRTLE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.STARFRUIT_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_STARFRUIT_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.STONE_OAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.STONE_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_STONE_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.STRAWBERRY_TREE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_STRAWBERRY_TREE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.SUBALPINE_FIR_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_SUBALPINE_FIR_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.SWAMPBAY_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.SWEET_CHESTNUT_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_SWEET_CHESTNUT_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.TAHITI_LIME_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_TAHITI_LIME_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.TAMARIND_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_TAMARIND_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.TEAK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_TEAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.TEA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_TEA_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.TEREBINTH_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.TROPICAL_ALMOND_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_TROPICAL_ALMOND_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.WALNUT_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_WALNUT_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.WAX_LEAF_PRIVET_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.WAX_PALM_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.WEEPING_FIG_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_WEEPING_FIG_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.WEEPING_WILLOW_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_WEEPING_WILLOW_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.WESTERN_HEMLOCK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_WESTERN_HEMLOCK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.WHITE_FIR_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_WHITE_FIR_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.YEW_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_YEW_SAPLING.get(), RenderType.getCutout());
     }
 }
