@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.entity.custom;
 
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Evergreen;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.entity.AgeableEntity;
 import net.minecraft.entity.EntityType;
@@ -229,7 +230,7 @@ public class MediterraneanMerchantEntity extends AbstractVillagerEntity {
         //Saplings
         offers.add(new MerchantOffer(
                 new ItemStack(Items.EMERALD, 3),
-                new ItemStack(TreeBlocks.CANARY_DATE_SAPLING.get(), 1),
+                new ItemStack(Evergreen.CANARY_DATE_SAPLING.get(), 1),
                 4, 20, 0.7F
         ));
 

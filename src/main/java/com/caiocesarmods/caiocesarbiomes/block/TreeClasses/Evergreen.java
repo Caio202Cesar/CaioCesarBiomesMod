@@ -2,16 +2,15 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.BismarckPalmSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.CaliforniaLaurelSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.CamphorSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.CinnamonSapling;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.DateLeaves;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.ModLeaves;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerPotBlock;
+import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
@@ -51,6 +50,17 @@ public class Evergreen {
             ModLeaves::new);
     public static final RegistryObject<Block> CAMPHOR_SAPLING = registerBlock("camphor_sapling",
             CamphorSapling::new);
+
+    //Canary date
+    public static final RegistryObject<Block> CANARY_DATE_LEAVES = registerBlock("canary_date_leaves",
+            () -> new DateLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
+                    .tickRandomly().notSolid().sound(SoundType.PLANT)));
+    public static final RegistryObject<Block> CANARY_DATE_SAPLING = registerBlock("canary_date_sapling",
+            CanaryDateSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_CANARY_DATE_SAPLING = BLOCKS.register("potted_canary_date_sapling",
+            () -> new FlowerPotBlock(Evergreen.CANARY_DATE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
 
 
     //Cinnamon
