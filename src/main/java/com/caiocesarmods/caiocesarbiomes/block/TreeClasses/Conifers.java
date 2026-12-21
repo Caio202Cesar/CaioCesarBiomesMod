@@ -1,9 +1,10 @@
 package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.ModLeaves;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.MonkeyPuzzleLeaves;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
+import com.caiocesarmods.caiocesarbiomes.block.custom.plants.BaldCypressAerialRoot;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
@@ -29,6 +30,46 @@ public class Conifers {
 
     public static final DeferredRegister<Block> BLOCKS
             = DeferredRegister.create(ForgeRegistries.BLOCKS, CaioCesarBiomesMod.MOD_ID);
+
+    //Agathis
+    public static final RegistryObject<Block> AGATHIS_LEAVES = registerBlock("agathis_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> AGATHIS_SAPLING = registerBlock("agathis_sapling",
+            AgathisSapling::new);
+
+    //Aleppo Pine
+    public static final RegistryObject<Block> ALEPPO_PINE_LEAVES = registerBlock("aleppo_pine_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> ALEPPO_PINE_SAPLING = registerBlock("aleppo_pine_sapling",
+            AleppoPineSapling::new);
+
+    //Bald Cypress
+    public static final RegistryObject<Block> BALD_CYPRESS_LEAVES = registerBlock("bald_cypress_leaves",
+            () -> new BaldCypressLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Conifers.BALD_CYPRESS_FALL_LEAVES,
+                    Conifers.BALD_CYPRESS_BRANCHES,
+                    ModBlocks.SCORCHED_CONIFER_LEAVES));
+    public static final RegistryObject<Block> BALD_CYPRESS_FALL_LEAVES = registerBlock("bald_cypress_fall_leaves",
+            () -> new BaldCypressAutumnLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Conifers.BALD_CYPRESS_BRANCHES)); //-->TemperateDecidousFallLeaves
+    public static final RegistryObject<Block> BALD_CYPRESS_BRANCHES = registerBlock("bald_cypress_branches",
+            () -> new BaldCypressBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Conifers.BALD_CYPRESS_LEAVES,
+                    ModBlocks.DEAD_BRANCHES));
+    public static final RegistryObject<Block> BALD_CYPRESS_AERIAL_ROOT_LARGE = registerBlock("bald_cypress_aerial_root_large",
+            BaldCypressAerialRoot::new);
+    public static final RegistryObject<Block> BALD_CYPRESS_AERIAL_ROOT_SMALL = registerBlock("bald_cypress_aerial_root_small",
+            BaldCypressAerialRoot::new);
+    public static final RegistryObject<Block> BALD_CYPRESS_SAPLING = registerBlock("bald_cypress_sapling",
+            BaldCypressSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_BALD_CYPRESS_SAPLING = BLOCKS.register("potted_bald_cypress_sapling",
+            () -> new FlowerPotBlock(Conifers.BALD_CYPRESS_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
     ///Araucaria
     //Cook Pine
@@ -74,11 +115,7 @@ public class Conifers {
     public static final RegistryObject<Block> HOOP_PINE_SAPLING = registerBlock("hoop_pine_sapling",
             HoopPineSapling::new);
 
-    /// Agathis
-    public static final RegistryObject<Block> AGATHIS_LEAVES = registerBlock("agathis_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> AGATHIS_SAPLING = registerBlock("agathis_sapling",
-            AgathisSapling::new);
+
 
     /// Italian Cypress
     public static final RegistryObject<Block> ITALIAN_CYPRESS_LEAVES = registerBlock("italian_cypress_leaves",
@@ -142,10 +179,7 @@ public class Conifers {
     public static final RegistryObject<Block> POTTED_STONE_PINE_SAPLING = BLOCKS.register("potted_stone_pine_sapling",
             () -> new FlowerPotBlock(Conifers.STONE_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
-    public static final RegistryObject<Block> ALEPPO_PINE_LEAVES = registerBlock("aleppo_pine_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> ALEPPO_PINE_SAPLING = registerBlock("aleppo_pine_sapling",
-            AleppoPineSapling::new);
+
     public static final RegistryObject<Block> MARITIME_PINE_LEAVES = registerBlock("maritime_pine_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> MARITIME_PINE_SAPLING = registerBlock("maritime_pine_sapling",

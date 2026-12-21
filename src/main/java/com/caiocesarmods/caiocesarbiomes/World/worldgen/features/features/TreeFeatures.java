@@ -2636,7 +2636,7 @@ public class TreeFeatures {
         protected static final BlockState ALMOND_SPRING = OrchardTrees.ALMOND_BLOSSOM.get().getDefaultState();
 
         protected static final BlockState BALD_CYPRESS_LOG = ModWood.BALD_CYPRESS_LOG.get().getDefaultState();
-        protected static final BlockState BALD_CYPRESS_LEAVES = TreeBlocks.BALD_CYPRESS_LEAVES.get().getDefaultState();
+        protected static final BlockState BALD_CYPRESS_LEAVES = Conifers.BALD_CYPRESS_LEAVES.get().getDefaultState();
 
         protected static final BlockState LARCH_LOG = ModWood.LARCH_LOG.get().getDefaultState();
         protected static final BlockState LARCH_LEAVES = TreeBlocks.LARCH_LEAVES.get().getDefaultState();
@@ -2664,7 +2664,7 @@ public class TreeFeatures {
         protected static final BlockState WEEPING_WILLOW_LEAVES = TreeBlocks.WEEPING_WILLOW_LEAVES.get().getDefaultState();
 
         protected static final BlockState BAOBAB_LOG = ModWood.BAOBAB_LOG.get().getDefaultState();
-        protected static final BlockState BAOBAB_LEAVES = TreeBlocks.BAOBAB_LEAVES.get().getDefaultState();
+        protected static final BlockState BAOBAB_LEAVES = Deciduous.BAOBAB_LEAVES.get().getDefaultState();
 
         protected static final BlockState ASPEN_LOG = ModWood.ASPEN_LOG.get().getDefaultState();
         protected static final BlockState ASPEN_LEAVES = Deciduous.ASPEN_LEAVES.get().getDefaultState();
@@ -2753,8 +2753,8 @@ public class TreeFeatures {
         protected static final BlockState DESERT_ROSE_LEAVES = TreeBlocks.SOCOTRA_DESERT_ROSE_LEAVES.get().getDefaultState();
 
         protected static final BlockState BEECH_LOG = ModWood.BEECH_LOG.get().getDefaultState();
-        protected static final BlockState BEECH_LEAVES = TreeBlocks.BEECH_LEAVES.get().getDefaultState();
-        protected static final BlockState COOPER_BEECH_LEAVES = TreeBlocks.COOPER_BEECH_LEAVES.get().getDefaultState();
+        protected static final BlockState BEECH_LEAVES = Deciduous.BEECH_LEAVES.get().getDefaultState();
+        protected static final BlockState COOPER_BEECH_LEAVES = Deciduous.COOPER_BEECH_LEAVES.get().getDefaultState();
 
         protected static final BlockState HEMLOCK_LOG = ModWood.HEMLOCK_LOG.get().getDefaultState();
         protected static final BlockState WESTERN_HEMLOCK_LEAVES = TreeBlocks.WESTERN_HEMLOCK_LEAVES.get().getDefaultState();

@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -39,7 +40,7 @@ public class BaobabStalkBlock extends Block {
 
             // Check if the space below is air
             if (belowState.isAir()) {
-                world.setBlockState(belowPos, TreeBlocks.BAOBAB_BUD.get().getDefaultState(), 2);
+                world.setBlockState(belowPos, Deciduous.BAOBAB_BUD.get().getDefaultState(), 2);
             }
         }
     }
@@ -48,12 +49,13 @@ public class BaobabStalkBlock extends Block {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.BAOBAB_LEAVES.get() || above.getBlock() == TreeBlocks.BAOBAB_BRANCHES.get();
+        return above.getBlock() == Deciduous.BAOBAB_LEAVES.get() ||
+                above.getBlock() == Deciduous.BAOBAB_BRANCHES.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BAOBAB_STALK.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.BAOBAB_STALK.get(), RenderType.getCutout());
 
     }
 

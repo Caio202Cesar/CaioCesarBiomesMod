@@ -3,6 +3,7 @@ package com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.*;
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -438,8 +439,8 @@ public class ModFeatures implements IFeatureConfig {
         protected static final BlockState SPIDER_LILY = ModPlants.SPIDER_LILY.get().getDefaultState();
         protected static final BlockState BLUEBERRY_BUSH = ModPlants.BLUEBERRY_BUSH.get().getDefaultState();
         protected static final BlockState SAW_PALMETTO = ModPlants.SAW_PALMETTO.get().getDefaultState();
-        protected static final BlockState BALD_CYPRESS_ROOTS_LARGE = TreeBlocks.BALD_CYPRESS_AERIAL_ROOT_LARGE.get().getDefaultState();
-        protected static final BlockState BALD_CYPRESS_ROOTS_SMALL = TreeBlocks.BALD_CYPRESS_AERIAL_ROOT_SMALL.get().getDefaultState();
+        protected static final BlockState BALD_CYPRESS_ROOTS_LARGE = Conifers.BALD_CYPRESS_AERIAL_ROOT_LARGE.get().getDefaultState();
+        protected static final BlockState BALD_CYPRESS_ROOTS_SMALL = Conifers.BALD_CYPRESS_AERIAL_ROOT_SMALL.get().getDefaultState();
         protected static final BlockState DRY_STEPPE_GRASS = ModPlants.DRY_STEPPE_GRASS.get().getDefaultState();
         protected static final BlockState MANZANITA_BUSH = ModPlants.MANZANITA_BUSH.get().getDefaultState();
         protected static final BlockState INKBERRY_BUSH = ModPlants.INKBERRY_BUSH.get().getDefaultState();

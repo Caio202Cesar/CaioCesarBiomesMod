@@ -562,78 +562,13 @@ public class TreeBlocks {
             SchimaSapling::new);
 
 
-    ///Bald Cypress
-    public static final RegistryObject<Block> BALD_CYPRESS_LEAVES = registerBlock("bald_cypress_leaves",
-            () -> new BaldCypressLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.BALD_CYPRESS_FALL_LEAVES,
-                    TreeBlocks.BALD_CYPRESS_BRANCHES,
-                    ModBlocks.SCORCHED_CONIFER_LEAVES));
-    public static final RegistryObject<Block> BALD_CYPRESS_FALL_LEAVES = registerBlock("bald_cypress_fall_leaves",
-            () -> new BaldCypressAutumnLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BALD_CYPRESS_BRANCHES)); //-->TemperateDecidousFallLeaves
-    public static final RegistryObject<Block> BALD_CYPRESS_BRANCHES = registerBlock("bald_cypress_branches",
-            () -> new BaldCypressBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.BALD_CYPRESS_LEAVES,
-                    ModBlocks.DEAD_BRANCHES));
-    public static final RegistryObject<Block> BALD_CYPRESS_AERIAL_ROOT_LARGE = registerBlock("bald_cypress_aerial_root_large",
-            BaldCypressAerialRoot::new);
-    public static final RegistryObject<Block> BALD_CYPRESS_AERIAL_ROOT_SMALL = registerBlock("bald_cypress_aerial_root_small",
-            BaldCypressAerialRoot::new);
-    public static final RegistryObject<Block> BALD_CYPRESS_SAPLING = registerBlock("bald_cypress_sapling",
-            BaldCypressSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_BALD_CYPRESS_SAPLING = BLOCKS.register("potted_bald_cypress_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.BALD_CYPRESS_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
 
 
 
-    /// Beech
-    public static final RegistryObject<Block> BEECH_LEAVES = registerBlock("beech_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.BEECH_FALL_LEAVES,
-                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
-    public static final RegistryObject<Block> BEECH_FALL_LEAVES = registerBlock("beech_fall_leaves",
-            () -> new BeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.BEECH_BRANCHES,
-                    ModBlocks.DEAD_BRANCHES));
-    public static final RegistryObject<Block> BEECH_BRANCHES = registerBlock("beech_branches",
-            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.BEECH_LEAVES,
-                    ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
 
-    public static final RegistryObject<Block> COOPER_BEECH_LEAVES = registerBlock("beech_cooper_leaves",
-            () -> new BeechCooperLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.COOPER_BEECH_FALL_LEAVES,
-                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
-    public static final RegistryObject<Block> COOPER_BEECH_FALL_LEAVES = registerBlock("beech_cooper_fall_leaves",
-            () -> new BeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.COOPER_BEECH_BRANCHES,
-                    ModBlocks.DEAD_BRANCHES));
-    public static final RegistryObject<Block> COOPER_BEECH_BRANCHES = registerBlock("beech_cooper_branches",
-            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.COOPER_BEECH_LEAVES,
-                    ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
 
-    public static final RegistryObject<Block> BEECH_SAPLING = registerBlock("beech_sapling",
-            BeechSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_BEECH_SAPLING = BLOCKS.register("potted_beech_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.BEECH_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
 
@@ -2034,23 +1969,7 @@ public class TreeBlocks {
                     .zeroHardnessAndResistance().notSolid()));
 
 
-    /// Baobab
-    public static final RegistryObject<Block> BAOBAB_LEAVES = registerBlock("baobab_leaves",
-            () -> new BaobabLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BAOBAB_BRANCHES));
-    public static final RegistryObject<Block> BAOBAB_BRANCHES = registerBlock("baobab_branches",
-            () -> new BaobabBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.BAOBAB_LEAVES));
-    public static final RegistryObject<Block> BAOBAB_FLOWER = registerBlock("baobab_flower",
-            BaobabFlowerBlock::new);
-    public static final RegistryObject<Block> BAOBAB_STALK = registerBlock("baobab_stalk",
-            BaobabStalkBlock::new);
-    public static final RegistryObject<Block> BAOBAB_BUD = registerBlock("baobab_bud",
-            BaobabBudBlock::new);
-    public static final RegistryObject<Block> BAOBAB_FRUIT = registerBlock("baobab_fruit",
-            BaobabFruitBlock::new);
-    public static final RegistryObject<Block> BAOBAB_SAPLING = registerBlock("baobab_sapling",
-            BaobabSapling::new);
+
 
 
 

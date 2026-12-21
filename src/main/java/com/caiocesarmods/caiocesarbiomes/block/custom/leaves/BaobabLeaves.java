@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -71,7 +72,7 @@ public class BaobabLeaves extends LeavesBlock implements IForgeShearable {
             BlockState belowState = worldIn.getBlockState(belowPos);
 
             if (belowState.isAir()) {
-                worldIn.setBlockState(belowPos, TreeBlocks.BAOBAB_STALK.get().getDefaultState(), 2);
+                worldIn.setBlockState(belowPos, Deciduous.BAOBAB_STALK.get().getDefaultState(), 2);
             }
 
         }
@@ -105,7 +106,7 @@ public class BaobabLeaves extends LeavesBlock implements IForgeShearable {
             BlockState belowState = worldIn.getBlockState(belowPos);
 
             if (belowState.isAir()) {
-                worldIn.setBlockState(belowPos, TreeBlocks.BAOBAB_STALK.get().getDefaultState(), 2);
+                worldIn.setBlockState(belowPos, Deciduous.BAOBAB_STALK.get().getDefaultState(), 2);
             }
 
         }

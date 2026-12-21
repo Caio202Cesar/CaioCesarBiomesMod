@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
 import net.minecraft.block.*;
@@ -38,11 +39,11 @@ public class BaobabFlowerBlock extends Block {
         float temp = biome.getTemperature(pos);
 
         if (temp >= 0.9F && "SPRING".equals(currentSeason) && random.nextInt(15) == 0) {
-            world.setBlockState(pos, TreeBlocks.BAOBAB_FRUIT.get().getDefaultState());
+            world.setBlockState(pos, Deciduous.BAOBAB_FRUIT.get().getDefaultState());
         }
 
         if (temp <= 0.89F && "FALL".equals(currentSeason) && random.nextInt(15) == 0) {
-            world.setBlockState(pos, TreeBlocks.BAOBAB_FRUIT.get().getDefaultState());
+            world.setBlockState(pos, Deciduous.BAOBAB_FRUIT.get().getDefaultState());
         }
 
         //Frost kill buds
@@ -55,12 +56,12 @@ public class BaobabFlowerBlock extends Block {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.BAOBAB_STALK.get();
+        return above.getBlock() == Deciduous.BAOBAB_STALK.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BAOBAB_FLOWER.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.BAOBAB_FLOWER.get(), RenderType.getCutout());
 
     }
 

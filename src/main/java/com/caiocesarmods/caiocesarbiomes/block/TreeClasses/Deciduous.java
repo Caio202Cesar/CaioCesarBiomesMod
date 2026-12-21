@@ -3,15 +3,19 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.AspenSapling;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.BaobabSapling;
+import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.BeechSapling;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.JapaneseMapleSapling;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.AspenFallLeaves;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.AspenWinterBranches;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.JapaneseMapleLeaves;
-import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.JapaneseMapleWinterBranches;
+import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabBudBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabFlowerBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabFruitBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabStalkBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousBranches;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -36,7 +40,6 @@ public class Deciduous {
     public static final DeferredRegister<Block> BLOCKS
             = DeferredRegister.create(ForgeRegistries.BLOCKS, CaioCesarBiomesMod.MOD_ID);
 
-    ///Cottonwood
     //Aspen
     public static final RegistryObject<Block> ASPEN_LEAVES = registerBlock("aspen_leaves",
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -57,6 +60,68 @@ public class Deciduous {
             () -> new FlowerPotBlock(Deciduous.ASPEN_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    //Baobab
+    public static final RegistryObject<Block> BAOBAB_LEAVES = registerBlock("baobab_leaves",
+            () -> new BaobabLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BAOBAB_BRANCHES));
+    public static final RegistryObject<Block> BAOBAB_BRANCHES = registerBlock("baobab_branches",
+            () -> new BaobabBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BAOBAB_LEAVES));
+    public static final RegistryObject<Block> BAOBAB_FLOWER = registerBlock("baobab_flower",
+            BaobabFlowerBlock::new);
+    public static final RegistryObject<Block> BAOBAB_STALK = registerBlock("baobab_stalk",
+            BaobabStalkBlock::new);
+    public static final RegistryObject<Block> BAOBAB_BUD = registerBlock("baobab_bud",
+            BaobabBudBlock::new);
+    public static final RegistryObject<Block> BAOBAB_FRUIT = registerBlock("baobab_fruit",
+            BaobabFruitBlock::new);
+    public static final RegistryObject<Block> BAOBAB_SAPLING = registerBlock("baobab_sapling",
+            BaobabSapling::new);
+
+    /// Beech
+    //Normal
+    public static final RegistryObject<Block> BEECH_LEAVES = registerBlock("beech_leaves",
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BEECH_FALL_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
+    public static final RegistryObject<Block> BEECH_FALL_LEAVES = registerBlock("beech_fall_leaves",
+            () -> new BeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BEECH_BRANCHES,
+                    ModBlocks.DEAD_BRANCHES));
+    public static final RegistryObject<Block> BEECH_BRANCHES = registerBlock("beech_branches",
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BEECH_LEAVES,
+                    ModBlocks.DEAD_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
+    //Cooper variant
+    public static final RegistryObject<Block> COOPER_BEECH_LEAVES = registerBlock("beech_cooper_leaves",
+            () -> new BeechCooperLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.COOPER_BEECH_FALL_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
+    public static final RegistryObject<Block> COOPER_BEECH_FALL_LEAVES = registerBlock("beech_cooper_fall_leaves",
+            () -> new BeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.COOPER_BEECH_BRANCHES,
+                    ModBlocks.DEAD_BRANCHES));
+    public static final RegistryObject<Block> COOPER_BEECH_BRANCHES = registerBlock("beech_cooper_branches",
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.COOPER_BEECH_LEAVES,
+                    ModBlocks.DEAD_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
+    public static final RegistryObject<Block> BEECH_SAPLING = registerBlock("beech_sapling",
+            BeechSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_BEECH_SAPLING = BLOCKS.register("potted_beech_sapling",
+            () -> new FlowerPotBlock(Deciduous.BEECH_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
 
     /// Maple
     //Japanese Maple

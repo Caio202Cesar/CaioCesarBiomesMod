@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.plants;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.BushBlock;
 import net.minecraft.block.SoundType;
@@ -24,8 +25,8 @@ public class BaldCypressAerialRoot extends BushBlock {
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BALD_CYPRESS_AERIAL_ROOT_LARGE.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BALD_CYPRESS_AERIAL_ROOT_SMALL.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.BALD_CYPRESS_AERIAL_ROOT_LARGE.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.BALD_CYPRESS_AERIAL_ROOT_SMALL.get(), RenderType.getCutout());
 
     }
 

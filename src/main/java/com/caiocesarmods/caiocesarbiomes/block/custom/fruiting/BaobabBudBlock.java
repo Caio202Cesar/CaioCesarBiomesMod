@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -36,7 +37,7 @@ public class BaobabBudBlock extends Block {
         double chance = 0.025f;
 
         if (random.nextDouble() < chance) {
-            world.setBlockState(pos, TreeBlocks.BAOBAB_FLOWER.get().getDefaultState());
+            world.setBlockState(pos, Deciduous.BAOBAB_FLOWER.get().getDefaultState());
         }
     }
 
@@ -44,12 +45,12 @@ public class BaobabBudBlock extends Block {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.BAOBAB_STALK.get();
+        return above.getBlock() == Deciduous.BAOBAB_STALK.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BAOBAB_BUD.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.BAOBAB_BUD.get(), RenderType.getCutout());
 
     }
 

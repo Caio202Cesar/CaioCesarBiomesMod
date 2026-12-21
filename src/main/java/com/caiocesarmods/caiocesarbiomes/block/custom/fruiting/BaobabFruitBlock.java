@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.block.Block;
@@ -69,12 +70,12 @@ public class BaobabFruitBlock extends Block {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.BAOBAB_STALK.get();
+        return above.getBlock() == Deciduous.BAOBAB_STALK.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.BAOBAB_FRUIT.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.BAOBAB_FRUIT.get(), RenderType.getCutout());
 
     }
 
