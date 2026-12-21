@@ -259,6 +259,21 @@ public class Deciduous {
     public static final RegistryObject<Block> LENGA_YELLOW_SAPLING = registerBlock("lenga_yellow_sapling",
             LengaYellowSapling::new);
 
+    /// M
+    //Mesquite
+    public static final RegistryObject<Block> MESQUITE_LEAVES = registerBlock("mesquite_leaves",
+            () -> new MesquiteLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.MESQUITE_BRANCHES));
+    public static final RegistryObject<Block> MESQUITE_BRANCHES = registerBlock("mesquite_branches",
+            () -> new MesquiteWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.MESQUITE_LEAVES));
+    public static final RegistryObject<Block> MESQUITE_SAPLING = registerBlock("mesquite_sapling",
+            MesquiteSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_MESQUITE_SAPLING = BLOCKS.register("potted_mesquite_sapling",
+            () -> new FlowerPotBlock(Deciduous.MESQUITE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

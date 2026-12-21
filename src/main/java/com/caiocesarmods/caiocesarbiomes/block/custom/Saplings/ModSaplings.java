@@ -259,6 +259,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.MULBERRY_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_MULBERRY_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(Evergreen.NARROW_LEAVED_MOCK_PRIVET_SAPLING.get(), RenderType.getCutout());
+
         RenderTypeLookup.setRenderLayer(Conifers.NORFOLK_PINE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Conifers.POTTED_NORFOLK_PINE_SAPLING.get(), RenderType.getCutout());
 

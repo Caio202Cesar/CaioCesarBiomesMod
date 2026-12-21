@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.FicusRootsPlantBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.SocotraCucumberLeavesVineBlock;
@@ -562,37 +563,10 @@ public class TreeBlocks {
 
 
 
-    ///Marula
-    public static final RegistryObject<Block> MARULA_LEAVES = registerBlock("marula_leaves",
-            () -> new MarulaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> MARULA_FRUITING_LEAVES = registerBlock("marula_fruiting_leaves",
-            () -> new MarulaFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MARULA_LEAVES));
-    public static final RegistryObject<Block> MARULA_BRANCHES = registerBlock("marula_branches",
-            () -> new MarulaDriedBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MARULA_LEAVES));
-    public static final RegistryObject<Block> MARULA_SAPLING = registerBlock("marula_sapling",
-            MarulaSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_MARULA_SAPLING = BLOCKS.register("potted_marula_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.MARULA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
-    ///Mesquite
-    public static final RegistryObject<Block> MESQUITE_LEAVES = registerBlock("mesquite_leaves",
-            () -> new MesquiteLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MESQUITE_BRANCHES));
-    public static final RegistryObject<Block> MESQUITE_BRANCHES = registerBlock("mesquite_branches",
-            () -> new MesquiteWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MESQUITE_LEAVES));
-    public static final RegistryObject<Block> MESQUITE_SAPLING = registerBlock("mesquite_sapling",
-            MesquiteSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_MESQUITE_SAPLING = BLOCKS.register("potted_mesquite_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.MESQUITE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
+
 
 
 
@@ -623,25 +597,7 @@ public class TreeBlocks {
 
 
 
-    ///Mulberry
-    public static final RegistryObject<Block> MULBERRY_LEAVES = registerBlock("mulberry_leaves",
-            () -> new MulberryLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> MULBERRY_FRUITING_LEAVES = registerBlock("mulberry_fruiting_leaves",
-            () -> new MulberryFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> MULBERRY_FALL_LEAVES = registerBlock("mulberry_fall_leaves",
-            () -> new MulberryFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MULBERRY_BRANCHES)); //Only subtropical - temperate climate
-    public static final RegistryObject<Block> MULBERRY_BRANCHES = registerBlock("mulberry_branches",
-            () -> new MulberryWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MULBERRY_LEAVES));
-    public static final RegistryObject<Block> MULBERRY_SAPLING = registerBlock("mulberry_sapling",
-            MulberrySapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_MULBERRY_SAPLING = BLOCKS.register("potted_mulberry_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.MULBERRY_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
 
@@ -789,11 +745,7 @@ public class TreeBlocks {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.TEREBINTH_LEAVES));
     public static final RegistryObject<Block> TEREBINTH_SAPLING = registerBlock("terebinth_sapling",
             TerebinthSapling::new);
-    //Mastic
-    public static final RegistryObject<Block> MASTIC_LEAVES = registerBlock("mastic_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> MASTIC_SAPLING = registerBlock("mastic_sapling",
-            MasticSapling::new);
+
 
 
 
@@ -1108,14 +1060,7 @@ public class TreeBlocks {
     public static final RegistryObject<Block> POTTED_WESTERN_HEMLOCK_SAPLING = BLOCKS.register("potted_western_hemlock_sapling",
             () -> new FlowerPotBlock(TreeBlocks.WESTERN_HEMLOCK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
-    public static final RegistryObject<Block> MOUNTAIN_HEMLOCK_LEAVES = registerBlock("mountain_hemlock_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> MOUNTAIN_HEMLOCK_SAPLING = registerBlock("mountain_hemlock_sapling",
-            MountainHemlockSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_MOUNTAIN_HEMLOCK_SAPLING = BLOCKS.register("potted_mountain_hemlock_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.MOUNTAIN_HEMLOCK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
     ///Willow
@@ -1233,26 +1178,9 @@ public class TreeBlocks {
     public static final RegistryObject<Block> WAX_LEAF_PRIVET_SAPLING = registerBlock("wax_leaf_privet_sapling",
             WaxLeafPrivetSapling::new);
 
-    public static final RegistryObject<Block> MOCK_PRIVET_LEAVES = registerBlock("mock_privet_leaves",
-            () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_FLOWERING_LEAVES));
-    public static final RegistryObject<Block> MOCK_PRIVET_FLOWERING_LEAVES = registerBlock("mock_privet_flowering_leaves",
-            () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_FRUITING_LEAVES));
-    public static final RegistryObject<Block> MOCK_PRIVET_FRUITING_LEAVES = registerBlock("mock_privet_fruiting_leaves",
-            () -> new PrivetFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.MOCK_PRIVET_LEAVES));
-    public static final RegistryObject<Block> MOCK_PRIVET_SAPLING = registerBlock("mock_privet_sapling",
-            MockPrivetSapling::new);
 
-    public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_LEAVES = registerBlock("narrow_leaved_mock_privet_leaves",
-            () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.NARROW_LEAVED_MOCK_PRIVET_FRUITING_LEAVES));
-    public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_FRUITING_LEAVES = registerBlock("narrow_leaved_mock_privet_fruiting_leaves",
-            () -> new PrivetFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.NARROW_LEAVED_MOCK_PRIVET_LEAVES));
-    public static final RegistryObject<Block> NARROW_LEAVED_MOCK_PRIVET_SAPLING = registerBlock("narrow_leaved_mock_privet_sapling",
-            MockPrivetSapling::new);
+
+
 
 
 
