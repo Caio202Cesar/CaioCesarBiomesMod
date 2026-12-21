@@ -1839,13 +1839,13 @@ public class TreeFeatures {
 
     //Jackalberry Tree
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> JACKALBERRY_FANCY_TREE = register("jackalberry_fancy_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.PERSIMMON_LOG),
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.EBONY_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.JACKALBERRY_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
                     new FancyTrunkPlacer(3, 11, 0), new TwoLayerFeature(0, 0, 0,
                     OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> JACKALBERRY_TREE = register("jackalberry_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.PERSIMMON_LOG),
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.EBONY_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.JACKALBERRY_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new StraightTrunkPlacer(4, 2, 0),
@@ -2641,6 +2641,8 @@ public class TreeFeatures {
 
         protected static final BlockState PERSIMMON_LOG = ModWood.PERSIMMON_LOG.get().getDefaultState();
         protected static final BlockState PERSIMMON_LEAVES = TreeBlocks.PERSIMMON_LEAVES.get().getDefaultState();
+
+        protected static final BlockState EBONY_LOG = ModWood.EBONY_LOG.get().getDefaultState();
         protected static final BlockState JACKALBERRY_LEAVES = Evergreen.JACKALBERRY_LEAVES.get().getDefaultState();
 
         protected static final BlockState FIR_LOG = ModWood.FIR_LOG.get().getDefaultState();
