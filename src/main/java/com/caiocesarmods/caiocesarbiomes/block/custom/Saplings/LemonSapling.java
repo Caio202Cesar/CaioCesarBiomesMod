@@ -30,12 +30,6 @@ public class LemonSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.LEMON_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_LEMON_SAPLING.get(), RenderType.getCutout());
-    }
-
     public boolean ticksRandomly(BlockState state) {
         return true;
     }

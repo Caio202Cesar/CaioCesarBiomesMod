@@ -184,5 +184,33 @@ public class ModSaplings {
 
         RenderTypeLookup.setRenderLayer(Evergreen.KERMES_OAK_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(Conifers.LARCH_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_LARCH_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Deciduous.LAUREL_OAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.LEMON_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_LEMON_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.LILLY_PILLY_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.LIVE_OAK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_LIVE_OAK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.MOSSED_LIVE_OAK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_MOSSED_LIVE_OAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.LOBLOLLY_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_LOBLOLLY_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.LOQUAT_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_LOQUAT_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.LYCHEE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.MACHILLUS_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.MANDARIN_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_MANDARIN_SAPLING.get(), RenderType.getCutout());
+
     }
 }

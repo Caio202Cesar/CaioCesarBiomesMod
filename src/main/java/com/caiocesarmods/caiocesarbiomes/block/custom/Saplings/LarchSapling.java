@@ -34,13 +34,6 @@ public class LarchSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.LARCH_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_LARCH_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Considering it as a Larix sibirica, it is hardy from hardiness zone 0 (due to snowy taiga biomes) to 5.
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
