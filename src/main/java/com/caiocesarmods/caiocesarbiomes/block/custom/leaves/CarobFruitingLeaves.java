@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
@@ -130,7 +131,7 @@ public class CarobFruitingLeaves extends LeavesBlock implements IForgeShearable 
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.CAROB_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.CAROB_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

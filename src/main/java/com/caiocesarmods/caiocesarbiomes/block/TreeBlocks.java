@@ -2002,14 +2002,7 @@ public class TreeBlocks {
             RingCuppedOakSapling::new);
 
 
-    public static final RegistryObject<Block> CASTANOPSIS_LEAVES = registerBlock("castanopsis_leaves",
-            () -> new CastanopsisLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.CASTANOPSIS_FLOWERING_LEAVES));
-    public static final RegistryObject<Block> CASTANOPSIS_FLOWERING_LEAVES = registerBlock("castanopsis_flowering_leaves",
-            () -> new CastanopsisFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.CASTANOPSIS_LEAVES));
-    public static final RegistryObject<Block> CASTANOPSIS_SAPLING = registerBlock("castanopsis_sapling",
-            CastanopsisSapling::new); //Hardy from zone 7 to 10
+
 
 
     public static final RegistryObject<Block> LAUREL_OAK_LEAVES = registerBlock("laurel_oak_leaves",

@@ -96,6 +96,18 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.BUNYA_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    //Canary Pine
+    public static final RegistryObject<Block> CANARY_PINE_LEAVES = registerBlock("canary_pine_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> CANARY_PINE_SAPLING = registerBlock("canary_pine_sapling",
+            CanaryPineSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_CANARY_PINE_SAPLING = BLOCKS.register("potted_canary_pine_sapling",
+            () -> new FlowerPotBlock(Conifers.CANARY_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+
+
 
     ///Araucaria
     //Cook Pine
@@ -152,15 +164,7 @@ public class Conifers {
             PatagonianCypressSapling::new);
 
     ///Pines
-    //Canary Pine
-    public static final RegistryObject<Block> CANARY_PINE_LEAVES = registerBlock("canary_pine_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> CANARY_PINE_SAPLING = registerBlock("canary_pine_sapling",
-            CanaryPineSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_CANARY_PINE_SAPLING = BLOCKS.register("potted_canary_pine_sapling",
-            () -> new FlowerPotBlock(Conifers.CANARY_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
     //Chinese Pine
     public static final RegistryObject<Block> MASSON_PINE_LEAVES = registerBlock("masson_pine_leaves",
             ModLeaves::new);
