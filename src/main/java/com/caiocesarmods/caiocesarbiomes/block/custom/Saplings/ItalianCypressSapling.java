@@ -32,13 +32,6 @@ public class ItalianCypressSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(Conifers.ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(Conifers.POTTED_ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 7
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

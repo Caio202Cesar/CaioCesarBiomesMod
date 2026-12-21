@@ -64,7 +64,7 @@ public class ModItemGroup {
 
     };
 
-    public static final ItemGroup FRUIT_TREE = new ItemGroup("CaioCesarBiomes:FruitTrees") {
+    public static final ItemGroup ORCHARD = new ItemGroup("CaioCesarBiomes:OrchardTrees") {
         @Override
         public ItemStack createIcon() {
             return new ItemStack(OrchardTrees.ACEROLA_SAPLING.get());

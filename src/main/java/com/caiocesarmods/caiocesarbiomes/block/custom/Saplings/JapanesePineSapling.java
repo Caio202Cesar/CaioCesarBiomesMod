@@ -31,13 +31,6 @@ public class JapanesePineSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.JAPANESE_PINE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_JAPANESE_PINE_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 5 to 10 (real life, it may requires care for thrive in its marginal cold zone 5, like oleanders and manaca-da-serra within theirs)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

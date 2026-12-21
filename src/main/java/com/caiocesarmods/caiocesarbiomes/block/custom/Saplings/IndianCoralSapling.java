@@ -31,13 +31,6 @@ public class IndianCoralSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.INDIAN_CORAL_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_INDIAN_CORAL_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

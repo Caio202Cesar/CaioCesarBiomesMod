@@ -153,8 +153,36 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.HAZELNUT_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_HAZELNUT_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(Evergreen.HOLLY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_HOLLY_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.HOLM_OAK_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_HOLM_OAK_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.HOOP_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(FloweringTrees.INDIAN_CORAL_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_INDIAN_CORAL_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.INDIAN_LAUREL_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_INDIAN_LAUREL_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(OrchardTrees.JACKALBERRY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_JACKALBERRY_SAPLING.get(), RenderType.getCutout());
+
         RenderTypeLookup.setRenderLayer(Deciduous.JAPANESE_MAPLE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Deciduous.POTTED_JAPANESE_MAPLE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.JAPANESE_PINE_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_JAPANESE_PINE_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Conifers.JUNIPER_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Conifers.POTTED_JUNIPER_SAPLING.get(), RenderType.getCutout());
+
+        RenderTypeLookup.setRenderLayer(Evergreen.KERMES_OAK_SAPLING.get(), RenderType.getCutout());
 
     }
 }
