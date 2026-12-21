@@ -255,6 +255,18 @@ public class OrchardTrees {
             () -> new FlowerPotBlock(OrchardTrees.COCONUT_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    //Date
+    public static final RegistryObject<Block> DATE_LEAVES = registerBlock("date_leaves",
+            () -> new DateLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
+                    .tickRandomly().notSolid().sound(SoundType.PLANT)));
+    public static final RegistryObject<Block> DATE_SAPLING = registerBlock("date_sapling",
+            DateSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_DATE_SAPLING = BLOCKS.register("potted_date_sapling",
+            () -> new FlowerPotBlock(OrchardTrees.DATE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+    public static final RegistryObject<Block> DATE_BUNCH = registerBlock("date_bunch",
+            DateBunchBlock::new);
 
 
 

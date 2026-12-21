@@ -422,8 +422,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(Deciduous.TEAK_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Deciduous.POTTED_TEAK_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(FloweringTrees.TEA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_TEA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.TEA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_TEA_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Deciduous.TEREBINTH_SAPLING.get(), RenderType.getCutout());
 

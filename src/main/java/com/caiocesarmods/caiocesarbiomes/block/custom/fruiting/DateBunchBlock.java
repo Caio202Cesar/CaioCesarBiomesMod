@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Evergreen;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.block.Block;
@@ -91,12 +92,12 @@ public class DateBunchBlock extends Block implements IForgeShearable {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.DATE_LEAVES.get() || above.getBlock() == Evergreen.CANARY_DATE_LEAVES.get();
+        return above.getBlock() == OrchardTrees.DATE_LEAVES.get() || above.getBlock() == Evergreen.CANARY_DATE_LEAVES.get();
     }
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.DATE_BUNCH.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.DATE_BUNCH.get(), RenderType.getCutout());
     }
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {

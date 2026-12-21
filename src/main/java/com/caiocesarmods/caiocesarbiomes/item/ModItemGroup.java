@@ -50,7 +50,7 @@ public class ModItemGroup {
     public static final ItemGroup CONIFER = new ItemGroup("CaioCesarBiomes:ConiferTrees") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(Conifers.CANARY_PINE_SAPLING.get());
+            return new ItemStack(Conifers.ITALIAN_CYPRESS_LEAVES.get());
         }
     };
 
@@ -58,20 +58,20 @@ public class ModItemGroup {
     public static final ItemGroup EVERGREEN = new ItemGroup("CaioCesarBiomes:EvergreenTrees") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(Evergreen.CASTANOPSIS_SAPLING.get());
+            return new ItemStack(Evergreen.CASTANOPSIS_LEAVES.get());
         }
     };
 
     public static final ItemGroup ORCHARD = new ItemGroup("CaioCesarBiomes:OrchardTrees") {
         @Override
-        public ItemStack createIcon() {return new ItemStack(OrchardTrees.APPLE_SAPLING.get());}
+        public ItemStack createIcon() {return new ItemStack(OrchardTrees.APPLE_FRUITING_LEAVES.get());}
     };
 
     public static final ItemGroup FLOWERING = new ItemGroup("CaioCesarBiomes:FloweringTrees")
     {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(FloweringTrees.POHUTUKAWA_SAPLING.get());
+            return new ItemStack(FloweringTrees.POHUTUKAWA_FLOWERING_LEAVES.get());
         }
 
     };
@@ -80,7 +80,7 @@ public class ModItemGroup {
     {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(Deciduous.RED_MAPLE_SAPLING.get());
+            return new ItemStack(Deciduous.BEECH_BRANCHES.get());
         }
 
     };

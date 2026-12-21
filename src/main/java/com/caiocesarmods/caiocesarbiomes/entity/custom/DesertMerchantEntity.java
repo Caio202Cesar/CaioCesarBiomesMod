@@ -236,7 +236,7 @@ public class DesertMerchantEntity extends AbstractVillagerEntity {
         //Saplings
         offers.add(new MerchantOffer(
                 new ItemStack(Items.EMERALD, 3),
-                new ItemStack(TreeBlocks.DATE_SAPLING.get(), 1),
+                new ItemStack(OrchardTrees.DATE_SAPLING.get(), 1),
                 5, 20, 0.7F
         ));
 

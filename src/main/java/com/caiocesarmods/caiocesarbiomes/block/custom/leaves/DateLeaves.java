@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
@@ -35,7 +36,7 @@ public class DateLeaves extends LeavesBlock {
 
             // Check if the space below is air
             if (belowState.isAir()) {
-                worldIn.setBlockState(belowPos, TreeBlocks.DATE_BUNCH.get().getDefaultState(), 2);
+                worldIn.setBlockState(belowPos, OrchardTrees.DATE_BUNCH.get().getDefaultState(), 2);
             }
         }
     }
