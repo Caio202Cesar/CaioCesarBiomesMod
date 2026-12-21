@@ -1,7 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
-import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -87,7 +87,7 @@ public class AlmondFruitingLeaves extends LeavesBlock implements IForgeShearable
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, FruitTrees.ALMOND_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.ALMOND_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

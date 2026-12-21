@@ -1,10 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
-import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -15,7 +13,6 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
-import java.util.function.Supplier;
 
 public class AcerolaLeaves extends LeavesBlock implements IForgeShearable {
     public AcerolaLeaves(Properties properties) {
@@ -47,7 +44,7 @@ public class AcerolaLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, FruitTrees.ACEROLA_FLOWERING_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.ACEROLA_FLOWERING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 

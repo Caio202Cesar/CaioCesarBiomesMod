@@ -5,7 +5,7 @@ import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 
@@ -67,7 +67,7 @@ public class ModItemGroup {
     public static final ItemGroup FRUIT_TREE = new ItemGroup("CaioCesarBiomes:FruitTrees") {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(FruitTrees.ACEROLA_SAPLING.get());
+            return new ItemStack(OrchardTrees.ACEROLA_SAPLING.get());
         }
     };
 

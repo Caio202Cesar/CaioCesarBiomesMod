@@ -1,11 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
-import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.entity.item.ItemEntity;
@@ -21,7 +19,6 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
-import java.util.function.Supplier;
 
 public class AcerolaFruitingLeaves extends LeavesBlock implements IForgeShearable {
     public AcerolaFruitingLeaves(Properties properties) {
@@ -61,7 +58,7 @@ public class AcerolaFruitingLeaves extends LeavesBlock implements IForgeShearabl
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, FruitTrees.ACEROLA_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.ACEROLA_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -86,7 +83,7 @@ public class AcerolaFruitingLeaves extends LeavesBlock implements IForgeShearabl
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, FruitTrees.ACEROLA_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.ACEROLA_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

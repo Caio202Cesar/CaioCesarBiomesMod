@@ -8,7 +8,7 @@ import com.caiocesarmods.caiocesarbiomes.block.ModWood;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
@@ -2531,7 +2531,7 @@ public class TreeFeatures {
 
     public static final class States {
         protected static final BlockState ACEROLA_LOG = ModWood.ACEROLA_LOG.get().getDefaultState();
-        protected static final BlockState ACEROLA_LEAVES = FruitTrees.ACEROLA_LEAVES.get().getDefaultState();
+        protected static final BlockState ACEROLA_LEAVES = OrchardTrees.ACEROLA_LEAVES.get().getDefaultState();
 
         protected static final BlockState MYRTACEAE_LOG = ModWood.MYRTACEAE_LOG.get().getDefaultState();
         protected static final BlockState LILLY_PILLY_LEAVES = TreeBlocks.LILLY_PILLY_LEAVES.get().getDefaultState();
@@ -2630,9 +2630,9 @@ public class TreeFeatures {
         protected static final BlockState CHAMPAK_LEAVES = TreeBlocks.CHAMPAK_LEAVES.get().getDefaultState();
 
         protected static final BlockState PLUM_LOG = ModWood.PRUNUS_LOG.get().getDefaultState();
-        protected static final BlockState CHERRY_PLUM_SPRING = FruitTrees.CHERRY_PLUM_FLOWERING_LEAVES.get().getDefaultState();
-        protected static final BlockState PEACH_SPRING = FruitTrees.PEACH_BLOSSOM.get().getDefaultState();
-        protected static final BlockState ALMOND_SPRING = FruitTrees.ALMOND_BLOSSOM.get().getDefaultState();
+        protected static final BlockState CHERRY_PLUM_SPRING = OrchardTrees.CHERRY_PLUM_FLOWERING_LEAVES.get().getDefaultState();
+        protected static final BlockState PEACH_SPRING = OrchardTrees.PEACH_BLOSSOM.get().getDefaultState();
+        protected static final BlockState ALMOND_SPRING = OrchardTrees.ALMOND_BLOSSOM.get().getDefaultState();
 
         protected static final BlockState BALD_CYPRESS_LOG = ModWood.BALD_CYPRESS_LOG.get().getDefaultState();
         protected static final BlockState BALD_CYPRESS_LEAVES = TreeBlocks.BALD_CYPRESS_LEAVES.get().getDefaultState();

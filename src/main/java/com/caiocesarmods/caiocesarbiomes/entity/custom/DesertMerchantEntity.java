@@ -2,7 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.entity.custom;
 
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.entity.AgeableEntity;
 import net.minecraft.entity.EntityType;
@@ -254,7 +254,7 @@ public class DesertMerchantEntity extends AbstractVillagerEntity {
 
         offers.add(new MerchantOffer(
                 new ItemStack(Items.WHEAT, 35),
-                new ItemStack(FruitTrees.ALMOND_SAPLING.get(), 1),
+                new ItemStack(OrchardTrees.ALMOND_SAPLING.get(), 1),
                 5, 20, 0.7F
         ));
 

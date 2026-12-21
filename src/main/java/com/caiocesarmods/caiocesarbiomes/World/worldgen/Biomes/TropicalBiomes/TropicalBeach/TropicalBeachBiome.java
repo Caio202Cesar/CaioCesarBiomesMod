@@ -61,6 +61,7 @@ public class TropicalBeachBiome {
         ModDefaultBiomeFeatures.withTropicalBeachTrees(biomegenerationsettings$builder);
         ModDefaultBiomeFeatures.withTropicalTallPlants(biomegenerationsettings$builder);
         ModDefaultBiomeFeatures.withIpomaeaPesCaprae(biomegenerationsettings$builder);
+        ModDefaultBiomeFeatures.withCoconutTrees(biomegenerationsettings$builder);
 
         if (isDryVariant) {
             ModDefaultBiomeFeatures.withPlumeriaTrees(biomegenerationsettings$builder);
