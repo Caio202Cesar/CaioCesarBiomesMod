@@ -206,8 +206,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_LEMON_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Deciduous.LENGA_ORANGE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(Deciduous.RED_LENGA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(Deciduous.YELLOW_LENGA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.LENGA_RED_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.LENGA_YELLOW_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Evergreen.LILLY_PILLY_SAPLING.get(), RenderType.getCutout());
 

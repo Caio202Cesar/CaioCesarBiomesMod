@@ -187,6 +187,14 @@ public class Evergreen {
             () -> new FlowerPotBlock(Evergreen.JACKALBERRY_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// K
+    //Kermes Oak
+    public static final RegistryObject<Block> KERMES_OAK_LEAVES = registerBlock("kermes_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> KERMES_OAK_SAPLING = registerBlock("kermes_oak_sapling",
+            KermesOakSapling::new);
+
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);
