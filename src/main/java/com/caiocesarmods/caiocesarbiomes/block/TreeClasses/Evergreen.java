@@ -197,16 +197,13 @@ public class Evergreen {
 
     /// L
     //Lilly Pilly
-    public static final RegistryObject<Block> LILLY_PILLY_LEAVES = registerBlock("lilly_pilly_leaves",
+    public static final RegistryObject<Block> COMMON_LILLY_PILLY_LEAVES = registerBlock("common_lilly_pilly_leaves",
             () -> new LillyPillyLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.LILLY_PILLY_FLOWERING_LEAVES));
-    public static final RegistryObject<Block> LILLY_PILLY_FLOWERING_LEAVES = registerBlock("lilly_pilly_flowering_leaves",
-            () -> new LillyPillyFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.LILLY_PILLY_FRUITING_LEAVES));
-    public static final RegistryObject<Block> LILLY_PILLY_FRUITING_LEAVES = registerBlock("lilly_pilly_fruiting_leaves",
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.COMMON_LILLY_PILLY_FRUITING_LEAVES));
+    public static final RegistryObject<Block> COMMON_LILLY_PILLY_FRUITING_LEAVES = registerBlock("common_lilly_pilly_fruiting_leaves",
             () -> new LillyPillyFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.LILLY_PILLY_LEAVES));
-    public static final RegistryObject<Block> LILLY_PILLY_SAPLING = registerBlock("lilly_pilly_sapling",
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.COMMON_LILLY_PILLY_LEAVES));
+    public static final RegistryObject<Block> COMMON_LILLY_PILLY_SAPLING = registerBlock("common_lilly_pilly_sapling",
             LillyPillySapling::new);
 
     //Live Oak
