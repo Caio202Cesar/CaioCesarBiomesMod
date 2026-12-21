@@ -183,8 +183,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(Conifers.ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Conifers.POTTED_ITALIAN_CYPRESS_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(OrchardTrees.JACKALBERRY_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_JACKALBERRY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.JACKALBERRY_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.POTTED_JACKALBERRY_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Deciduous.JAPANESE_MAPLE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Deciduous.POTTED_JAPANESE_MAPLE_SAPLING.get(), RenderType.getCutout());

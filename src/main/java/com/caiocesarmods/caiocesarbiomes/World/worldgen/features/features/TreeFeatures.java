@@ -2641,11 +2641,11 @@ public class TreeFeatures {
 
         protected static final BlockState PERSIMMON_LOG = ModWood.PERSIMMON_LOG.get().getDefaultState();
         protected static final BlockState PERSIMMON_LEAVES = TreeBlocks.PERSIMMON_LEAVES.get().getDefaultState();
-        protected static final BlockState JACKALBERRY_LEAVES = TreeBlocks.JACKALBERRY_LEAVES.get().getDefaultState();
+        protected static final BlockState JACKALBERRY_LEAVES = Evergreen.JACKALBERRY_LEAVES.get().getDefaultState();
 
         protected static final BlockState FIR_LOG = ModWood.FIR_LOG.get().getDefaultState();
-        protected static final BlockState SUBALPINE_FIR_LEAVES = TreeBlocks.SUBALPINE_FIR_LEAVES.get().getDefaultState();
-        protected static final BlockState WHITE_FIR_LEAVES = TreeBlocks.WHITE_FIR_LEAVES.get().getDefaultState();
+        protected static final BlockState SUBALPINE_FIR_LEAVES = Conifers.SUBALPINE_FIR_LEAVES.get().getDefaultState();
+        protected static final BlockState WHITE_FIR_LEAVES = Conifers.WHITE_FIR_LEAVES.get().getDefaultState();
 
         protected static final BlockState MUGO_PINE_LOG = ModWood.MUGO_PINE_LOG.get().getDefaultState();
         protected static final BlockState MUGO_PINE_LEAVES = Conifers.MUGO_PINE_LEAVES.get().getDefaultState();
@@ -2655,10 +2655,10 @@ public class TreeFeatures {
         protected static final BlockState LOBLOLLY_PINE_LEAVES = Conifers.LOBLOLLY_PINE_LEAVES.get().getDefaultState();
 
         protected static final BlockState OIL_PALM_LOG = ModWood.OIL_PALM_LOG.get().getDefaultState();
-        protected static final BlockState OIL_PALM_LEAVES = TreeBlocks.OIL_PALM_LEAVES.get().getDefaultState();
+        protected static final BlockState OIL_PALM_LEAVES = OrchardTrees.OIL_PALM_LEAVES.get().getDefaultState();
 
         protected static final BlockState WILLOW_LOG = ModWood.WILLOW_LOG.get().getDefaultState();
-        protected static final BlockState WEEPING_WILLOW_LEAVES = TreeBlocks.WEEPING_WILLOW_LEAVES.get().getDefaultState();
+        protected static final BlockState WEEPING_WILLOW_LEAVES = Deciduous.WEEPING_WILLOW_LEAVES.get().getDefaultState();
 
         protected static final BlockState BAOBAB_LOG = ModWood.BAOBAB_LOG.get().getDefaultState();
         protected static final BlockState BAOBAB_LEAVES = Deciduous.BAOBAB_LEAVES.get().getDefaultState();
@@ -2671,18 +2671,17 @@ public class TreeFeatures {
         protected static final BlockState BISMARCK_PALM_LEAVES = Evergreen.BISMARCK_PALM_LEAVES.get().getDefaultState();
 
         protected static final BlockState MARULA_LOG = ModWood.MARULA_LOG.get().getDefaultState();
-        protected static final BlockState MARULA_LEAVES = TreeBlocks.MARULA_LEAVES.get().getDefaultState();
+        protected static final BlockState MARULA_LEAVES = OrchardTrees.MARULA_LEAVES.get().getDefaultState();
 
         protected static final BlockState HAZELNUT_LOG = ModWood.HAZELNUT_LOG.get().getDefaultState();
-        protected static final BlockState HAZELNUT_SPRING = TreeBlocks.HAZELNUT_SPRING_BLOOM.get().getDefaultState();
+        protected static final BlockState HAZELNUT_SPRING = OrchardTrees.HAZELNUT_SPRING_BLOOM.get().getDefaultState();
 
         protected static final BlockState SAUSAGE_TREE_LOG = ModWood.SAUSAGE_TREE_LOG.get().getDefaultState();
-        protected static final BlockState SAUSAGE_TREE_LEAVES = TreeBlocks.SAUSAGE_TREE_LEAVES.get().getDefaultState();
+        protected static final BlockState SAUSAGE_TREE_LEAVES = FloweringTrees.SAUSAGE_TREE_LEAVES.get().getDefaultState();
 
         protected static final BlockState BREADFRUIT_LEAVES = OrchardTrees.BREADFRUIT_LEAVES.get().getDefaultState();
         protected static final BlockState DURIAN_LEAVES = OrchardTrees.DURIAN_LEAVES.get().getDefaultState();
 
-        /// Sorbus
         protected static final BlockState SORBUS_LOG = ModWood.SORBUS_LOG.get().getDefaultState();
         protected static final BlockState ROWAN_SPRING = FloweringTrees.ROWAN_FLOWERING_LEAVES.get().getDefaultState();
         protected static final BlockState HAWTHORN_SPRING = FloweringTrees.HAWTHORN_FLOWERING_LEAVES.get().getDefaultState();
