@@ -16,15 +16,15 @@ import java.util.function.Supplier;
 
 public class AppleLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> fallStage;
-    private final Supplier<Block> frostDamage;
+    private final Supplier<Block> scorchedStage;
 
     public AppleLeaves(Properties properties,
                        Supplier<Block> fallStage,
-                       Supplier<Block> frostDamage) {
+                       Supplier<Block> scorchedStage) {
 
         super(properties);
         this.fallStage = fallStage;
-        this.frostDamage = frostDamage;
+        this.scorchedStage = scorchedStage;
     }
 
     public boolean ticksRandomly(BlockState state) {
@@ -46,11 +46,11 @@ public class AppleLeaves extends LeavesBlock implements IForgeShearable {
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
         if (fallStage != null) {
             if ("FALL".equals(currentSeason) && random.nextInt(25) == 0) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
             BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
@@ -60,8 +60,6 @@ public class AppleLeaves extends LeavesBlock implements IForgeShearable {
 
             if (temp > 0.3F && "WINTER".equals(currentSeason) && random.nextInt(2) == 0) {
 
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
             BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
@@ -71,12 +69,9 @@ public class AppleLeaves extends LeavesBlock implements IForgeShearable {
         }
 
         //Frost damage
-        if (temp < 0.29F && "WINTER".equals(currentSeason) && frostDamage != null && random.nextInt(25) == 0) {
+        if (temp < 0.29F && "WINTER".equals(currentSeason) && scorchedStage != null && random.nextInt(25) == 0) {
 
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = frostDamage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            BlockState newState = scorchedStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
         }

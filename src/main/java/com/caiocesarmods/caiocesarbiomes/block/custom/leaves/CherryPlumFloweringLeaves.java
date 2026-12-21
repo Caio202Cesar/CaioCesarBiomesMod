@@ -1,6 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FruitTrees;
+import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -11,10 +14,25 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
+import java.util.function.Supplier;
 
 public class CherryPlumFloweringLeaves extends LeavesBlock implements IForgeShearable {
-    public CherryPlumFloweringLeaves(Properties properties) {
+    private final Supplier<Block> fruitingStage;
+    private final Supplier<Block> nonFruitingStage;
+    private final Supplier<Block> dormantStage;
+    private final Supplier<Block> scorchedStage;
+
+    public CherryPlumFloweringLeaves(Properties properties,
+                                     Supplier<Block> fruitingStage,
+                                     Supplier<Block> nonFruitingStage,
+                                     Supplier<Block> dormantStage,
+                                     Supplier<Block> scorchedStage) {
         super(properties);
+        this.fruitingStage = fruitingStage;
+        this.nonFruitingStage = nonFruitingStage;
+        this.dormantStage = dormantStage;
+        this.scorchedStage = scorchedStage;
+
 
     }
 
@@ -37,43 +55,50 @@ public class CherryPlumFloweringLeaves extends LeavesBlock implements IForgeShea
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        //Pattern for subtropical biomes
-        if (temp <= 0.89F && temp >= 0.8F && "SUMMER".equals(currentSeason) && random.nextInt(15) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
+        if ("SUMMER".equals(currentSeason)) {
+            //Pattern for subtropical biomes
+            if (temp < 0.89F && temp > 0.8F && nonFruitingStage != null) {
+                if (random.nextInt(15) == 0) {
+
+                    BlockState newState = nonFruitingStage.get().getDefaultState()
+                            .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+                    worldIn.setBlockState(pos, newState, 2);
+                }
+
+                else if (random.nextInt(105) == 0) {
+
+                    worldIn.setBlockState(pos, FruitTrees.CHERRY_PLUM_FRUITING_LEAVES.get()
+                            .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
+                }
+            }
+
+            //Pattern for temperate biomes
+            if (temp <= 0.79F && random.nextInt(25) == 0) {
+
+            }
         }
 
-        if (temp <= 0.89F && temp >= 0.8F && "SUMMER".equals(currentSeason) && random.nextInt(95) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_FRUITING_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-        }
 
-        //Pattern for temperate biomes
-        if (temp <= 0.79F && "SUMMER".equals(currentSeason) && random.nextInt(25) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
+
+         && "SUMMER".equals(currentSeason)  {
 
             worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
         if ("FALL".equals(currentSeason) && random.nextInt(2) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
             worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
         if ("WINTER".equals(currentSeason) && random.nextInt(2) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
             worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
