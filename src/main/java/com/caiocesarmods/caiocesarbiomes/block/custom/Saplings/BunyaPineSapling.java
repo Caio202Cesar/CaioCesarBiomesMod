@@ -36,13 +36,6 @@ public class BunyaPineSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(Conifers.BUNYA_PINE_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(Conifers.POTTED_BUNYA_PINE_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 9
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

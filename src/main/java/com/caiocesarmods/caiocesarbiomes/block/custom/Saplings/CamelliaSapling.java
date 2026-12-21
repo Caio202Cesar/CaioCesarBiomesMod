@@ -31,13 +31,6 @@ public class CamelliaSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.CAMELLIA_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_CAMELLIA_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 7 to 11, considering it is mainly Cammelia japonica (in real life, Cammelia oleifera varieties are hardy to zone 6).
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

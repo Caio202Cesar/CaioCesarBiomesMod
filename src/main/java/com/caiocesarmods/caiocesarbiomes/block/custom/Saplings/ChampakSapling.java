@@ -30,12 +30,6 @@ public class ChampakSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.CHAMPAK_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
@@ -48,7 +42,7 @@ public class ChampakSapling extends SaplingBlock {
      * @param pos
      * @param random
      */
-    //Hardy from zone 10 to 12 (1.2F)
+    //Hardy from zone 10 to 12
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(world.getDayTime());

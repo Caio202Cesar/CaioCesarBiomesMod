@@ -31,13 +31,6 @@ public class CherryPlumSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.CHERRY_PLUM_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(TreeBlocks.POTTED_CHERRY_PLUM_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 5 to 9/10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

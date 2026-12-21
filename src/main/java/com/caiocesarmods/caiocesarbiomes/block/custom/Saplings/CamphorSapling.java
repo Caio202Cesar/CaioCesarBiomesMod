@@ -35,12 +35,6 @@ public class CamphorSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.CAMPHOR_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy from zone 9 to 11
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {

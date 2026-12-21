@@ -31,12 +31,6 @@ public class CallistemonSapling extends SaplingBlock {
                 .sound(SoundType.PLANT));
     }
 
-    @OnlyIn(Dist.CLIENT)
-    public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.CALLISTEMON_SAPLING.get(), RenderType.getCutout());
-
-    }
-
     //Hardy to zone 8 to 12 (1.6F)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
