@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.Vines;
 
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Evergreen;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import net.minecraft.block.*;
@@ -78,10 +79,10 @@ public class FicusRootsPlantBlock extends Block implements IGrowable {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.FICUS_ROOTS_PLANT.get()
-                || above.getBlock() == TreeBlocks.WEEPING_FIG_LEAVES.get()
-                || above.getBlock() == TreeBlocks.INDIAN_LAUREL_LEAVES.get()
-                || above.getBlock() == TreeBlocks.RUBBER_TREE_LEAVES.get();
+        return above.getBlock() == ModPlants.FICUS_ROOTS_PLANT.get()
+                || above.getBlock() == Evergreen.WEEPING_FIG_LEAVES.get()
+                || above.getBlock() == Evergreen.INDIAN_LAUREL_LEAVES.get()
+                || above.getBlock() == Evergreen.RUBBER_TREE_LEAVES.get();
     }
 
     @Override

@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.GlassBlock;
@@ -85,7 +86,7 @@ public class LoquatFloweringLeaves extends LeavesBlock implements IForgeShearabl
     private void setFruiting(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.LOQUAT_FRUITING_LEAVES.get()
+                OrchardTrees.LOQUAT_FRUITING_LEAVES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),
@@ -96,7 +97,7 @@ public class LoquatFloweringLeaves extends LeavesBlock implements IForgeShearabl
     private void setNormal(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.LOQUAT_LEAVES.get()
+                OrchardTrees.LOQUAT_LEAVES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),

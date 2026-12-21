@@ -191,6 +191,18 @@ public class Conifers {
             () -> new FlowerPotBlock(Conifers.LARCH_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    //Loblolly Pine
+    public static final RegistryObject<Block> LOBLOLLY_PINE_LEAVES = registerBlock("loblolly_pine_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> LOBLOLLY_PINE_SAPLING = registerBlock("loblolly_pine_sapling",
+            LoblollyPineSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_LOBLOLLY_PINE_SAPLING = BLOCKS.register("potted_loblolly_pine_sapling",
+            () -> new FlowerPotBlock(Conifers.LOBLOLLY_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+
+
 
 
     //Norfolk Pine
@@ -266,14 +278,7 @@ public class Conifers {
     public static final RegistryObject<Block> POTTED_SLASH_PINE_SAPLING = BLOCKS.register("potted_slash_pine_sapling",
             () -> new FlowerPotBlock(Conifers.SLASH_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
-    public static final RegistryObject<Block> LOBLOLLY_PINE_LEAVES = registerBlock("loblolly_pine_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> LOBLOLLY_PINE_SAPLING = registerBlock("loblolly_pine_sapling",
-            LoblollyPineSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_LOBLOLLY_PINE_SAPLING = BLOCKS.register("potted_loblolly_pine_sapling",
-            () -> new FlowerPotBlock(Conifers.LOBLOLLY_PINE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
     //Ponderosa Pine
     public static final RegistryObject<Block> PONDEROSA_PINE_LEAVES = registerBlock("ponderosa_pine_leaves",
             ModLeaves::new);

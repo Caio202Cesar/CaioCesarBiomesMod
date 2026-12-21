@@ -2542,8 +2542,8 @@ public class TreeFeatures {
         protected static final BlockState ACEROLA_LEAVES = OrchardTrees.ACEROLA_LEAVES.get().getDefaultState();
 
         protected static final BlockState MYRTACEAE_LOG = ModWood.MYRTACEAE_LOG.get().getDefaultState();
-        protected static final BlockState LILLY_PILLY_LEAVES = TreeBlocks.LILLY_PILLY_LEAVES.get().getDefaultState();
-        protected static final BlockState COMMON_MYRTLE_LEAVES = TreeBlocks.COMMON_MYRTLE_LEAVES.get().getDefaultState();
+        protected static final BlockState LILLY_PILLY_LEAVES = Evergreen.LILLY_PILLY_LEAVES.get().getDefaultState();
+        protected static final BlockState COMMON_MYRTLE_LEAVES = FloweringTrees.COMMON_MYRTLE_LEAVES.get().getDefaultState();
         protected static final BlockState GUAVA_LEAVES = TreeBlocks.GUAVA_LEAVES.get().getDefaultState();
         protected static final BlockState PURPLE_GUAVA_LEAVES = TreeBlocks.PURPLE_GUAVA_LEAVES.get().getDefaultState();
 

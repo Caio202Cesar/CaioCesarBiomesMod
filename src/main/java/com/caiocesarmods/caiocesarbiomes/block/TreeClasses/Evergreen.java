@@ -6,6 +6,7 @@ import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
+import com.caiocesarmods.caioclimates.block.ModBlocks;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerPotBlock;
@@ -193,6 +194,51 @@ public class Evergreen {
             ModLeaves::new);
     public static final RegistryObject<Block> KERMES_OAK_SAPLING = registerBlock("kermes_oak_sapling",
             KermesOakSapling::new);
+
+    /// L
+    //Lilly Pilly
+    public static final RegistryObject<Block> LILLY_PILLY_LEAVES = registerBlock("lilly_pilly_leaves",
+            () -> new LillyPillyLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.LILLY_PILLY_FLOWERING_LEAVES));
+    public static final RegistryObject<Block> LILLY_PILLY_FLOWERING_LEAVES = registerBlock("lilly_pilly_flowering_leaves",
+            () -> new LillyPillyFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.LILLY_PILLY_FRUITING_LEAVES));
+    public static final RegistryObject<Block> LILLY_PILLY_FRUITING_LEAVES = registerBlock("lilly_pilly_fruiting_leaves",
+            () -> new LillyPillyFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.LILLY_PILLY_LEAVES));
+    public static final RegistryObject<Block> LILLY_PILLY_SAPLING = registerBlock("lilly_pilly_sapling",
+            LillyPillySapling::new);
+
+    //Live Oak
+    public static final RegistryObject<Block> LIVE_OAK_LEAVES = registerBlock("live_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> LIVE_OAK_SAPLING = registerBlock("live_oak_sapling",
+            LiveOakSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_LIVE_OAK_SAPLING = BLOCKS.register("potted_live_oak_sapling",
+            () -> new FlowerPotBlock(Evergreen.LIVE_OAK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+    public static final RegistryObject<Block> MOSSED_LIVE_OAK_SAPLING = registerBlock("mossed_live_oak_sapling",
+            MossedLiveOakSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_MOSSED_LIVE_OAK_SAPLING = BLOCKS.register("potted_mossed_live_oak_sapling",
+            () -> new FlowerPotBlock(Evergreen.MOSSED_LIVE_OAK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    /// M
+    //Machillus
+    public static final RegistryObject<Block> MACHILLUS_LEAVES = registerBlock("machillus_leaves",
+            () -> new MachillusLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Evergreen.MACHILLUS_FLOWERING_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
+    public static final RegistryObject<Block> MACHILLUS_FLOWERING_LEAVES = registerBlock("machillus_flowering_leaves",
+            () -> new MachillusFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Evergreen.MACHILLUS_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
+    public static final RegistryObject<Block> MACHILLUS_SAPLING = registerBlock("machillus_sapling",
+            MachillusSapling::new);
 
 
 
