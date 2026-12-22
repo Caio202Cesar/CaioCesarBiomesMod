@@ -507,10 +507,9 @@
   "block.caiocesarbiomes.tahiti_lime_fruiting_leaves": "Tahiti Lime Fruiting Leaves",
   "block.caiocesarbiomes.tahiti_lime_sapling": "Tahiti Lime Sapling",
 
-  "block.caiocesarbiomes.lilly_pilly_leaves": "Lilly Pilly Leaves",
-  "block.caiocesarbiomes.lilly_pilly_flowering_leaves": "Lilly Pilly Flowering Leaves",
-  "block.caiocesarbiomes.lilly_pilly_fruiting_leaves": "Lilly Pilly Fruiting Leaves",
-  "block.caiocesarbiomes.lilly_pilly_sapling": "Lilly Pilly Sapling",
+  "block.caiocesarbiomes.common_lilly_pilly_leaves": "Common Lilly Pilly Leaves",
+  "block.caiocesarbiomes.common_lilly_pilly_fruiting_leaves": "Common Lilly Pilly Fruiting Leaves",
+  "block.caiocesarbiomes.common_lilly_pilly_sapling": "Common Lilly Pilly Sapling",
 
   "block.caiocesarbiomes.common_myrtle_leaves": "Common Myrtle Leaves",
   "block.caiocesarbiomes.common_myrtle_flowering_leaves": "Common Myrtle Flowering Leaves",
@@ -720,10 +719,11 @@
   "block.caiocesarbiomes.hazelnut_spring_bloom": "Hazelnut Bloom",
   "block.caiocesarbiomes.hazelnut_sapling": "Hazelnut Sapling",
 
-  "block.caiocesarbiomes.juniper_leaves": "Juniper Leaves",
   "block.caiocesarbiomes.juniper_log": "Juniper Log",
-  "block.caiocesarbiomes.juniper_sapling": "Juniper Sapling",
   "block.caiocesarbiomes.juniper_planks": "Juniper Planks",
+
+  "block.caiocesarbiomes.common_juniper_leaves": "Common Juniper Leaves",
+  "block.caiocesarbiomes.common_juniper_sapling": "Common Juniper Sapling",
 
   "block.caiocesarbiomes.larch_log": "Larch Log",
   "block.caiocesarbiomes.larch_sapling": "Larch Sapling",

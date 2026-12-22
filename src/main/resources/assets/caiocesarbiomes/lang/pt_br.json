@@ -486,10 +486,9 @@
   "block.caiocesarbiomes.tahiti_lime_fruiting_leaves": "Folhas de lima-tahiti com frutos",
   "block.caiocesarbiomes.tahiti_lime_sapling": "Muda de lima-tahiti",
 
-  "block.caiocesarbiomes.lilly_pilly_leaves": "Folhas de lilly-pilly",
-  "block.caiocesarbiomes.lilly_pilly_flowering_leaves": "Folhas de lilly-pilly em flor",
-  "block.caiocesarbiomes.lilly_pilly_fruiting_leaves": "Folhas de lilly-pilly com frutos",
-  "block.caiocesarbiomes.lilly_pilly_sapling": "Muda de lilly-pilly",
+  "block.caiocesarbiomes.common_lilly_pilly_leaves": "Folhas de lilly-pilly",
+  "block.caiocesarbiomes.common_lilly_pilly_fruiting_leaves": "Folhas de lilly-pilly com frutos",
+  "block.caiocesarbiomes.common_lilly_pilly_sapling": "Muda de lilly-pilly",
 
   "block.caiocesarbiomes.tamarind_log": "Tronco de tamarineiro",
   "block.caiocesarbiomes.stripped_tamarind_log": "Tronco de tamarineiro descascado",
@@ -685,9 +684,13 @@
   "block.caiocesarbiomes.hazelnut_sapling": "Muda de aveleira",
   "block.caiocesarbiomes.red_maple_leaves": "Folhas de bordo vermelho",
   "block.caiocesarbiomes.red_maple_sapling": "Muda de bordo vermelho",
-  "block.caiocesarbiomes.juniper_leaves": "Folhas de junípero",
+
   "block.caiocesarbiomes.juniper_log": "Tronco de junípero",
-  "block.caiocesarbiomes.juniper_sapling": "Muda de junípero",
+  "block.caiocesarbiomes.juniper_planks": "Tábuas de junípero",
+
+  "block.caiocesarbiomes.common_juniper_leaves": "Folhas de zimbro-comum",
+  "block.caiocesarbiomes.common_juniper_sapling": "Muda de zimbro-comum",
+
   "block.caiocesarbiomes.larch_leaves": "Folhas de lariço",
   "block.caiocesarbiomes.larch_log": "Tronco de lariço",
   "block.caiocesarbiomes.larch_sapling": "Muda de lariço",
@@ -765,7 +768,6 @@
   "block.caiocesarbiomes.larch_planks": "Tábuas de lariço",
   "block.caiocesarbiomes.mango_planks": "Tábuas de mangueira",
   "block.caiocesarbiomes.marula_planks": "Tábuas de marula",
-  "block.caiocesarbiomes.juniper_planks": "Tábuas de junípero",
   "block.caiocesarbiomes.walnut_planks": "Tábuas de nogueira",
   "block.caiocesarbiomes.pecan_planks": "Tábuas de nogueira-pecã",
   "block.caiocesarbiomes.bald_cypress_planks": "Tábuas de cipreste-caduca",

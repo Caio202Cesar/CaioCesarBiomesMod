@@ -1,0 +1,8 @@
+{
+  "variants":{
+    "":[
+      {"model": "caiocesarbiomes:block/common_lilly_pilly_leaves"},
+      {"model": "caiocesarbiomes:block/cherry_plum_big_flowering_leaves"}
+    ]
+  }
+}
