@@ -8,6 +8,8 @@ import com.caiocesarmods.caiocesarbiomes.block.custom.crops.CalabashCropBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.crops.FennelCropBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.crops.RedCurrantCropBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.*;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.FicusRootsPlantBlock;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SocotraCucumberLeavesVineBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.plants.*;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.eventbus.api.SubscribeEvent;

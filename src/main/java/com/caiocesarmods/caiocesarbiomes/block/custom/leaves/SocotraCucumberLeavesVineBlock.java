@@ -1,7 +1,5 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.Vines;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;

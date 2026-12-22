@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Evergreen;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtHandler;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
@@ -65,7 +66,7 @@ public class UrostigmaLeaves extends LeavesBlock {
 
             // Check if the space below is air
             if (belowState.isAir()) {
-                world.setBlockState(belowPos, TreeBlocks.FICUS_ROOTS_PLANT.get().getDefaultState(), 2);
+                world.setBlockState(belowPos, Evergreen.FICUS_ROOTS_PLANT.get().getDefaultState(), 2);
             }
         }
     }

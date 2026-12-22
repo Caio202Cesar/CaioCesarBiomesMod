@@ -1,7 +1,5 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.Vines;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Evergreen;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
@@ -19,7 +17,6 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
-import javax.annotation.Nullable;
 import java.util.Random;
 
 public class FicusRootsPlantBlock extends Block implements IGrowable {
@@ -54,7 +51,7 @@ public class FicusRootsPlantBlock extends Block implements IGrowable {
 
             // Check if the space below is air
             if (belowState.isAir()) {
-                world.setBlockState(belowPos, TreeBlocks.FICUS_ROOTS_PLANT.get().getDefaultState(), 2);
+                world.setBlockState(belowPos, Evergreen.FICUS_ROOTS_PLANT.get().getDefaultState(), 2);
             }
         }
     }
@@ -79,7 +76,7 @@ public class FicusRootsPlantBlock extends Block implements IGrowable {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == ModPlants.FICUS_ROOTS_PLANT.get()
+        return above.getBlock() == Evergreen.FICUS_ROOTS_PLANT.get()
                 || above.getBlock() == Evergreen.WEEPING_FIG_LEAVES.get()
                 || above.getBlock() == Evergreen.INDIAN_LAUREL_LEAVES.get()
                 || above.getBlock() == Evergreen.RUBBER_TREE_LEAVES.get();
@@ -99,7 +96,7 @@ public class FicusRootsPlantBlock extends Block implements IGrowable {
     public void grow(ServerWorld worldIn, Random rand, BlockPos pos, BlockState state) {
         BlockPos down = pos.down();
         if (worldIn.isAirBlock(down)) {
-            worldIn.setBlockState(down, TreeBlocks.FICUS_ROOTS_PLANT.get().getDefaultState(), 2);
+            worldIn.setBlockState(down, Evergreen.FICUS_ROOTS_PLANT.get().getDefaultState(), 2);
         }
     }
 
@@ -113,6 +110,6 @@ public class FicusRootsPlantBlock extends Block implements IGrowable {
 
     @OnlyIn(Dist.CLIENT)
     public static void registerRenderLayer() {
-        RenderTypeLookup.setRenderLayer(TreeBlocks.FICUS_ROOTS_PLANT.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.FICUS_ROOTS_PLANT.get(), RenderType.getCutout());
     }
 }
