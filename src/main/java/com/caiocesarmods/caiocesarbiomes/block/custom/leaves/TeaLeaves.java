@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.block.SoundType;
@@ -13,15 +14,28 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.BlockRayTraceResult;
 import net.minecraft.world.IBlockReader;
 import net.minecraft.world.World;
+import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 import net.minecraftforge.common.ToolType;
 
 import java.util.Random;
+import java.util.function.Supplier;
 
 public class TeaLeaves extends LeavesBlock implements IForgeShearable {
-    public TeaLeaves() {
-        super(Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE));
+    private final Supplier<Block> scorchedStage;
+
+    public TeaLeaves(Properties properties, Supplier<Block> scorchedStage) {
+        super(properties);
+        this.scorchedStage = scorchedStage;
+    }
+
+    public boolean ticksRandomly(BlockState state) {
+        return true;
+    }
+
+    @Override
+    public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
+
     }
 
     @Override
@@ -39,6 +53,7 @@ public class TeaLeaves extends LeavesBlock implements IForgeShearable {
                 worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
             }
         }
+
         return ActionResultType.SUCCESS;
     }
 

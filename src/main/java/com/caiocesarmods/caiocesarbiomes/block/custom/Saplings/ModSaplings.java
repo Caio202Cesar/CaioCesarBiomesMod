@@ -412,8 +412,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.SWEET_CHESTNUT_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_SWEET_CHESTNUT_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(Deciduous.SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_SYCAMORE_FIG_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(OrchardTrees.TAHITI_LIME_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_TAHITI_LIME_SAPLING.get(), RenderType.getCutout());

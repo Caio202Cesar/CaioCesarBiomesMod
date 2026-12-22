@@ -2889,7 +2889,7 @@ public class TreeFeatures {
 
         protected static final BlockState TEA_LOG = ModWood.TEA_LOG.get().getDefaultState();
         protected static final BlockState CAMELLIA_LEAVES = FloweringTrees.CAMELLIA_LEAVES.get().getDefaultState();
-        protected static final BlockState TEA_LEAVES = FloweringTrees.TEA_LEAVES.get().getDefaultState();
+        protected static final BlockState TEA_LEAVES = Evergreen.TEA_LEAVES.get().getDefaultState();
         protected static final BlockState SCHIMA_LEAVES = FloweringTrees.SCHIMA_LEAVES.get().getDefaultState();
 
         protected static final BlockState CITRUS_LOG = ModWood.CITRUS_LOG.get().getDefaultState();

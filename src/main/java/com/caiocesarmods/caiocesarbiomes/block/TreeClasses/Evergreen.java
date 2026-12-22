@@ -379,6 +379,17 @@ public class Evergreen {
     public static final RegistryObject<Block> SWAMPBAY_SAPLING = registerBlock("swampbay_sapling",
             SwampbaySapling::new);
 
+    /// T
+    //Tea
+    public static final RegistryObject<Block> TEA_LEAVES = registerBlock("tea_leaves",
+            TeaLeaves::new);
+    public static final RegistryObject<Block> TEA_SAPLING = registerBlock("tea_sapling",
+            TeaSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_TEA_SAPLING = BLOCKS.register("potted_tea_sapling",
+            () -> new FlowerPotBlock(Evergreen.TEA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);
