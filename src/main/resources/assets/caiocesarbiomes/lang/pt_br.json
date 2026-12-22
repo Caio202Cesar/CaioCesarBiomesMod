@@ -486,9 +486,9 @@
   "block.caiocesarbiomes.tahiti_lime_fruiting_leaves": "Folhas de lima-tahiti com frutos",
   "block.caiocesarbiomes.tahiti_lime_sapling": "Muda de lima-tahiti",
 
-  "block.caiocesarbiomes.common_lilly_pilly_leaves": "Folhas de lilly-pilly",
-  "block.caiocesarbiomes.common_lilly_pilly_fruiting_leaves": "Folhas de lilly-pilly com frutos",
-  "block.caiocesarbiomes.common_lilly_pilly_sapling": "Muda de lilly-pilly",
+  "block.caiocesarbiomes.common_lilly_pilly_leaves": "Folhas de jambinho-smith",
+  "block.caiocesarbiomes.common_lilly_pilly_fruiting_leaves": "Folhas de jambinho-smith com frutos",
+  "block.caiocesarbiomes.common_lilly_pilly_sapling": "Muda de jambinho-smith",
 
   "block.caiocesarbiomes.tamarind_log": "Tronco de tamarineiro",
   "block.caiocesarbiomes.stripped_tamarind_log": "Tronco de tamarineiro descascado",
@@ -1391,7 +1391,7 @@
   "item.caiocesarbiomes.lychee": "Lychee",
   "item.caiocesarbiomes.privet_berries": "Privet Berries",
   "item.caiocesarbiomes.cinnamon": "Cinnamon",
-  "item.caiocesarbiomes.lilly_pillies": "Lilly Pillies",
+  "item.caiocesarbiomes.lilly_pillies": "Jambinho-smith",
   "item.caiocesarbiomes.california_laurel_fruit": "California Laurel Fruit",
   "item.caiocesarbiomes.california_laurel_nut": "California Laurel Nut",
   "item.caiocesarbiomes.california_laurel_roasted_nut": "California Laurel Roasted Nut"

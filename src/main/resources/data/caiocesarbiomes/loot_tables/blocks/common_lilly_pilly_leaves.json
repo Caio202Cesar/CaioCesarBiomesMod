@@ -35,7 +35,7 @@
                   ]
                 }
               ],
-              "name": "caiocesarbiomes:lilly_pilly_leaves"
+              "name": "caiocesarbiomes:common_lilly_pilly_leaves"
             },
             {
               "type": "minecraft:item",
@@ -54,7 +54,7 @@
                   ]
                 }
               ],
-              "name": "caiocesarbiomes:lilly_pilly_sapling"
+              "name": "caiocesarbiomes:common_lilly_pilly_sapling"
             }
           ]
         }
