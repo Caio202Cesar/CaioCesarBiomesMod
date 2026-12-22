@@ -2862,7 +2862,7 @@ public class TreeFeatures {
         protected static final BlockState ELDERBERRY_LEAVES = FloweringTrees.ELDERBERRY_LEAVES.get().getDefaultState();
 
         protected static final BlockState STRAWBERRY_TREE_LOG = ModWood.STRAWBERRY_TREE_LOG.get().getDefaultState();
-        protected static final BlockState STRAWBERRY_TREE_LEAVES = Evergreen.STRAWBERRY_TREE_LEAVES.get().getDefaultState();
+        protected static final BlockState STRAWBERRY_TREE_LEAVES = OrchardTrees.STRAWBERRY_TREE_LEAVES.get().getDefaultState();
 
         protected static final BlockState ITALIAN_CYPRESS_LOG = ModWood.ITALIAN_CYPRESS_LOG.get().getDefaultState();
         protected static final BlockState ITALIAN_CYPRESS_LEAVES = Conifers.ITALIAN_CYPRESS_LEAVES.get().getDefaultState();

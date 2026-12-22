@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.FicusRootsPlantBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
@@ -159,6 +160,16 @@ public class Evergreen {
                     doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.VINE)));
 
     /// H
+    //Henry's Stone Oak
+    /*public static final RegistryObject<Block> HENRY_STONE_OAK_LEAVES = registerBlock("henry_stone_oak_leaves",
+            () -> new HenryStoneOakLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.HENRY_STONE_OAK_FLOWERING_LEAVES));
+    public static final RegistryObject<Block> HENRY_STONE_OAK_FLOWERING_LEAVES = registerBlock("henry_stone_oak_flowering_leaves",
+            () -> new HenryStoneOakFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.HENRY_STONE_OAK_LEAVES));
+    public static final RegistryObject<Block> HENRY_STONE_OAK_SAPLING = registerBlock("henry_stone_oak_sapling",
+            HenryStoneOakSapling::new);*/
+
     //Holly
     public static final RegistryObject<Block> HOLLY_LEAVES = registerBlock("holly_leaves",
             ModLeaves::new);
@@ -340,9 +351,21 @@ public class Evergreen {
     public static final RegistryObject<Block> SAND_LAUREL_OAK_SAPLING = registerBlock("sand_laurel_oak_sapling",
             SandLaurelOakSapling::new);
 
+    //Southern Wax Myrtle
+    public static final RegistryObject<Block> SOUTHERN_WAX_MYRTLE_LEAVES = registerBlock("southern_wax_myrtle_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> SOUTHERN_WAX_MYRTLE_SAPLING = registerBlock("southern_wax_myrtle_sapling",
+            SouthernWaxMyrtleSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_SOUTHERN_WAX_MYRTLE_SAPLING = BLOCKS.register("potted_southern_wax_myrtle_sapling",
+            () -> new FlowerPotBlock(Evergreen.SOUTHERN_WAX_MYRTLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
 
-
-
+    //Stone Oak
+    public static final RegistryObject<Block> STONE_OAK_LEAVES = registerBlock("stone_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> STONE_OAK_SAPLING = registerBlock("stone_oak_sapling",
+            StoneOakSapling::new); //Hardy from zone 7 to 10
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
