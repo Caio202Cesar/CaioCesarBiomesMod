@@ -79,7 +79,6 @@ public class CaioCesarBiomesMod
 
         ModItems.register(eventBus);
         ModPlants.register(eventBus);
-        TreeBlocks.register(eventBus);
         Conifers.register(eventBus);
         Deciduous.register(eventBus);
         Evergreen.register(eventBus);
