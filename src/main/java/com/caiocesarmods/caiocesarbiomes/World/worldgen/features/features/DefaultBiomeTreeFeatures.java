@@ -259,7 +259,7 @@ public class DefaultBiomeTreeFeatures {
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(10, 0.5F, 6))));
 
     public static final ConfiguredFeature<?, ?> BADLANDS_RIPARIAN_VEGETATION = register("badlands_lowlands_vegetation",
-            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(JUNIPER_TREE.withChance(0.3F),
+            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(//JUNIPER_TREE.withChance(0.3F),
                             MESQUITE_TREE.withChance(0.2F), MESQUITE_FANCY_TREE.withChance(0.2F), PINYON_TREE.withChance(0.3F),
                             FREMONT_POPLAR_TREE.withChance(0.34F)), ANCIENT_FREMONT_POPLAR_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(35, 0.1F, 5))));

@@ -5,7 +5,6 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TrunkPlacers.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.*;
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.*;
 import com.google.common.collect.ImmutableList;
 import net.minecraft.block.BlockState;

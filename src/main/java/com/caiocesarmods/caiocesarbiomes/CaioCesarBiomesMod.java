@@ -85,6 +85,7 @@ public class CaioCesarBiomesMod
         FloweringTrees.register(eventBus);
         OrchardTrees.register(eventBus);
         ModWood.register(eventBus);
+        DyedWood.register(eventBus);
         MiscBlocks.register(eventBus);
         ModTreeDecorators.register(eventBus);
 
