@@ -150,10 +150,6 @@ public class Evergreen {
     public static final RegistryObject<Block> POTTED_EUCALYPTUS_SAPLING = BLOCKS.register("potted_eucalyptus_sapling",
             () -> new FlowerPotBlock(Evergreen.EUCALYPTUS_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
-    public static final RegistryObject<Block> RUSTY_GUM_LEAVES = registerBlock("rusty_gum_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> RUSTY_GUM_SAPLING = registerBlock("rusty_gum_sapling",
-            RustyGumSapling::new);
 
     /// H
     //Holly
@@ -298,6 +294,44 @@ public class Evergreen {
     public static final RegistryObject<Block> REDBAY_SAPLING = registerBlock("redbay_sapling",
             RedbaySapling::new);
 
+    // Ring Cupped Oak
+    public static final RegistryObject<Block> RING_CUPPED_OAK_LEAVES = registerBlock("ring_cupped_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> RING_CUPPED_OAK_SAPLING = registerBlock("ring_cupped_oak_sapling",
+            RingCuppedOakSapling::new); //Hardy from zone 7 to 9
+
+    //Rubber tree
+    public static final RegistryObject<Block> RUBBER_TREE_LEAVES = registerBlock("rubber_tree_leaves",
+            UrostigmaLeaves::new);
+    public static final RegistryObject<Block> RUBBER_TREE_SAPLING = registerBlock("rubber_tree_sapling",
+            RubberTreeSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_RUBBER_TREE_SAPLING = BLOCKS.register("potted_rubber_tree_sapling",
+            () -> new FlowerPotBlock(Evergreen.RUBBER_TREE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    //Rusty Gum
+    public static final RegistryObject<Block> RUSTY_GUM_LEAVES = registerBlock("rusty_gum_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> RUSTY_GUM_SAPLING = registerBlock("rusty_gum_sapling",
+            RustyGumSapling::new);
+
+    /// S
+    //Sabal
+    public static final RegistryObject<Block> SABAL_LEAVES = registerBlock("sabal_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> SABAL_SAPLING = registerBlock("sabal_sapling",
+            SabalSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_SABAL_SAPLING = BLOCKS.register("potted_sabal_sapling",
+            () -> new FlowerPotBlock(Evergreen.SABAL_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    //Sand Laurel Oak
+    public static final RegistryObject<Block> SAND_LAUREL_OAK_LEAVES = registerBlock("sand_laurel_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> SAND_LAUREL_OAK_SAPLING = registerBlock("sand_laurel_oak_sapling",
+            SandLaurelOakSapling::new);
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
