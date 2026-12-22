@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "caiocesarbiomes:block/common_juniper_sapling",
+    "particle": "caiocesarbiomes:block/common_juniper_sapling"
+  }
+}

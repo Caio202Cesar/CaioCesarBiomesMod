@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "caiocesarbiomes:block/common_juniper_leaves",
+    "particle": "caiocesarbiomes:block/common_juniper_leaves"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "caiocesarbiomes:block/common_lilly_pilly_fruiting_leaves3",
+    "particle": "caiocesarbiomes:block/common_lilly_pilly_fruiting_leaves3"
+  }
+}

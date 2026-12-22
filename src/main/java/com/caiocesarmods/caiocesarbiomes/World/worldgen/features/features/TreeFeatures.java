@@ -2430,6 +2430,24 @@ public class TreeFeatures {
                     new GiantTrunkPlacer(8, 3, 2),
                     new TwoLayerFeature(2, 0, 2)).setIgnoreVines().build())));
 
+    /*
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> MAGENTA_CHERRY_TREE = register("magenta_cherry_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.MYRTACEAE_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.MAGENTA_CHERR_LEAVES),
+                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
+                    new StraightTrunkPlacer(4, 2, 0),
+                    new TwoLayerFeature(1, 0, 1)))
+                    .setDecorators(ImmutableList.of(Features.Placements.BEES_005_PLACEMENT))
+                    .setIgnoreVines().build()));
+     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> MAGENTA_CHERRY_FANCY_TREE = register("magenta_cherry_fancy_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.MYRTACEAE_LOG),
+                    new SimpleBlockStateProvider(States.MAGENTA_CHERR_LEAVES),
+                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
+                    new FancyTrunkPlacer(4, 17, 0), new TwoLayerFeature(0, 0, 0,
+                    OptionalInt.of(4)))).setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
+                    */
+
+
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> RUSTY_GUM_TREE = register("rusty_gum_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.RUSTY_GUM_LOG),
                     new SimpleBlockStateProvider(States.RUSTY_GUM_LEAVES),

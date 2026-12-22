@@ -1,0 +1,8 @@
+{
+  "variants":{
+    "":[
+      {"model": "caiocesarbiomes:block/common_juniper_leaves"},
+      {"model": "caiocesarbiomes:block/common_juniper_fruiting_leaves"}
+    ]
+  }
+}

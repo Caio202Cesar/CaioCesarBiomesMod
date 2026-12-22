@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "caiocesarbiomes:block/common_lilly_pilly_sapling",
+    "particle": "caiocesarbiomes:block/common_lilly_pilly_sapling"
+  }
+}
