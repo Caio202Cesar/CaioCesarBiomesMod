@@ -382,13 +382,29 @@ public class Evergreen {
     /// T
     //Tea
     public static final RegistryObject<Block> TEA_LEAVES = registerBlock("tea_leaves",
-            TeaLeaves::new);
+            () -> new TeaLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> TEA_SAPLING = registerBlock("tea_sapling",
             TeaSapling::new);
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_TEA_SAPLING = BLOCKS.register("potted_tea_sapling",
             () -> new FlowerPotBlock(Evergreen.TEA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
+
+    /// W
+    //Wax Leaf Privet
+    public static final RegistryObject<Block> WAX_LEAF_PRIVET_LEAVES = registerBlock("wax_leaf_privet_leaves",
+            () -> new PrivetLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.WAX_LEAF_PRIVET_FLOWERING_LEAVES));
+    public static final RegistryObject<Block> WAX_LEAF_PRIVET_FLOWERING_LEAVES = registerBlock("wax_leaf_privet_flowering_leaves",
+            () -> new PrivetFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.WAX_LEAF_PRIVET_FRUITING_LEAVES));
+    public static final RegistryObject<Block> WAX_LEAF_PRIVET_FRUITING_LEAVES = registerBlock("wax_leaf_privet_fruiting_leaves",
+            () -> new PrivetFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Evergreen.WAX_LEAF_PRIVET_LEAVES));
+    public static final RegistryObject<Block> WAX_LEAF_PRIVET_SAPLING = registerBlock("wax_leaf_privet_sapling",
+            WaxLeafPrivetSapling::new);
+
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

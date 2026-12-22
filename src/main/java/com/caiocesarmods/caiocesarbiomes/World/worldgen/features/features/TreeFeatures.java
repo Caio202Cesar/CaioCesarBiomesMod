@@ -2605,7 +2605,7 @@ public class TreeFeatures {
         protected static final BlockState LYCHEE_LEAVES = OrchardTrees.LYCHEE_LEAVES.get().getDefaultState();
 
         protected static final BlockState PRIVET_LOG = ModWood.PRIVET_LOG.get().getDefaultState();
-        protected static final BlockState WAX_LEAF_PRIVET_LEAVES = FloweringTrees.WAX_LEAF_PRIVET_LEAVES.get().getDefaultState();
+        protected static final BlockState WAX_LEAF_PRIVET_LEAVES = Evergreen.WAX_LEAF_PRIVET_LEAVES.get().getDefaultState();
         protected static final BlockState MOCK_PRIVET_LEAVES = Evergreen.MOCK_PRIVET_LEAVES.get().getDefaultState();
 
         protected static final BlockState CINNAMON_LOG = ModWood.CINNAMON_LOG.get().getDefaultState();
@@ -2713,7 +2713,7 @@ public class TreeFeatures {
         protected static final BlockState DURIAN_LEAVES = OrchardTrees.DURIAN_LEAVES.get().getDefaultState();
 
         protected static final BlockState SORBUS_LOG = ModWood.SORBUS_LOG.get().getDefaultState();
-        protected static final BlockState ROWAN_SPRING = FloweringTrees.ROWAN_FLOWERING_LEAVES.get().getDefaultState();
+        protected static final BlockState ROWAN_SPRING = Deciduous.ROWAN_FLOWERING_LEAVES.get().getDefaultState();
         protected static final BlockState HAWTHORN_SPRING = FloweringTrees.HAWTHORN_FLOWERING_LEAVES.get().getDefaultState();
         protected static final BlockState PINK_CRABAPPLE_SPRING = FloweringTrees.PINK_CRABAPPLE_BLOSSOM.get().getDefaultState();
         protected static final BlockState WHITE_CRABAPPLE_SPRING = FloweringTrees.WHITE_CRABAPPLE_BLOSSOM.get().getDefaultState();
@@ -2817,7 +2817,7 @@ public class TreeFeatures {
         protected static final BlockState FIG_LOG = ModWood.FIG_LOG.get().getDefaultState();
         protected static final BlockState FIG_LEAVES = OrchardTrees.FIG_LEAVES.get().getDefaultState();
         protected static final BlockState WHITE_FIG_LEAVES = OrchardTrees.WHITE_FIG_LEAVES.get().getDefaultState();
-        protected static final BlockState SYCAMORE_FIG_LEAVES = Deciduous.SYCAMORE_FIG_LEAVES.get().getDefaultState();
+        protected static final BlockState SYCAMORE_FIG_LEAVES = OrchardTrees.SYCAMORE_FIG_LEAVES.get().getDefaultState();
         protected static final BlockState WEEPING_FIG_LEAVES = Evergreen.WEEPING_FIG_LEAVES.get().getDefaultState();
         protected static final BlockState INDIAN_LAUREL_LEAVES = Evergreen.INDIAN_LAUREL_LEAVES.get().getDefaultState();
         protected static final BlockState RUBBER_TREE_LEAVES = Evergreen.RUBBER_TREE_LEAVES.get().getDefaultState();

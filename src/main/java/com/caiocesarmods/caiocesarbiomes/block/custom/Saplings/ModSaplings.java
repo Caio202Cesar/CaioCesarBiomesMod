@@ -435,7 +435,7 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(OrchardTrees.WALNUT_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(OrchardTrees.POTTED_WALNUT_SAPLING.get(), RenderType.getCutout());
 
-        RenderTypeLookup.setRenderLayer(FloweringTrees.WAX_LEAF_PRIVET_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Evergreen.WAX_LEAF_PRIVET_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(Evergreen.WAX_PALM_SAPLING.get(), RenderType.getCutout());
 
