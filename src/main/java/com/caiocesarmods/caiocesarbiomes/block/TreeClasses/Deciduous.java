@@ -261,6 +261,12 @@ public class Deciduous {
     public static final RegistryObject<Block> LENGA_YELLOW_SAPLING = registerBlock("lenga_yellow_sapling",
             LengaYellowSapling::new);
 
+    //Liquidambar
+    public static final RegistryObject<Block> LIQUIDAMBAR_LEAVES = registerBlock("liquidambar_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> LIQUIDAMBAR_SAPLING = registerBlock("liquidambar_sapling",
+            ChampakSapling::new);
+
     /// M
     //Mesquite
     public static final RegistryObject<Block> MESQUITE_LEAVES = registerBlock("mesquite_leaves",

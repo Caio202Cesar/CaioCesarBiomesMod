@@ -30,11 +30,7 @@ public class TreeBlocks {
 
 
 
-    //Swampbay
-    public static final RegistryObject<Block> SWAMPBAY_LEAVES = registerBlock("swampbay_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> SWAMPBAY_SAPLING = registerBlock("swampbay_sapling",
-            SwampbaySapling::new);
+
 
 
 
@@ -174,15 +170,7 @@ public class TreeBlocks {
 
 
     ///Fir
-    //Sub-alpine fir
-    public static final RegistryObject<Block> SUBALPINE_FIR_LEAVES = registerBlock("subalpine_fir_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> SUBALPINE_FIR_SAPLING = registerBlock("subalpine_fir_sapling",
-            SubalpineFirSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_SUBALPINE_FIR_SAPLING = BLOCKS.register("potted_subalpine_fir_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.SUBALPINE_FIR_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
     //White Fir
     public static final RegistryObject<Block> WHITE_FIR_LEAVES = registerBlock("white_fir_leaves",
             ModLeaves::new);
@@ -329,25 +317,7 @@ public class TreeBlocks {
 
 
 
-    ///Sweet Chestnut
-    public static final RegistryObject<Block> SWEET_CHESTNUT_LEAVES = registerBlock("sweet_chestnut_leaves",
-            () -> new SweetChestnutLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> SWEET_CHESTNUT_FRUITING_LEAVES = registerBlock("sweet_chestnut_fruiting_leaves",
-            () -> new SweetChestnutFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SWEET_CHESTNUT_FALL_LEAVES));
-    public static final RegistryObject<Block> SWEET_CHESTNUT_FALL_LEAVES = registerBlock("sweet_chestnut_fall_leaves",
-            () -> new SweetChestnutFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SWEET_CHESTNUT_BRANCHES));
-    public static final RegistryObject<Block> SWEET_CHESTNUT_BRANCHES = registerBlock("sweet_chestnut_branches",
-            () -> new SweetChestnutWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SWEET_CHESTNUT_LEAVES));
-    public static final RegistryObject<Block> SWEET_CHESTNUT_SAPLING = registerBlock("sweet_chestnut_sapling",
-            SweetChestnutSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_SWEET_CHESTNUT_SAPLING = BLOCKS.register("potted_sweet_chestnut_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.SWEET_CHESTNUT_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
     ///Tamarind
@@ -525,48 +495,11 @@ public class TreeBlocks {
 
 
 
-    public static final RegistryObject<Block> BAMBOOLEAF_OAK_LEAVES = registerBlock("bambooleaf_oak_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> BAMBOOLEAF_OAK_SAPLING = registerBlock("bambooleaf_oak_sapling",
-            RingCuppedOakSapling::new);
 
 
 
 
 
-
-
-
-    //Cool-mediterranean Coastal Grove
-
-
-    public static final RegistryObject<Block> SANTA_BARBARA_CEANOTHUS_LEAVES = registerBlock("santa_barbara_ceanothus_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> SANTA_BARBARA_CEANOTHUS_SAPLING = registerBlock("santa_barbara_ceanothus_sapling",
-            CoastLiveOakSapling::new);
-
-    //Hot temperate forest
-    public static final RegistryObject<Block> LIQUIDAMBAR_LEAVES = registerBlock("liquidambar_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> LIQUIDAMBAR_SAPLING = registerBlock("liquidambar_sapling",
-            ChampakSapling::new);
-
-
-
-
-
-
-
-
-    public static final RegistryObject<Block> SUGAR_APPLE_LEAVES = registerBlock("sugar_apple_leaves",
-            () -> new TeakLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> SUGAR_APPLE_FRUITING_LEAVES = registerBlock("sugar_apple_fruiting_leaves",
-            () -> new TeakFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SUGAR_APPLE_LEAVES));
-    public static final RegistryObject<Block> SUGAR_APPLE_WILT_FRUITING_LEAVES = registerBlock("sugar_apple_wilt_fruiting_leaves",
-            () -> new TeakFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SUGAR_APPLE_LEAVES));
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

@@ -33,6 +33,12 @@ public class Evergreen {
             = DeferredRegister.create(ForgeRegistries.BLOCKS, CaioCesarBiomesMod.MOD_ID);
 
     /// B
+    //Bambooleaf Oak
+    public static final RegistryObject<Block> BAMBOOLEAF_OAK_LEAVES = registerBlock("bambooleaf_oak_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> BAMBOOLEAF_OAK_SAPLING = registerBlock("bambooleaf_oak_sapling",
+            RingCuppedOakSapling::new);
+
     //Bismarck Palm
     public static final RegistryObject<Block> BISMARCK_PALM_LEAVES = registerBlock("bismarck_palm_leaves",
             ModLeaves::new);
@@ -366,6 +372,12 @@ public class Evergreen {
             ModLeaves::new);
     public static final RegistryObject<Block> STONE_OAK_SAPLING = registerBlock("stone_oak_sapling",
             StoneOakSapling::new); //Hardy from zone 7 to 10
+
+    //Swampbay
+    public static final RegistryObject<Block> SWAMPBAY_LEAVES = registerBlock("swampbay_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> SWAMPBAY_SAPLING = registerBlock("swampbay_sapling",
+            SwampbaySapling::new);
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

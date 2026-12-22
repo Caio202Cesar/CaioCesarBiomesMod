@@ -615,6 +615,12 @@ public class FloweringTrees {
                     .zeroHardnessAndResistance().notSolid()));
 
     /// S
+    //Santa Barbara Ceanothus
+    public static final RegistryObject<Block> SANTA_BARBARA_CEANOTHUS_LEAVES = registerBlock("santa_barbara_ceanothus_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> SANTA_BARBARA_CEANOTHUS_SAPLING = registerBlock("santa_barbara_ceanothus_sapling",
+            CoastLiveOakSapling::new);
+
     //Sausage Tree
     public static final RegistryObject<Block> SAUSAGE_TREE_LEAVES = registerBlock("sausage_tree_leaves",
             () -> new SausageTreeLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
