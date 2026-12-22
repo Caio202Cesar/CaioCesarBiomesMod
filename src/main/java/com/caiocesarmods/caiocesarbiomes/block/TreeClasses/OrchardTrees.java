@@ -839,6 +839,17 @@ public class OrchardTrees {
             () -> new FlowerPotBlock(OrchardTrees.WALNUT_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// Y
+    //Yum Berry (bayberry from subtropical laurel and oak forests)
+    public static final RegistryObject<Block> YUM_BERRY_LEAVES = registerBlock("yum_berry_leaves",
+            () -> new MulberryLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+    public static final RegistryObject<Block> YUM_BERRY_FRUITING_LEAVES = registerBlock("yum_berry_fruiting_leaves",
+            () -> new MulberryFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+    public static final RegistryObject<Block> YUM_BERRY_SAPLING = registerBlock("yum_berry_sapling",
+            SouthernWaxMyrtleSapling::new);
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);

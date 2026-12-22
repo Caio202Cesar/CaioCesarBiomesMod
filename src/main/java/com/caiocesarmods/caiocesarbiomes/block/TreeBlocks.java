@@ -35,84 +35,11 @@ public class TreeBlocks {
 
 
 
-
-    //Royal Palm
-    public static final RegistryObject<Block> ROYAL_PALM_LEAVES = registerBlock("royal_palm_leaves",
-            ModLeaves::new);
-    //public static final RegistryObject<Block> ROYAL_PALM_SAPLING = registerBlock("royal_palm_sapling", RoyalPalmSapling::new);
-    //Wax Palm
-    public static final RegistryObject<Block> WAX_PALM_LEAVES = registerBlock("wax_palm_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> WAX_PALM_SAPLING = registerBlock("wax_palm_sapling",
-            WaxPalmSapling::new);
-
-
-
-
-
-
-
-
-    //Weeping Fig
-    public static final RegistryObject<Block> WEEPING_FIG_LEAVES = registerBlock("weeping_fig_leaves",
-            UrostigmaLeaves::new);
-    public static final RegistryObject<Block> WEEPING_FIG_SAPLING = registerBlock("weeping_fig_sapling",
-            WeepingFigSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_WEEPING_FIG_SAPLING = BLOCKS.register("potted_weeping_fig_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.WEEPING_FIG_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
-
-
-
-    ///Fir
-
-    //White Fir
-    public static final RegistryObject<Block> WHITE_FIR_LEAVES = registerBlock("white_fir_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> WHITE_FIR_SAPLING = registerBlock("white_fir_sapling",
-            WhiteFirSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_WHITE_FIR_SAPLING = BLOCKS.register("potted_white_fir_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.WHITE_FIR_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
-
-
-    /*
-    public static final RegistryObject<Block> SCRUB_OAK_LEAVES = registerBlock("scrub_oak_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> SCRUB_OAK_SAPLING = registerBlock("scrub_oak_sapling",
-            ScrubOakSapling::new);*/
-
-
-
     ///Bayberry
 
-    //Yum Berry (subtropical laurel and oak forests)
-    public static final RegistryObject<Block> YUM_BERRY_LEAVES = registerBlock("yum_berry_leaves",
-            () -> new MulberryLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> YUM_BERRY_FRUITING_LEAVES = registerBlock("yum_berry_fruiting_leaves",
-            () -> new MulberryFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> YUM_BERRY_SAPLING = registerBlock("yum_berry_sapling",
-            SouthernWaxMyrtleSapling::new);
-    //Faya
-    public static final RegistryObject<Block> FAYA_LEAVES = registerBlock("faya_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> FAYA_SAPLING = registerBlock("faya_sapling",
-            SouthernWaxMyrtleSapling::new);
 
 
 
-    /// Casca-de-anta/Winterbark
-    //Drimys brasiliensis/winterii (added to Megellanic Subpolar Forest, Valdivian Temperate Forest and also to Araucaria Plateau in BrazillianBiomes).
-    public static final RegistryObject<Block> WINTERBARK_LEAVES = registerBlock("winterbark_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> WINTERBARK_SAPLING = registerBlock("winterbark_sapling",
-            SouthernWaxMyrtleSapling::new);
 
 
 
@@ -212,49 +139,17 @@ public class TreeBlocks {
 
 
 
-    //Hemlock
-    public static final RegistryObject<Block> WESTERN_HEMLOCK_LEAVES = registerBlock("western_hemlock_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> WESTERN_HEMLOCK_SAPLING = registerBlock("western_hemlock_sapling",
-            WesternHemlockSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_WESTERN_HEMLOCK_SAPLING = BLOCKS.register("potted_western_hemlock_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.WESTERN_HEMLOCK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
 
-    ///Willow
-    public static final RegistryObject<Block> WEEPING_WILLOW_LEAVES = registerBlock("weeping_willow_leaves",
-            () -> new WeepingWillowLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.WEEPING_WILLOW_FALL_LEAVES));
-    public static final RegistryObject<Block> WEEPING_WILLOW_FALL_LEAVES = registerBlock("weeping_willow_fall_leaves",
-            () -> new WeepingWillowFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.WEEPING_WILLOW_BRANCHES));
-    public static final RegistryObject<Block> WEEPING_WILLOW_BRANCHES = registerBlock("weeping_willow_branches",
-            () -> new WeepingWillowBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.WEEPING_WILLOW_LEAVES));
-    public static final RegistryObject<Block> WEEPING_WILLOW_SAPLING = registerBlock("weeping_willow_sapling",
-            WeepingWillowSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_WEEPING_WILLOW_SAPLING = BLOCKS.register("potted_weeping_willow_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.WEEPING_WILLOW_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
-    ///Yew
-    public static final RegistryObject<Block> YEW_LEAVES = registerBlock("yew_leaves",
-            () -> new YewLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YEW_FRUITING_LEAVES));
-    public static final RegistryObject<Block> YEW_FRUITING_LEAVES = registerBlock("yew_fruiting_leaves",
-            () -> new YewFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.YEW_LEAVES));
-    public static final RegistryObject<Block> YEW_SAPLING = registerBlock("yew_sapling",
-            YewSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_YEW_SAPLING = BLOCKS.register("potted_yew_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.YEW_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
+
+
+
+
+
 
 
 

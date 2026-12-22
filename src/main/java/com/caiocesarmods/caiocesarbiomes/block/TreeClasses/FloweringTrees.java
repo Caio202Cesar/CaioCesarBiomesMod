@@ -670,6 +670,13 @@ public class FloweringTrees {
             () -> new FlowerPotBlock(FloweringTrees.SOUTHERN_MAGNOLIA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// W
+    //Winterbark (casca de anta/Drimys brasiliensis/winterii - Megellanic Subpolar Forest, Valdivian Temperate Forest and also to Araucaria Plateau in BrazillianBiomes)
+    public static final RegistryObject<Block> WINTERBARK_LEAVES = registerBlock("winterbark_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> WINTERBARK_SAPLING = registerBlock("winterbark_sapling",
+            SouthernWaxMyrtleSapling::new);
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);
