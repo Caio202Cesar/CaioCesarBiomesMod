@@ -89,7 +89,7 @@ public class ModItemGroup {
     {
         @Override
         public ItemStack createIcon() {
-            return new ItemStack(ModWood.OLIVE_PLANKS.get());
+            return new ItemStack(ModWood.PLANE_PLANKS.get());
         }
 
     };

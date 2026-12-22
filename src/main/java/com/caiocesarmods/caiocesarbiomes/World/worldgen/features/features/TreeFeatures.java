@@ -2669,8 +2669,9 @@ public class TreeFeatures {
         protected static final BlockState PERSIMMON_LOG = ModWood.PERSIMMON_LOG.get().getDefaultState();
         protected static final BlockState PERSIMMON_LEAVES = OrchardTrees.PERSIMMON_LEAVES.get().getDefaultState();
 
-        protected static final BlockState EBONY_LOG = ModWood.AFRICAN_EBONY_LOG.get().getDefaultState();
+        protected static final BlockState AFRICAN_EBONY_LOG = ModWood.AFRICAN_EBONY_LOG.get().getDefaultState();
         protected static final BlockState JACKALBERRY_LEAVES = Evergreen.JACKALBERRY_LEAVES.get().getDefaultState();
+        //protected static final BlockState GABON_EBONY_LEAVES = Evergreen.GABON_EBONY_LEAVES.get().getDefaultState();
 
         protected static final BlockState FIR_LOG = ModWood.FIR_LOG.get().getDefaultState();
         protected static final BlockState SUBALPINE_FIR_LEAVES = Conifers.SUBALPINE_FIR_LEAVES.get().getDefaultState();

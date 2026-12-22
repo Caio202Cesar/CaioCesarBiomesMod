@@ -231,6 +231,9 @@ public class CaioCesarBiomesMod
                     .put(ModWood.ELDERBERRY_LOG.get(), Blocks.STRIPPED_BIRCH_LOG)
                     .put(ModWood.ELDERBERRY_WOOD.get(), Blocks.STRIPPED_BIRCH_WOOD)
 
+                    .put(ModWood.AFRICAN_EBONY_LOG.get(), ModWood.STRIPPED_AFRICAN_EBONY_LOG.get())
+                    .put(ModWood.AFRICAN_EBONY_WOOD.get(), ModWood.STRIPPED_AFRICAN_EBONY_WOOD.get())
+
                     .put(ModWood.LAUREL_LOG.get(), ModWood.STRIPPED_LAUREL_LOG.get())
                     .put(ModWood.LAUREL_WOOD.get(), ModWood.STRIPPED_LAUREL_WOOD.get())
                     .put(ModWood.TEAK_LOG.get(), ModWood.STRIPPED_LAUREL_LOG.get())

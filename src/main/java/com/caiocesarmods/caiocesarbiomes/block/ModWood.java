@@ -66,6 +66,31 @@ public class ModWood {
     /// JUNGLE woodset
 
 
+    /// African Ebony
+    public static final RegistryObject<Block> AFRICAN_EBONY_LOG = registerBlock("african_ebony_log",
+            ModLogs::new);
+    public static final RegistryObject<Block> STRIPPED_AFRICAN_EBONY_LOG = registerBlock("stripped_african_ebony_log",
+            ModLogs::new);
+    public static final RegistryObject<Block> AFRICAN_EBONY_WOOD = registerBlock("african_ebony_wood",
+            ModLogs::new);
+    public static final RegistryObject<Block> STRIPPED_AFRICAN_EBONY_WOOD = registerBlock("stripped_african_ebony_wood",
+            ModLogs::new);
+    public static final RegistryObject<Block> AFRICAN_EBONY_PLANKS = registerBlock("african_ebony_planks",
+            ModPlanks::new);
+    public static final RegistryObject<Block> AFRICAN_EBONY_SLAB = registerBlock("african_ebony_slab",
+            () -> new SlabBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
+                    .hardnessAndResistance(3f)));
+    public static final RegistryObject<Block> AFRICAN_EBONY_STAIRS = registerBlock("african_ebony_stairs",
+            () -> new StairsBlock(() -> AFRICAN_EBONY_PLANKS.get().getDefaultState(), AbstractBlock.Properties.create(Material.WOOD)
+                    .harvestLevel(1).harvestTool(ToolType.AXE)));
+    public static final RegistryObject<Block> AFRICAN_EBONY_FENCE = registerBlock("african_ebony_fence",
+            () -> new FenceBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
+                    .hardnessAndResistance(3f)));
+    public static final RegistryObject<Block> AFRICAN_EBONY_FENCE_GATE = registerBlock("african_ebony_fence_gate",
+            () -> new FenceGateBlock(AbstractBlock.Properties.create(Material.WOOD).harvestLevel(2).harvestTool(ToolType.AXE)
+                    .hardnessAndResistance(3f)));
+
+
 
     ///Araucaria
     public static final RegistryObject<Block> ARAUCARIA_LOG = registerBlock("araucaria_log",
