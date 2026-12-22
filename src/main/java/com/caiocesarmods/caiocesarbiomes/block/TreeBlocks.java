@@ -239,25 +239,7 @@ public class TreeBlocks {
 
 
 
-    //Nothofagus Antarctica
-    public static final RegistryObject<Block> SOUTHERN_BEECH_LEAVES = registerBlock("southern_beech_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.SOUTHERN_BEECH_FALL_LEAVES,
-                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 7));
-    public static final RegistryObject<Block> SOUTHERN_BEECH_FALL_LEAVES = registerBlock("southern_beech_fall_leaves",
-            () -> new SouthernBeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SOUTHERN_BEECH_BRANCHES));
-    public static final RegistryObject<Block> SOUTHERN_BEECH_BRANCHES = registerBlock("southern_beech_branches",
-            () -> new SouthernBeechWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.SOUTHERN_BEECH_LEAVES));
-    public static final RegistryObject<Block> SOUTHERN_BEECH_SAPLING = registerBlock("southern_beech_sapling",
-            SouthernBeechSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_SOUTHERN_BEECH_SAPLING = BLOCKS.register("potted_southern_beech_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.SOUTHERN_BEECH_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
 

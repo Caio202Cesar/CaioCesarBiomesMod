@@ -447,8 +447,8 @@
   "block.caiocesarbiomes.southern_wax_myrtle_leaves": "Folhas de murta-de-cera-do-sul",
   "block.caiocesarbiomes.southern_wax_myrtle_sapling": "Muda de murta-de-cera-do-sul",
 
-  "block.caiocesarbiomes.southern_beech_leaves": "Folhas de faia-antártica",
-  "block.caiocesarbiomes.southern_beech_sapling": "Muda de faia-antártica",
+  "block.caiocesarbiomes.nothofagus_antarctica_leaves": "Folhas de faia-antártica",
+  "block.caiocesarbiomes.nothofagus_antarctica_sapling": "Muda de faia-antártica",
 
   "block.caiocesarbiomes.starfruit_log": "Tronco de caramboleira",
   "block.caiocesarbiomes.starfruit_wood": "Starfruit Wood",
@@ -990,7 +990,7 @@
   "biome.caiocesarbiomes.hot_mediterranean_beach": "Praia de matagal mediterrânico",
   "biome.caiocesarbiomes.humid_subtropical_beach": "Praia de laurissilva",
   "biome.caiocesarbiomes.lush_southern_tundra": "Tundra exuberante do sul",
-  "biome.caiocesarbiomes.southern_beech_forest": "Floresta subpolar de Magalhães",
+  "biome.caiocesarbiomes.nothofagus_antarctica_forest": "Floresta subpolar de Magalhães",
   "biome.caiocesarbiomes.dry_tropical_beach": "Praia de savana tropical",
   "biome.caiocesarbiomes.stony_mediterranean_shore": "Litoral mediterrânico pedegroso",
   "biome.caiocesarbiomes.tropical_pine_island": "Ilha de pinheiros tropical",
@@ -1050,8 +1050,8 @@
 
 
 
-  "block.caiocesarbiomes.southern_beech_fall_leaves": "Folhas de faia-antártica",
-  "block.caiocesarbiomes.southern_beech_branches": "Galhos de faia-antártica",
+  "block.caiocesarbiomes.nothofagus_antarctica_fall_leaves": "Folhas de faia-antártica",
+  "block.caiocesarbiomes.nothofagus_antarctica_branches": "Galhos de faia-antártica",
   "block.caiocesarbiomes.pecan_fall_leaves": "Folhas de nogueira-pecã",
   "block.caiocesarbiomes.pecan_branches": "Galhos de nogueira-pecã",
   "block.caiocesarbiomes.persimmon_fall_leaves": "Folhas de caquizeiro",

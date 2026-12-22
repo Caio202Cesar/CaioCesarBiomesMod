@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
+import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SocotraCucumberLeavesVineBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabBudBlock;
@@ -273,6 +274,27 @@ public class Deciduous {
     @SuppressWarnings("deprecation")
     public static final RegistryObject<Block> POTTED_MESQUITE_SAPLING = BLOCKS.register("potted_mesquite_sapling",
             () -> new FlowerPotBlock(Deciduous.MESQUITE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    /// N
+    //Nothofagus Antarctica
+    public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_LEAVES = registerBlock("nothofagus_antarctica_leaves",
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.NOTHOFAGUS_ANTARCTICA_FALL_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6));
+    public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_FALL_LEAVES = registerBlock("nothofagus_antarctica_fall_leaves",
+            () -> new SouthernBeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.NOTHOFAGUS_ANTARCTICA_BRANCHES));
+    public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_BRANCHES = registerBlock("nothofagus_antarctica_branches",
+            () -> new SouthernBeechWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.NOTHOFAGUS_ANTARCTICA_LEAVES));
+    public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_SAPLING = registerBlock("nothofagus_antarctica_sapling",
+            NothofagusAntarcticaSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_NOTHOFAGUS_ANTARCTICA_SAPLING = BLOCKS.register("potted_nothofagus_antarctica_sapling",
+            () -> new FlowerPotBlock(Deciduous.NOTHOFAGUS_ANTARCTICA_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
     /// P

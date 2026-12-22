@@ -264,6 +264,9 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(Conifers.NORFOLK_PINE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Conifers.POTTED_NORFOLK_PINE_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(Deciduous.NOTHOFAGUS_ANTARCTICA_SAPLING.get(), RenderType.getCutout());
+        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_NOTHOFAGUS_ANTARCTICA_SAPLING.get(), RenderType.getCutout());
+
         RenderTypeLookup.setRenderLayer(Evergreen.OCOTEA_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Evergreen.POTTED_OCOTEA_SAPLING.get(), RenderType.getCutout());
 
@@ -383,9 +386,6 @@ public class ModSaplings {
 
         RenderTypeLookup.setRenderLayer(FloweringTrees.SOCOTRA_DESERT_ROSE_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_SOCOTRA_DESERT_ROSE_SAPLING.get(), RenderType.getCutout());
-
-        RenderTypeLookup.setRenderLayer(Deciduous.SOUTHERN_BEECH_SAPLING.get(), RenderType.getCutout());
-        RenderTypeLookup.setRenderLayer(Deciduous.POTTED_SOUTHERN_BEECH_SAPLING.get(), RenderType.getCutout());
 
         RenderTypeLookup.setRenderLayer(FloweringTrees.SOUTHERN_MAGNOLIA_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(FloweringTrees.POTTED_SOUTHERN_MAGNOLIA_SAPLING.get(), RenderType.getCutout());

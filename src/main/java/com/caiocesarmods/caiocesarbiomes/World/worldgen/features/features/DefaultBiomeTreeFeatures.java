@@ -682,15 +682,15 @@ public class DefaultBiomeTreeFeatures {
                     MONKEY_PUZZLE_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT).withPlacement(Placement.COUNT_EXTRA
                     .configure(new AtSurfaceWithExtraConfig(12, 0.1F, 3))));
 
-    public static final ConfiguredFeature<?, ?> SOUTHERN_BEECHES = register("southern_beeches",
-            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(SOUTHERN_BEECH_SHRUB.withChance(0.1F),
+    public static final ConfiguredFeature<?, ?> SOUTHERN_BEECHES = register("nothofagus_antarcticaes",
+            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(NOTHOFAGUS_ANTARCTICA_SHRUB.withChance(0.1F),
                             RED_AUTUMN_LENGA_TREE.withChance(0.4F), ORANGE_AUTUMN_LENGA_TREE.withChance(0.4F), YELLOW_AUTUMN_LENGA_TREE.withChance(0.4F),
-                            COIHUE_TREE.withChance(0.4F)), SOUTHERN_BEECH_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
+                            COIHUE_TREE.withChance(0.4F)), NOTHOFAGUS_ANTARCTICA_TREE)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(10, 0.1F, 1))));
 
     public static final ConfiguredFeature<?, ?> LUSH_SOUTHERN_TUNDRA_VEGETATION = register("lush_southern_tundra_vegetation",
-            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(SOUTHERN_BEECH_TREE.withChance(0.0003F)),
-                            SOUTHERN_BEECH_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
+            Feature.RANDOM_SELECTOR.withConfiguration(new MultipleRandomFeatureConfig(ImmutableList.of(NOTHOFAGUS_ANTARCTICA_TREE.withChance(0.0003F)),
+                            NOTHOFAGUS_ANTARCTICA_SHRUB)).withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(10, 0.1F, 1))));
 
     /// EUCALYPTUS ECOSSYSTEMS

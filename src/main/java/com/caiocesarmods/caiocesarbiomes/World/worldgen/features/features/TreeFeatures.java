@@ -1006,16 +1006,16 @@ public class TreeFeatures {
 
     //Southern Beech
     // Shrub composes the "Mossy Tundra" vegetation, as it shall be renamed to Green Tundra biome and have forest stones.
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> SOUTHERN_BEECH_SHRUB = register("southern_beech_shrub",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> NOTHOFAGUS_ANTARCTICA_SHRUB = register("nothofagus_antarctica_shrub",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.NOTHOFAGUS_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.SOUTHERN_BEECH_LEAVES),
+                    new SimpleBlockStateProvider(TreeFeatures.States.NOTHOFAGUS_ANTARCTICA_LEAVES),
                     new BushFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(1), 2),
                     new StraightTrunkPlacer(1, 0, 0),
                     new TwoLayerFeature(0, 0, 0))).setIgnoreVines()
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING_NO_LEAVES).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> SOUTHERN_BEECH_TREE = register("southern_beech_tree",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> NOTHOFAGUS_ANTARCTICA_TREE = register("nothofagus_antarctica_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.NOTHOFAGUS_LOG),
-                    new SimpleBlockStateProvider(States.SOUTHERN_BEECH_LEAVES),
+                    new SimpleBlockStateProvider(States.NOTHOFAGUS_ANTARCTICA_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 4),
                     new StraightTrunkPlacer(4, 2, 0),
                     new TwoLayerFeature(0, 0, 0,
@@ -2906,7 +2906,7 @@ public class TreeFeatures {
         protected static final BlockState FREMONT_POPLAR_LEAVES = Deciduous.FREMONT_POPLAR_LEAVES.get().getDefaultState();
 
         protected static final BlockState NOTHOFAGUS_LOG = ModWood.NOTHOFAGUS_LOG.get().getDefaultState();
-        protected static final BlockState SOUTHERN_BEECH_LEAVES = Deciduous.SOUTHERN_BEECH_LEAVES.get().getDefaultState();
+        protected static final BlockState NOTHOFAGUS_ANTARCTICA_LEAVES = Deciduous.NOTHOFAGUS_ANTARCTICA_LEAVES.get().getDefaultState();
         protected static final BlockState COIHUE_LEAVES = Evergreen.COIHUE_LEAVES.get().getDefaultState();
         protected static final BlockState RED_AUTUMN_LENGA_LEAVES = Deciduous.RED_LENGA_LEAVES.get().getDefaultState();
         protected static final BlockState ORANGE_AUTUMN_LENGA_LEAVES = Deciduous.ORANGE_LENGA_LEAVES.get().getDefaultState();

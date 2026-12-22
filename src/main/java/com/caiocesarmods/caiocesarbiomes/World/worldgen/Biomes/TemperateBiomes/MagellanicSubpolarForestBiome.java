@@ -22,7 +22,7 @@ public class MagellanicSubpolarForestBiome {
             = DeferredRegister.create(ForgeRegistries.BIOMES, CaioCesarBiomesMod.MOD_ID);
 
     private static ConfiguredSurfaceBuilder<?> DefaultSurfaceBuilder;
-    public static final RegistryObject<Biome> SOUTHERN_BEECH_FOREST = BIOMES.register("southern_beech_forest",
+    public static final RegistryObject<Biome> SOUTHERN_BEECH_FOREST = BIOMES.register("megellanic_subpolar_forest",
             () -> makeSouthernBeechForestBiome(() -> ModConfiguredSurfaceBuilders.VEGETATION_TUNDRA_SURFACE, 0.1f, 0.2f));
 
     //Megellanic Subpolar Forest
