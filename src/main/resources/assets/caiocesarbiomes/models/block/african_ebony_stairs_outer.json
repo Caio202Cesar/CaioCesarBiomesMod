@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "caiocesarbiomes:block/african_ebony_planks",
+    "top": "caiocesarbiomes:block/african_ebony_planks",
+    "side": "caiocesarbiomes:block/african_ebony_planks"
+  }
+}
