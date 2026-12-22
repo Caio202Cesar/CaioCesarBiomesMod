@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "caiocesarbiomes:block/african_ebony_log_top",
+    "side": "caiocesarbiomes:block/persimmon_log"
+  }
+}
