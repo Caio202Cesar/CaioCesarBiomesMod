@@ -15,11 +15,11 @@ import java.util.Random;
 import java.util.function.Supplier;
 
 public class MonkeyPuzzleLeaves extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> nextStage;
+    private final Supplier<Block> scorchedStage;
 
-    public MonkeyPuzzleLeaves(Properties properties, Supplier<Block> nextStage) {
+    public MonkeyPuzzleLeaves(Properties properties, Supplier<Block> scorchedStage) {
         super(properties);
-        this.nextStage = nextStage;
+        this.scorchedStage = scorchedStage;
     }
 
 
@@ -43,13 +43,13 @@ public class MonkeyPuzzleLeaves extends LeavesBlock implements IForgeShearable {
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature();
 
-        //Frost burn
+        //Scorching conditions (cold winters and very hot summers)
         if (temp < 0.65F && "WINTER".equals(currentSeason) && random.nextInt(25) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            BlockState newState = scorchedStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
         }
