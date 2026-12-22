@@ -40,35 +40,6 @@ public class TreeBlocks {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    //Redbay
-    public static final RegistryObject<Block> REDBAY_LEAVES = registerBlock("redbay_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> REDBAY_SAPLING = registerBlock("redbay_sapling",
-            RedbaySapling::new);
     //Swampbay
     public static final RegistryObject<Block> SWAMPBAY_LEAVES = registerBlock("swampbay_leaves",
             ModLeaves::new);
@@ -141,16 +112,6 @@ public class TreeBlocks {
 
 
 
-
-
-
-
-
-
-
-
-
-
     ///Palms
 
 
@@ -204,34 +165,7 @@ public class TreeBlocks {
 
 
 
-    //Pomegranate
-    public static final RegistryObject<Block> POMEGRANATE_LEAVES = registerBlock("pomegranate_leaves",
-            () -> new PomegranateLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> POMEGRANATE_FALL_LEAVES = registerBlock("pomegranate_fall_leaves",
-            () -> new PomegranateFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.POMEGRANATE_BRANCHES));
-    public static final RegistryObject<Block> POMEGRANATE_FLOWERING_LEAVES = registerBlock("pomegranate_flowering_leaves",
-            () -> new PomegranateFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.POMEGRANATE_FRUITING_LEAVES));
-    public static final RegistryObject<Block> POMEGRANATE_FRUITING_LEAVES = registerBlock("pomegranate_fruiting_leaves",
-            () -> new PomegranateFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
-    public static final RegistryObject<Block> POMEGRANATE_FALL_FRUITING_LEAVES = registerBlock("pomegranate_fall_fruiting_leaves",
-            () -> new PomegranateFallFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.POMEGRANATE_FRUITING_BRANCHES));
-    public static final RegistryObject<Block> POMEGRANATE_BRANCHES = registerBlock("pomegranate_branches",
-            () -> new PomegranateWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.POMEGRANATE_LEAVES));
-    public static final RegistryObject<Block> POMEGRANATE_FRUITING_BRANCHES = registerBlock("pomegranate_fruiting_branches",
-            () -> new PomegranateWinterFruitingBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.POMEGRANATE_BRANCHES));
-    public static final RegistryObject<Block> POMEGRANATE_SAPLING = registerBlock("pomegranate_sapling",
-            PomegranateSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_POMEGRANATE_SAPLING = BLOCKS.register("potted_pomegranate_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.POMEGRANATE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
+
 
 
 
@@ -321,47 +255,11 @@ public class TreeBlocks {
 
 
 
-
-
-
-
-
-
-
-
-
-
     /*
     public static final RegistryObject<Block> SCRUB_OAK_LEAVES = registerBlock("scrub_oak_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> SCRUB_OAK_SAPLING = registerBlock("scrub_oak_sapling",
             ScrubOakSapling::new);*/
-
-
-
-
-
-
-
-
-
-
-    ///K
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -389,10 +287,6 @@ public class TreeBlocks {
             ModLeaves::new);
     public static final RegistryObject<Block> FAYA_SAPLING = registerBlock("faya_sapling",
             SouthernWaxMyrtleSapling::new);
-
-
-
-
 
 
 
@@ -477,69 +371,11 @@ public class TreeBlocks {
 
 
 
-    ///R
-//Red Kapok
-    public static final RegistryObject<Block> RED_KAPOK_LEAVES = registerBlock("red_kapok_leaves",
-            () -> new RedKapokLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_KAPOK_BRANCHES));
-    public static final RegistryObject<Block> RED_KAPOK_BRANCHES = registerBlock("red_kapok_branches",
-            () -> new RedKapokWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_KAPOK_FLOWERING_BRANCHES));
-    public static final RegistryObject<Block> RED_KAPOK_FLOWERING_BRANCHES = registerBlock("red_kapok_flowering_branches",
-            () -> new RedKapokFloweringBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_KAPOK_FRUITING_LEAVES));
-    public static final RegistryObject<Block> RED_KAPOK_FRUITING_LEAVES = registerBlock("red_kapok_fruiting_leaves",
-            () -> new RedKapokFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_KAPOK_LEAVES));
-    public static final RegistryObject<Block> RED_KAPOK_SAPLING = registerBlock("red_kapok_sapling",
-            RedKapokSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_RED_KAPOK_SAPLING = BLOCKS.register("potted_red_kapok_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.RED_KAPOK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
-    //Red Oak
-    public static final RegistryObject<Block> RED_OAK_LEAVES = registerBlock("red_oak_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.RED_OAK_FALL_LEAVES,
-                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
-    public static final RegistryObject<Block> RED_OAK_FALL_LEAVES = registerBlock("red_oak_fall_leaves",
-            () -> new RedOakFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_OAK_BRANCHES));
-    public static final RegistryObject<Block> RED_OAK_BRANCHES = registerBlock("red_oak_branches",
-            () -> new RedOakWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_OAK_LEAVES));
-    public static final RegistryObject<Block> RED_OAK_SAPLING = registerBlock("red_oak_sapling",
-            RedOakSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_RED_OAK_SAPLING = BLOCKS.register("potted_red_oak_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.RED_OAK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
-    //Red Maple
-    public static final RegistryObject<Block> RED_MAPLE_LEAVES = registerBlock("red_maple_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    TreeBlocks.RED_MAPLE_FALL_LEAVES,
-                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
-    public static final RegistryObject<Block> RED_MAPLE_FALL_LEAVES = registerBlock("red_maple_fall_leaves",
-            () -> new RedMapleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_MAPLE_BRANCHES));
-    public static final RegistryObject<Block> RED_MAPLE_BRANCHES = registerBlock("red_maple_branches",
-            () -> new RedMapleWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), TreeBlocks.RED_MAPLE_LEAVES));
 
-    public static final RegistryObject<Block> RED_MAPLE_SAPLING = registerBlock("red_maple_sapling",
-            RedMapleSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_RED_MAPLE_SAPLING = BLOCKS.register("potted_red_maple_sapling",
-            () -> new FlowerPotBlock(TreeBlocks.RED_MAPLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
 
 
 
@@ -861,11 +697,7 @@ public class TreeBlocks {
 
 
 
-    //Jungle
-    public static final RegistryObject<Block> RAINBOW_EUCALYPTUS_LEAVES = registerBlock("rainbow_eucalyptus_leaves",
-            ModLeaves::new);
-    public static final RegistryObject<Block> RAINBOW_EUCALYPTUS_SAPLING = registerBlock("rainbow_eucalyptus_sapling",
-            RainbowEucalyptusSapling::new);
+
 
 
 

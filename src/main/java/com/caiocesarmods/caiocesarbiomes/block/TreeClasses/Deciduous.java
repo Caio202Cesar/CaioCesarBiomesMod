@@ -315,6 +315,47 @@ public class Deciduous {
             () -> new FlowerPotBlock(Deciduous.PLANE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 
+    /// R
+    //Red Maple
+    public static final RegistryObject<Block> RED_MAPLE_LEAVES = registerBlock("red_maple_leaves",
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.RED_MAPLE_FALL_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
+    public static final RegistryObject<Block> RED_MAPLE_FALL_LEAVES = registerBlock("red_maple_fall_leaves",
+            () -> new RedMapleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.RED_MAPLE_BRANCHES));
+    public static final RegistryObject<Block> RED_MAPLE_BRANCHES = registerBlock("red_maple_branches",
+            () -> new RedMapleWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.RED_MAPLE_LEAVES));
+    public static final RegistryObject<Block> RED_MAPLE_SAPLING = registerBlock("red_maple_sapling",
+            RedMapleSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_RED_MAPLE_SAPLING = BLOCKS.register("potted_red_maple_sapling",
+            () -> new FlowerPotBlock(Deciduous.RED_MAPLE_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
+    //Red Oak
+    public static final RegistryObject<Block> RED_OAK_LEAVES = registerBlock("red_oak_leaves",
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.RED_OAK_FALL_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
+    public static final RegistryObject<Block> RED_OAK_FALL_LEAVES = registerBlock("red_oak_fall_leaves",
+            () -> new RedOakFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.RED_OAK_BRANCHES));
+    public static final RegistryObject<Block> RED_OAK_BRANCHES = registerBlock("red_oak_branches",
+            () -> new RedOakWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.RED_OAK_LEAVES));
+    public static final RegistryObject<Block> RED_OAK_SAPLING = registerBlock("red_oak_sapling",
+            RedOakSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_RED_OAK_SAPLING = BLOCKS.register("potted_red_oak_sapling",
+            () -> new FlowerPotBlock(Deciduous.RED_OAK_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);

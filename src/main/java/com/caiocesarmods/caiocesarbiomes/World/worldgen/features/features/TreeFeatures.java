@@ -2567,16 +2567,16 @@ public class TreeFeatures {
         protected static final BlockState BLACKWOOD_ACACIA_LEAVES = FloweringTrees.BLACKWOOD_ACACIA_LEAVES.get().getDefaultState();
 
         protected static final BlockState STONE_OAK_LOG = ModWood.STONE_OAK_LOG.get().getDefaultState();
-        protected static final BlockState STONE_OAK_LEAVES = TreeBlocks.STONE_OAK_LEAVES.get().getDefaultState();
+        protected static final BlockState STONE_OAK_LEAVES = Evergreen.STONE_OAK_LEAVES.get().getDefaultState();
 
         protected static final BlockState RING_CUPPED_OAK_LOG = ModWood.RING_CUPPED_OAK_LOG.get().getDefaultState();
-        protected static final BlockState RING_CUPPED_OAK_LEAVES = TreeBlocks.RING_CUPPED_OAK_LEAVES.get().getDefaultState();
+        protected static final BlockState RING_CUPPED_OAK_LEAVES = Evergreen.RING_CUPPED_OAK_LEAVES.get().getDefaultState();
 
         protected static final BlockState SAND_LAUREL_OAK_LOG = ModWood.SAND_LAUREL_OAK_LOG.get().getDefaultState();
-        protected static final BlockState SAND_LAUREL_OAK_LEAVES = TreeBlocks.SAND_LAUREL_OAK_LEAVES.get().getDefaultState();
+        protected static final BlockState SAND_LAUREL_OAK_LEAVES = Evergreen.SAND_LAUREL_OAK_LEAVES.get().getDefaultState();
 
         protected static final BlockState RAINBOW_EUCALYPTUS_LOG = ModWood.RAINBOW_EUCALYPTUS_LOG.get().getDefaultState();
-        protected static final BlockState RAINBOW_EUCALYPTUS_LEAVES = TreeBlocks.RAINBOW_EUCALYPTUS_LEAVES.get().getDefaultState();
+        protected static final BlockState RAINBOW_EUCALYPTUS_LEAVES = Evergreen.RAINBOW_EUCALYPTUS_LEAVES.get().getDefaultState();
 
         protected static final BlockState CAMPHOR_LOG = ModWood.CAMPHOR_LOG.get().getDefaultState();
         protected static final BlockState CAMPHOR_LEAVES = Evergreen.CAMPHOR_LEAVES.get().getDefaultState();

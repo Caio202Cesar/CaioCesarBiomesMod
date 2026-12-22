@@ -285,6 +285,19 @@ public class Evergreen {
     public static final RegistryObject<Block> PHOEBE_ZHENNAN_SAPLING = registerBlock("phoebe_zhennan_sapling",
             PhoebeZhennanSapling::new);
 
+    /// R
+    //Rainbow Eucalyptus
+    public static final RegistryObject<Block> RAINBOW_EUCALYPTUS_LEAVES = registerBlock("rainbow_eucalyptus_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> RAINBOW_EUCALYPTUS_SAPLING = registerBlock("rainbow_eucalyptus_sapling",
+            RainbowEucalyptusSapling::new);
+
+    //Redbay
+    public static final RegistryObject<Block> REDBAY_LEAVES = registerBlock("redbay_leaves",
+            ModLeaves::new);
+    public static final RegistryObject<Block> REDBAY_SAPLING = registerBlock("redbay_sapling",
+            RedbaySapling::new);
+
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
