@@ -3,7 +3,9 @@
     "":[
       {"model": "caiocesarbiomes:block/common_lilly_pilly_fruiting_leaves"},
       {"model": "caiocesarbiomes:block/common_lilly_pilly_fruiting_leaves2"},
-      {"model": "caiocesarbiomes:block/common_lilly_pilly_fruiting_leaves3"}
+      {"model": "caiocesarbiomes:block/common_lilly_pilly_fruiting_leaves3"},
+      {"model": "caiocesarbiomes:block/common_lilly_pilly_fruiting_leaves4"}
+
     ]
   }
 }
