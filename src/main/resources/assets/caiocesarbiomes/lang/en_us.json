@@ -380,6 +380,10 @@
 
   "block.caiocesarbiomes.nothofagus_log": "Nothofagus Log",
   "block.caiocesarbiomes.nothofagus_planks": "Nothofagus Planks",
+  "block.caiocesarbiomes.nothofagus_antarctica_leaves": "Nothofagus Antarctica Leaves",
+  "block.caiocesarbiomes.nothofagus_antarctica_fall_leaves": "Nothofagus Antarctica Fall Leaves",
+  "block.caiocesarbiomes.nothofagus_antarctica_branches": "Nothofagus Antarctica Branches",
+  "block.caiocesarbiomes.nothofagus_antarctica_sapling": "Nothofagus Antarctica Sapling",
 
   "block.caiocesarbiomes.ocotea_sapling": "Ocotea Sapling",
   "block.caiocesarbiomes.ocotea_leaves": "Ocotea Leaves",
@@ -467,9 +471,6 @@
 
   "block.caiocesarbiomes.southern_wax_myrtle_leaves": "Southern Wax Myrtle Leaves",
   "block.caiocesarbiomes.southern_wax_myrtle_sapling": "Southern Wax Myrtle Sapling",
-
-  "block.caiocesarbiomes.southern_beech_leaves": "Antartic Beech Leaves",
-  "block.caiocesarbiomes.southern_beech_sapling": "Antartic Beech Sapling",
 
   "block.caiocesarbiomes.starfruit_log": "Starfruit Log",
   "block.caiocesarbiomes.starfruit_wood": "Starfruit Wood",
@@ -851,9 +852,6 @@
   "block.caiocesarbiomes.ginkgo_fall_leaves": "Ginkgo Leaves",
   "block.caiocesarbiomes.ginkgo_branches": "Ginkgo Branches",
   "block.caiocesarbiomes.ginkgo_sapling": "Ginkgo Sapling",
-
-  "block.caiocesarbiomes.southern_beech_fall_leaves": "Southern Beech Leaves",
-  "block.caiocesarbiomes.southern_beech_branches": "Southern Beech Branches",
 
   "block.caiocesarbiomes.pecan_fall_leaves": "Pecan Leaves",
   "block.caiocesarbiomes.pecan_branches": "Pecan Branches",
@@ -1373,7 +1371,7 @@
   "biome.caiocesarbiomes.hot_mediterranean_beach": "Mediterranean Scrubland Beach",
   "biome.caiocesarbiomes.humid_subtropical_beach": "Laurel Forest Beach",
   "biome.caiocesarbiomes.lush_southern_tundra": "Lush Southern Tundra",
-  "biome.caiocesarbiomes.southern_beech_forest": "Magellanic Subpolar Forest",
+  "biome.caiocesarbiomes.megellanic_subpolar_forest": "Magellanic Subpolar Forest",
   "biome.caiocesarbiomes.dry_tropical_beach": "Tropical Savanna Beach",
   "biome.caiocesarbiomes.stony_mediterranean_shore": "Stony Mediterranean Shore",
   "biome.caiocesarbiomes.tropical_pine_island": "Tropical Pine Island",

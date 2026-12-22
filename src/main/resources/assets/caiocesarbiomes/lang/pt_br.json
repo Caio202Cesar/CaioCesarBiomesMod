@@ -368,9 +368,6 @@
   "block.caiocesarbiomes.myrtaceae_fence": "Cerca de mirtácea",
   "block.caiocesarbiomes.myrtaceae_fence_gate": "Portão de mirtáceae",
 
-  "block.caiocesarbiomes.nothofagus_log": "Tronco de faia-do-sul",
-  "block.caiocesarbiomes.nothofagus_planks": "Tábuas de faia-do-sul",
-
   "block.caiocesarbiomes.ocotea_sapling": "Muda de ocótea",
   "block.caiocesarbiomes.ocotea_leaves": "Folhas de ocótea",
 
@@ -447,8 +444,12 @@
   "block.caiocesarbiomes.southern_wax_myrtle_leaves": "Folhas de murta-de-cera-do-sul",
   "block.caiocesarbiomes.southern_wax_myrtle_sapling": "Muda de murta-de-cera-do-sul",
 
-  "block.caiocesarbiomes.nothofagus_antarctica_leaves": "Folhas de faia-antártica",
-  "block.caiocesarbiomes.nothofagus_antarctica_sapling": "Muda de faia-antártica",
+  "block.caiocesarbiomes.nothofagus_log": "Tronco de faia-do-sul",
+  "block.caiocesarbiomes.nothofagus_planks": "Tábuas de faia-do-sul",
+  "block.caiocesarbiomes.nothofagus_antarctica_leaves": "Folhas de faia-de-magalhães",
+  "block.caiocesarbiomes.nothofagus_antarctica_fall_leaves": "Folhas de faia-de-magalhães",
+  "block.caiocesarbiomes.nothofagus_antarctica_branches": "Galhos de faia-de-magalhães",
+  "block.caiocesarbiomes.nothofagus_antarctica_sapling": "Muda de faia-de-magalhães",
 
   "block.caiocesarbiomes.starfruit_log": "Tronco de caramboleira",
   "block.caiocesarbiomes.starfruit_wood": "Starfruit Wood",
@@ -990,7 +991,7 @@
   "biome.caiocesarbiomes.hot_mediterranean_beach": "Praia de matagal mediterrânico",
   "biome.caiocesarbiomes.humid_subtropical_beach": "Praia de laurissilva",
   "biome.caiocesarbiomes.lush_southern_tundra": "Tundra exuberante do sul",
-  "biome.caiocesarbiomes.nothofagus_antarctica_forest": "Floresta subpolar de Magalhães",
+  "biome.caiocesarbiomes.megellanic_subpolar_forest": "Floresta subpolar de Magalhães",
   "biome.caiocesarbiomes.dry_tropical_beach": "Praia de savana tropical",
   "biome.caiocesarbiomes.stony_mediterranean_shore": "Litoral mediterrânico pedegroso",
   "biome.caiocesarbiomes.tropical_pine_island": "Ilha de pinheiros tropical",
@@ -1050,8 +1051,7 @@
 
 
 
-  "block.caiocesarbiomes.nothofagus_antarctica_fall_leaves": "Folhas de faia-antártica",
-  "block.caiocesarbiomes.nothofagus_antarctica_branches": "Galhos de faia-antártica",
+
   "block.caiocesarbiomes.pecan_fall_leaves": "Folhas de nogueira-pecã",
   "block.caiocesarbiomes.pecan_branches": "Galhos de nogueira-pecã",
   "block.caiocesarbiomes.persimmon_fall_leaves": "Folhas de caquizeiro",

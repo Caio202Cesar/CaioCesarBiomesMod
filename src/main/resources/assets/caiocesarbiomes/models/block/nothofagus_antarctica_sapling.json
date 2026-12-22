@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "caiocesarbiomes:block/nothofagus_antarctica_sapling",
+    "particle": "caiocesarbiomes:block/nothofagus_antarctica_sapling"
+  }
+}
