@@ -1,9 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.item;
 
+import com.caiocesarmods.caiocesarbiomes.block.DyedWood;
 import com.caiocesarmods.caiocesarbiomes.block.MiscBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caiocesarbiomes.block.ModWood;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.*;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -90,6 +90,15 @@ public class ModItemGroup {
         @Override
         public ItemStack createIcon() {
             return new ItemStack(ModWood.OLIVE_PLANKS.get());
+        }
+
+    };
+
+    public static final ItemGroup DYED_WOOD = new ItemGroup("CaioCesarBiomes:DyedWood")
+    {
+        @Override
+        public ItemStack createIcon() {
+            return new ItemStack(DyedWood.BLUE_PLANKS.get());
         }
 
     };
