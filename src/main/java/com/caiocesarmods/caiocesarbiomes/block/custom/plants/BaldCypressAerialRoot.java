@@ -1,6 +1,5 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.plants;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Conifers;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.BushBlock;
