@@ -15,11 +15,19 @@ import java.util.Random;
 import java.util.function.Supplier;
 
 public class AvocadoFloweringLeaves extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> nextStage;
+    private final Supplier<Block> fruitingStage;
+    private final Supplier<Block> normalStage;
+    private final Supplier<Block> scorchedStage;
 
-    public AvocadoFloweringLeaves(Properties properties, Supplier<Block> nextStage) {
+    public AvocadoFloweringLeaves(Properties properties,
+                                  Supplier<Block> fruitingStage,
+                                  Supplier<Block> normalStage,
+                                  Supplier<Block> scorchedStage) {
         super(properties);
-        this.nextStage = nextStage;
+        this.fruitingStage = fruitingStage;
+        this.normalStage = normalStage;
+        this.scorchedStage = scorchedStage;
+
     }
 
     public boolean ticksRandomly(BlockState state) {
