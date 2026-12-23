@@ -1,6 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FloweringTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -115,7 +118,7 @@ public class HawthornWinterFruitingBranches extends LeavesBlock implements IForg
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.HAWTHORN_BRANCHES.get().getDefaultState());
+            worldIn.setBlockState(pos, FloweringTrees.HAWTHORN_BRANCHES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

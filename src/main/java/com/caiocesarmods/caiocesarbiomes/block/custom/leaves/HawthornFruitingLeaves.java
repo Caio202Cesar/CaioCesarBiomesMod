@@ -1,6 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FloweringTrees;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
@@ -43,30 +45,15 @@ public class HawthornFruitingLeaves extends LeavesBlock implements IForgeShearab
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
         //Pattern for subtropical biomes
-        if (temp <= 0.89F && temp >= 0.8F && "FALL".equals(currentSeason) && random.nextInt(45) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+        if ((temp < 0.89F && temp > 0.8F && "FALL".equals(currentSeason) && random.nextInt(45) == 0)
+                || (temp < 0.79F && "FALL".equals(currentSeason) && random.nextInt(25) == 0)
+                || ("WINTER".equals(currentSeason) && random.nextInt(5) == 0)) {
 
-            worldIn.setBlockState(pos, TreeBlocks.HAWTHORN_FALL_FRUITING_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-            return;
-        }
-
-        //Pattern for temperate biomes
-        if (temp <= 0.79F && "FALL".equals(currentSeason) && random.nextInt(25) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            worldIn.setBlockState(pos, TreeBlocks.HAWTHORN_FALL_FRUITING_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-        }
-
-        if ("WINTER".equals(currentSeason) && random.nextInt(5) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            worldIn.setBlockState(pos, TreeBlocks.HAWTHORN_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, FloweringTrees.HAWTHORN_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
@@ -82,7 +69,7 @@ public class HawthornFruitingLeaves extends LeavesBlock implements IForgeShearab
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.HAWTHORN_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, FloweringTrees.HAWTHORN_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

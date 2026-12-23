@@ -1,7 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
+import it.unimi.dsi.fastutil.objects.Object2ReferenceOpenCustomHashMap;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
@@ -166,7 +168,7 @@ public class FigFruitingLeaves extends LeavesBlock implements IForgeShearable {
             worldIn.addEntity(fruitEntity);
             worldIn.addEntity(latexEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.FIG_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.FIG_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 
