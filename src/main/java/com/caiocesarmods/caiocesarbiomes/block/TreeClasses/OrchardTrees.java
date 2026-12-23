@@ -116,7 +116,9 @@ public class OrchardTrees {
     public static final RegistryObject<Block> AVOCADO_FLOWERING_LEAVES = registerBlock("avocado_flowering_leaves",
             () -> new AvocadoFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    OrchardTrees.AVOCADO_FRUITING_LEAVES));
+                    OrchardTrees.AVOCADO_FRUITING_LEAVES,
+                    OrchardTrees.AVOCADO_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> AVOCADO_FRUITING_LEAVES = registerBlock("avocado_fruiting_leaves",
             () -> new AvocadoFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
