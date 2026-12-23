@@ -11,6 +11,7 @@ import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousBranches;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
@@ -46,11 +47,19 @@ public class Deciduous {
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 1));
     public static final RegistryObject<Block> ASPEN_FALL_LEAVES = registerBlock("aspen_fall_leaves",
-            () -> new AspenFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.ASPEN_BRANCHES));
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.ASPEN_BRANCHES,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 1,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.HOT, false));
     public static final RegistryObject<Block> ASPEN_BRANCHES = registerBlock("aspen_branches",
-            () -> new AspenWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.ASPEN_LEAVES));
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Conifers.ASPEN_LEAVES,
+                    ModBlocks.DEAD_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 1));
     public static final RegistryObject<Block> ASPEN_SAPLING = registerBlock("aspen_sapling",
             AspenSapling::new);
     @SuppressWarnings("deprecation")

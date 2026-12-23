@@ -1,6 +1,5 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;

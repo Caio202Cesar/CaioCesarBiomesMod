@@ -1,13 +1,13 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Seasons.Season;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
@@ -22,128 +22,41 @@ public class AvocadoFloweringLeaves extends LeavesBlock implements IForgeShearab
         this.nextStage = nextStage;
     }
 
-
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
 
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param worldIn
-     * @param pos
-     * @param random
-     */
+    //Only 1% to 2% fruits.
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
 
-        Biome biome = worldIn.getBiome(pos);
-        float temp = biome.getTemperature(pos);
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        //Pattern for subtropical biomes
-        if (temp <= 0.89F && "SUMMER".equals(currentSeason)) {
+        if (!"SPRING".equals(currentSeason)) {
 
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            if (random.nextInt(30) == 0) {
+            if (random.nextInt(70) == 0) {
                 setFruiting(worldIn, pos, distance, persistent);
                 return;
             }
 
-            if (random.nextInt(60) == 0) {
+            if (random.nextInt(25) == 0) {
                 setNormal(worldIn, pos, distance, persistent);
             }
-        }
-
-        if (temp <= 0.89F && "FALL".equals(currentSeason)) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            if (random.nextInt(60) == 0) {
-                setFruiting(worldIn, pos, distance, persistent);
-                return;
-            }
-
-            if (random.nextInt(30) == 0) {
-                setNormal(worldIn, pos, distance, persistent);
-            }
-        }
-
-        if (temp <= 0.89F && "WINTER".equals(currentSeason)) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            setNormal(worldIn, pos, distance, persistent);
-
-        }
-
-        //Pattern for tropical biomes = mid of wet season to early dry.
-        if (temp >= 0.9F && "SPRING".equals(currentSeason)) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            if (random.nextInt(30) == 0) {
-                setFruiting(worldIn, pos, distance, persistent);
-                return;
-            }
-
-            if (random.nextInt(60) == 0) {
-                setNormal(worldIn, pos, distance, persistent);
-            }
-
-        }
-
-        if (temp >= 0.9F && "SUMMER".equals(currentSeason)) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            if (random.nextInt(60) == 0) {
-                setFruiting(worldIn, pos, distance, persistent);
-                return;
-            }
-
-            if (random.nextInt(30) == 0) {
-                setNormal(worldIn, pos, distance, persistent);
-            }
-        }
-
-        if (temp <= 0.89F && "FALL".equals(currentSeason)) {
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            setNormal(worldIn, pos, distance, persistent);
-
         }
     }
 
     private void setFruiting(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
-        world.setBlockState(
-                pos,
-                TreeBlocks.AVOCADO_FRUITING_LEAVES.get()
-                        .getDefaultState()
-                        .with(LeavesBlock.DISTANCE, distance)
-                        .with(LeavesBlock.PERSISTENT, persistent),
-                3
-        );
+
+        world.setBlockState(pos, OrchardTrees.AVOCADO_FRUITING_LEAVES.get().getDefaultState()
+                        .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
     }
 
     private void setNormal(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
-        world.setBlockState(
-                pos,
-                TreeBlocks.AVOCADO_LEAVES.get()
-                        .getDefaultState()
-                        .with(LeavesBlock.DISTANCE, distance)
-                        .with(LeavesBlock.PERSISTENT, persistent),
-                3
-        );
+
+        world.setBlockState(pos, OrchardTrees.AVOCADO_LEAVES.get().getDefaultState()
+                        .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
     }
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {

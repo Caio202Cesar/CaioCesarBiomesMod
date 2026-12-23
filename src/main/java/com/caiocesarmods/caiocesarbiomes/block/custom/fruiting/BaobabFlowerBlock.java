@@ -1,8 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.fruiting;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
-import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
-import com.caiocesarmods.caioclimates.block.ModBlocks;
+import com.caiocesarmods.caioclimates.Seasons.Season;
 import net.minecraft.block.*;
 import net.minecraft.block.material.PushReaction;
 import net.minecraft.client.renderer.RenderType;
