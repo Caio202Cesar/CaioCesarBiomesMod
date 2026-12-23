@@ -1169,8 +1169,8 @@ public class TreeFeatures {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> HOLLY_TREE2 = register("holly_tree1",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.ILEX_LOG),
                     new SimpleBlockStateProvider(States.HOLLY_LEAVES),
-                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new StraightTrunkPlacer(4, 2, 0),
+                    new MegaPineFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0), FeatureSpread.create(13, 4)),
+                    new StraightTrunkPlacer(10, 5, 0),
                     new TwoLayerFeature(1, 0, 1))).setIgnoreVines().build()));
 
     //Red Oak Tree
@@ -2559,10 +2559,10 @@ public class TreeFeatures {
         protected static final BlockState ACEROLA_LEAVES = OrchardTrees.ACEROLA_LEAVES.get().getDefaultState();
 
         protected static final BlockState MYRTACEAE_LOG = ModWood.MYRTACEAE_LOG.get().getDefaultState();
-        protected static final BlockState LILLY_PILLY_LEAVES = Evergreen.LILLY_PILLY_LEAVES.get().getDefaultState();
+        protected static final BlockState LILLY_PILLY_LEAVES = Evergreen.COMMON_LILLY_PILLY_LEAVES.get().getDefaultState();
         protected static final BlockState COMMON_MYRTLE_LEAVES = FloweringTrees.COMMON_MYRTLE_LEAVES.get().getDefaultState();
-        protected static final BlockState GUAVA_LEAVES = TreeBlocks.GUAVA_LEAVES.get().getDefaultState();
-        protected static final BlockState PURPLE_GUAVA_LEAVES = TreeBlocks.PURPLE_GUAVA_LEAVES.get().getDefaultState();
+        protected static final BlockState GUAVA_LEAVES = OrchardTrees.GUAVA_LEAVES.get().getDefaultState();
+        protected static final BlockState PURPLE_GUAVA_LEAVES = OrchardTrees.PURPLE_GUAVA_LEAVES.get().getDefaultState();
 
         protected static final BlockState BOTTLEBRUSH_LOG = ModWood.BOTTLEBRUSH_LOG.get().getDefaultState();
         protected static final BlockState POHUTUKAWA_LEAVES = FloweringTrees.POHUTUKAWA_LEAVES.get().getDefaultState();

@@ -132,9 +132,9 @@ public class HollySapling extends SaplingBlock {
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
             if (random.nextInt(10) == 8) {
-                return TreeFeatures.HOLLY_TREE1;
-            } else {
                 return TreeFeatures.HOLLY_TREE2;
+            } else {
+                return TreeFeatures.HOLLY_TREE1;
             }
         }
     }
