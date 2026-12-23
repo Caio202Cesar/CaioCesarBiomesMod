@@ -2,12 +2,15 @@ package com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers
 
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.block.BlockState;
+import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.MutableBoundingBox;
 import net.minecraft.world.gen.IWorldGenerationReader;
 import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.FeatureSpread;
+import net.minecraft.world.gen.feature.TreeFeature;
 import net.minecraft.world.gen.foliageplacer.FoliagePlacer;
 import net.minecraft.world.gen.foliageplacer.FoliagePlacerType;
 
@@ -89,7 +92,7 @@ public class ConicalFoliagePlacer extends FoliagePlacer {
 
                 if (distSq <= radiusSq) {
 
-                    BlockPos pos = center.offset(x, 0, z);
+                    BlockPos pos = center.add(x, 0, z);
 
                     // Slight drooping edge
                     if (distSq > radiusSq * 0.75F &&
@@ -97,7 +100,7 @@ public class ConicalFoliagePlacer extends FoliagePlacer {
                         pos = pos.down();
                     }
 
-                    tryPlaceLeaf(world,
+                    placeLeaf(world,
                             random,
                             config,
                             pos,
@@ -109,31 +112,42 @@ public class ConicalFoliagePlacer extends FoliagePlacer {
     }
 
     @Override
-    public int foliageHeight(Random random,
+    public int func_230374_a_(Random random,
                              int trunkHeight,
                              BaseTreeFeatureConfig config) {
         return trunkHeight;
     }
 
     @Override
-    protected boolean shouldSkipLocation(Random random,
-                                         int dx,
-                                         int y,
-                                         int dz,
-                                         int radius,
-                                         boolean giantTrunk) {
+    protected boolean func_230373_a_(Random random, int dx, int y, int dz, int radius, boolean giantTrunk) {
         return false;
     }
 
+    private void placeLeaf(
+            IWorldGenerationReader world,
+            Random random,
+            BaseTreeFeatureConfig config,
+            BlockPos pos,
+            Set<BlockPos> leaves,
+            MutableBoundingBox box) {
 
+        if (TreeFeature.isReplaceableAt(world, pos)) {
 
-    @Override
-    public int func_230374_a_(Random p_230374_1_, int p_230374_2_, BaseTreeFeatureConfig p_230374_3_) {
-        return 0;
-    }
+            BlockState state = config.leavesProvider
+                    .getBlockState(random, pos);
 
-    @Override
-    protected boolean func_230373_a_(Random p_230373_1_, int p_230373_2_, int p_230373_3_, int p_230373_4_, int p_230373_5_, boolean p_230373_6_) {
-        return false;
+            if (state.hasProperty(LeavesBlock.PERSISTENT)) {
+                state = state.with(LeavesBlock.PERSISTENT, false);
+            }
+
+            if (state.hasProperty(LeavesBlock.DISTANCE)) {
+                state = state.with(LeavesBlock.DISTANCE, 1);
+            }
+
+            world.setBlockState(pos, state, 19);
+
+            leaves.add(pos);
+            box.expandTo(new MutableBoundingBox(pos, pos));
+        }
     }
 }
