@@ -1,5 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
@@ -16,26 +18,44 @@ import java.util.Random;
 import java.util.function.Supplier;
 
 public class AvocadoLeaves extends LeavesBlock implements IForgeShearable {
-    private final Supplier<Block> nextStage;
+    private final Supplier<Block> floweringStage;
+    private final Supplier<Block> scorchedStage;
 
-    public AvocadoLeaves(Properties properties, Supplier<Block> nextStage) {
+    public AvocadoLeaves(Properties properties, Supplier<Block> floweringStage, Supplier<Block> scorchedStage) {
         super(properties);
-        this.nextStage = nextStage;
-    }
+        this.floweringStage = floweringStage;
+        this.scorchedStage = scorchedStage;
 
+    }
 
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
 
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param worldIn
-     * @param pos
-     * @param random
-     */
+    private static boolean doesWinterCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
+        String currentSeason = Season.getSeason(worldIn.getDayTime());
+
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature();
+
+        return "WINTER".equals(currentSeason) && temp < 0.74F;
+    }
+
+    public static boolean doesWarmerSeasonsCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
+        return heat == SummerHeat.ICY || heat == SummerHeat.TUNDRA_COLD || heat == SummerHeat.COOLER;
+    }
+
+    public static boolean isBiomeHeatScorching(ServerWorld worldIn, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
+        Biome biome = worldIn.getBiome(pos);
+
+        boolean isNether = biome.getCategory() == Biome.Category.NETHER;
+        boolean isSummerScorching = heat == SummerHeat.SCORCHING || heat == SummerHeat.UNBEARABLE;
+
+        return isNether || isSummerScorching;
+    }
+
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
@@ -43,16 +63,26 @@ public class AvocadoLeaves extends LeavesBlock implements IForgeShearable {
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        if (nextStage != null) {
+        if (floweringStage != null) {
             //Pattern for tropical biomes
             if ("SPRING".equals(currentSeason) && random.nextInt(25) == 0) {
 
-                BlockState newState = nextStage.get().getDefaultState()
+                BlockState newState = floweringStage.get().getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
                 worldIn.setBlockState(pos, newState, 2);
             }
+        }
 
+        //Scorching conditions
+        if (scorchedStage != null && ((doesWinterCauseFrostDamage(worldIn, pos))
+                || (doesWarmerSeasonsCauseFrostDamage(worldIn, pos))
+                || (isBiomeHeatScorching(worldIn, pos)))) {
+
+            BlockState newState = scorchedStage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+
+            worldIn.setBlockState(pos, newState, 2);
         }
     }
 

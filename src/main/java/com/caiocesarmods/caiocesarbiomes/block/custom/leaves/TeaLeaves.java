@@ -93,8 +93,8 @@ public class TeaLeaves extends LeavesBlock implements IForgeShearable {
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
         //Scorching conditions
-        if (doesWinterCauseFrostDamage(worldIn, pos) || doesWarmerSeasonsCauseFrostDamage(worldIn, pos)
-        || isBiomeHeatScorching(worldIn, pos) || isBiomeHeatScorchingWithoutSheltering(worldIn, pos)) {
+        if (scorchedStage != null && ((doesWinterCauseFrostDamage(worldIn, pos)) || (doesWarmerSeasonsCauseFrostDamage(worldIn, pos))
+        || (isBiomeHeatScorching(worldIn, pos)) || (isBiomeHeatScorchingWithoutSheltering(worldIn, pos)))) {
 
             BlockState newState = scorchedStage.get().getDefaultState()
                     .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
