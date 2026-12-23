@@ -1162,15 +1162,14 @@ public class TreeFeatures {
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> HOLLY_TREE1 = register("holly_tree1",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.ILEX_LOG),
                     new SimpleBlockStateProvider(States.HOLLY_LEAVES),
-                    new SpruceFoliagePlacer(FeatureSpread.create(2, 1), FeatureSpread.create(0, 2),
-                            FeatureSpread.create(1, 1)),
-                    new StraightTrunkPlacer(5, 2, 1),
+                    new ConicalFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 1.15F),
+                    new StraightTrunkPlacer(6, 2, 1),
                     new TwoLayerFeature(2, 0, 2))).setIgnoreVines().build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> HOLLY_TREE2 = register("holly_tree1",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.ILEX_LOG),
                     new SimpleBlockStateProvider(States.HOLLY_LEAVES),
-                    new MegaPineFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0), FeatureSpread.create(13, 4)),
-                    new StraightTrunkPlacer(10, 5, 0),
+                    new ConicalFoliagePlacer(FeatureSpread.create(4), FeatureSpread.create(0), 1.25F),
+                    new StraightTrunkPlacer(11, 5, 0),
                     new TwoLayerFeature(1, 0, 1))).setIgnoreVines().build()));
 
     //Red Oak Tree
