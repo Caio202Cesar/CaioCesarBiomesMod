@@ -1,5 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.Saplings;
 
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
+import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
@@ -142,6 +144,13 @@ public class MangoSapling extends ClimaticSapling {
         return 60;
     }
 
+    private static boolean isBiomeArid(World world, BlockPos pos) {
+        Biome biome = world.getBiome(pos);
+
+        DroughtPattern pattern = DroughtPatternRegistry.get(biome);
+        return pattern == DroughtPattern.ARID || pattern == DroughtPattern.SEMI_ARID_SUMMER_RAIN || pattern == DroughtPattern.SEMI_ARID_WINTER_RAIN;
+    }
+
     private static class MangoTree extends ClimaticBigTree {
         @Nullable
         @Override
@@ -149,11 +158,11 @@ public class MangoSapling extends ClimaticSapling {
             Biome biome = world.getBiome(blockPos);
             float temp = biome.getTemperature(blockPos);
 
-            if (temp > 0.9F) {
+            if (temp > 0.9F || !isBiomeArid(world, blockPos)) {
                 return TreeFeatures.LARGE_MANGO_TREE;
             }
 
-            //Mango trees don't get this large in subtropical biomes.
+            //Mango trees don't get this large in subtropical or arid/semi-arid biomes.
             return null;
         }
 
