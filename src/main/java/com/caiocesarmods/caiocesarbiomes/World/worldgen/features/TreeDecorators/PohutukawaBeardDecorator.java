@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators;
 
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FloweringTrees;
 import com.mojang.serialization.Codec;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.MutableBoundingBox;
@@ -40,7 +41,7 @@ public class PohutukawaBeardDecorator extends TreeDecorator {
                 if (world.isAirBlock(below)) {
                     if (rand.nextInt(2) == 0) {
                         world.setBlockState(below,
-                                TreeBlocks.POHUTUKAWA_BEARD.get().getDefaultState(), 3);
+                                FloweringTrees.POHUTUKAWA_BEARD.get().getDefaultState(), 3);
                     }
                 }
             }

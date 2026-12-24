@@ -3,6 +3,7 @@ package com.caiocesarmods.caiocesarbiomes.entity.custom;
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Evergreen;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.entity.AgeableEntity;
 import net.minecraft.entity.EntityType;
@@ -242,7 +243,7 @@ public class MediterraneanMerchantEntity extends AbstractVillagerEntity {
 
         offers.add(new MerchantOffer(
                 new ItemStack(Items.WHEAT, 10),
-                new ItemStack(TreeBlocks.HOLM_OAK_SAPLING.get(), 1),
+                new ItemStack(Evergreen.HOLM_OAK_SAPLING.get(), 1),
                 5, 20, 0.01F
         ));
 

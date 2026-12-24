@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
@@ -42,7 +43,7 @@ public class SycamoreFigBranches extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.SYCAMORE_FIG_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.SYCAMORE_FIG_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -50,7 +51,7 @@ public class SycamoreFigBranches extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.SYCAMORE_FIG_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.SYCAMORE_FIG_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -59,7 +60,7 @@ public class SycamoreFigBranches extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.SYCAMORE_FIG_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.SYCAMORE_FIG_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -67,7 +68,7 @@ public class SycamoreFigBranches extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.SYCAMORE_FIG_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.SYCAMORE_FIG_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -75,7 +76,7 @@ public class SycamoreFigBranches extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.SYCAMORE_FIG_FRUITING_BRANCHES.get()
+            worldIn.setBlockState(pos, OrchardTrees.SYCAMORE_FIG_FRUITING_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
