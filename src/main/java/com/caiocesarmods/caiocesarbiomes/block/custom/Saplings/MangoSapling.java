@@ -4,6 +4,8 @@ import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.ca
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
 
+import com.caiocesarmods.caioclimates.block.ClimaticBigTree;
+import com.caiocesarmods.caioclimates.block.Saplings.ClimaticSapling;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.SaplingBlock;
@@ -31,7 +33,7 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class MangoSapling extends SaplingBlock {
+public class MangoSapling extends ClimaticSapling {
     public MangoSapling() {
         super(new MangoSapling.BlackPoplarTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
@@ -140,21 +142,28 @@ public class MangoSapling extends SaplingBlock {
         return 60;
     }
 
-    private static class BlackPoplarTree extends BigTree {
+    private static class MangoTree extends ClimaticBigTree {
         @Nullable
         @Override
-        protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
+        protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getHugeClimaticTreeFeature(Random random, World world, BlockPos blockPos) {
+            Biome biome = world.getBiome(blockPos);
+            float temp = biome.getTemperature(blockPos);
+
+            if (temp > 0.9F) {
+                return TreeFeatures.LARGE_MANGO_TREE;
+            }
+
+            return null;
+        }
+
+        @Nullable
+        @Override
+        protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getClimaticTreeFeature(Random random, boolean b, World world, BlockPos blockPos) {
             if (random.nextInt(10) == 0) {
                 return TreeFeatures.MANGO_TREE;
             } else {
                 return TreeFeatures.MANGO_FANCY_TREE;
             }
-        }
-
-        @Nullable
-        @Override
-        protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getHugeTreeFeature(Random rand) {
-            return TreeFeatures.LARGE_MANGO_TREE;
         }
     }
 }
