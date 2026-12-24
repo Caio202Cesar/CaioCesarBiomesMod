@@ -295,7 +295,10 @@ public class OrchardTrees {
     //Fig
     public static final RegistryObject<Block> FIG_LEAVES = registerBlock("fig_leaves",
             () -> new FigLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    OrchardTrees.FIG_FRUITING_LEAVES,
+                    OrchardTrees.FIG_FALL_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> FIG_FRUITING_LEAVES = registerBlock("fig_fruiting_leaves",
             () -> new FigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -312,8 +315,11 @@ public class OrchardTrees {
                     OrchardTrees.FIG_LEAVES));
 
     public static final RegistryObject<Block> WHITE_FIG_LEAVES = registerBlock("fig_white_leaves",
-            () -> new WhiteFigLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+            () -> new FigLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    OrchardTrees.WHITE_FIG_FRUITING_LEAVES,
+                    OrchardTrees.WHITE_FIG_FALL_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> WHITE_FIG_FRUITING_LEAVES = registerBlock("fig_white_fruiting_leaves",
             () -> new FigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),

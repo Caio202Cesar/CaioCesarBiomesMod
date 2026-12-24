@@ -1,7 +1,11 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
+import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -12,25 +16,50 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
+import java.util.function.Supplier;
 
 public class FigLeaves extends LeavesBlock implements IForgeShearable {
-    public FigLeaves(Properties properties) {
-        super(properties);
+    private final Supplier<Block> fruitingStage;
+    private final Supplier<Block> fallStage;
+    private final Supplier<Block> scorchedStage;
 
+    public FigLeaves(Properties properties,
+                     Supplier<Block> fruitingStage, Supplier<Block> fallStage, Supplier<Block> scorchedStage) {
+
+        super(properties);
+        this.fruitingStage = fruitingStage;
+        this.fallStage = fallStage;
+        this.scorchedStage = scorchedStage;
     }
 
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
 
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param worldIn
-     * @param pos
-     * @param random
-     */
+    private static boolean doesWinterCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
+        String currentSeason = Season.getSeason(worldIn.getDayTime());
+
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature();
+
+        return "WINTER".equals(currentSeason) && temp < 0.5F;
+    }
+
+    public static boolean doesWarmerSeasonsCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
+        return heat == SummerHeat.ICY || heat == SummerHeat.TUNDRA_COLD;
+    }
+
+    public static boolean isBiomeHeatScorching(ServerWorld worldIn, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
+        Biome biome = worldIn.getBiome(pos);
+
+        boolean isNether = biome.getCategory() == Biome.Category.NETHER;
+        boolean isSummerScorching = heat == SummerHeat.UNBEARABLE;
+
+        return isNether || isSummerScorching;
+    }
+
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
