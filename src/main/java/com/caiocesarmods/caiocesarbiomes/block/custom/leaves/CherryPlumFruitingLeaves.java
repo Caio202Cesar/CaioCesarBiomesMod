@@ -73,7 +73,7 @@ public class CherryPlumFruitingLeaves extends LeavesBlock implements IForgeShear
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.CHERRY_PLUM_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.CHERRY_PLUM_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

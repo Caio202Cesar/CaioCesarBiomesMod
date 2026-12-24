@@ -43,7 +43,7 @@ public class PomegranateLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FLOWERING_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FLOWERING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
             return;
         }
@@ -53,7 +53,7 @@ public class PomegranateLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FALL_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FALL_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -62,7 +62,7 @@ public class PomegranateLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FALL_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FALL_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -70,7 +70,7 @@ public class PomegranateLeaves extends LeavesBlock implements IForgeShearable {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FALL_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FALL_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }

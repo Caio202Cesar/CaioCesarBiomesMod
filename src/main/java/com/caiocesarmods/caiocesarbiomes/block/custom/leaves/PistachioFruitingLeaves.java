@@ -73,7 +73,7 @@ public class PistachioFruitingLeaves extends LeavesBlock implements IForgeSheara
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.PISTACHIO_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.PISTACHIO_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

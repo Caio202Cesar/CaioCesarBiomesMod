@@ -242,13 +242,13 @@ public class DesertMerchantEntity extends AbstractVillagerEntity {
 
         offers.add(new MerchantOffer(
                 new ItemStack(Items.DIAMOND, 3),
-                new ItemStack(TreeBlocks.PISTACHIO_SAPLING.get(), 1),
+                new ItemStack(OrchardTrees.PISTACHIO_SAPLING.get(), 1),
                 5, 50, 1.5F
         ));
 
         offers.add(new MerchantOffer(
                 new ItemStack(Items.WHEAT, 10),
-                new ItemStack(TreeBlocks.MESQUITE_SAPLING.get(), 1),
+                new ItemStack(Deciduous.MESQUITE_SAPLING.get(), 1),
                 5, 20, 0.01F
         ));
 

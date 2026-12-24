@@ -73,7 +73,7 @@ public class TamarindFruitingLeaves extends LeavesBlock implements IForgeShearab
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.TAMARIND_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.TAMARIND_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

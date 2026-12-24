@@ -88,7 +88,7 @@ public class PomegranateFallFruitingLeaves extends LeavesBlock implements IForge
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FALL_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FALL_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

@@ -49,7 +49,7 @@ public class RowanFruitingLeaves extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.ROWAN_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, Deciduous.ROWAN_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
             return;
         }
@@ -59,7 +59,7 @@ public class RowanFruitingLeaves extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.ROWAN_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, Deciduous.ROWAN_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -67,7 +67,7 @@ public class RowanFruitingLeaves extends LeavesBlock implements IForgeShearable 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.ROWAN_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, Deciduous.ROWAN_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
@@ -83,7 +83,7 @@ public class RowanFruitingLeaves extends LeavesBlock implements IForgeShearable 
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.ROWAN_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, Deciduous.ROWAN_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

@@ -50,7 +50,7 @@ public class PomegranateFruitingLeaves extends LeavesBlock implements IForgeShea
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -59,7 +59,7 @@ public class PomegranateFruitingLeaves extends LeavesBlock implements IForgeShea
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -67,7 +67,7 @@ public class PomegranateFruitingLeaves extends LeavesBlock implements IForgeShea
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
@@ -84,7 +84,7 @@ public class PomegranateFruitingLeaves extends LeavesBlock implements IForgeShea
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
@@ -100,7 +100,7 @@ public class PomegranateFruitingLeaves extends LeavesBlock implements IForgeShea
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.POMEGRANATE_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.POMEGRANATE_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

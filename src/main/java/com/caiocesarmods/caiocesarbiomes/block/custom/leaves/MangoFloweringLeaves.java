@@ -109,7 +109,7 @@ public class MangoFloweringLeaves extends LeavesBlock implements IForgeShearable
     private void setFruiting(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.MANGO_FRUITING_LEAVES.get()
+                OrchardTrees.MANGO_FRUITING_LEAVES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),
@@ -120,7 +120,7 @@ public class MangoFloweringLeaves extends LeavesBlock implements IForgeShearable
     private void setNormal(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.MANGO_LEAVES.get()
+                OrchardTrees.MANGO_LEAVES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),

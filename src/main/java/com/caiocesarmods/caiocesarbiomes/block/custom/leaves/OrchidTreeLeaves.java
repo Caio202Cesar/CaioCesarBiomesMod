@@ -100,13 +100,13 @@ public class OrchidTreeLeaves extends LeavesBlock implements IForgeShearable {
         //Pattern for tropical climates
         if (temp >= 0.9F && "SUMMER".equals(currentSeason) && random.nextInt(35) == 0) {
 
-            worldIn.setBlockState(pos, TreeBlocks.ORCHID_TREE_FLOWERING_BRANCHES.get()
+            worldIn.setBlockState(pos, FloweringTrees.ORCHID_TREE_FLOWERING_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
         if (temp >= 0.9F && "FALL".equals(currentSeason) && random.nextInt(5) == 0) {
 
-            worldIn.setBlockState(pos, TreeBlocks.ORCHID_TREE_FLOWERING_BRANCHES.get()
+            worldIn.setBlockState(pos, FloweringTrees.ORCHID_TREE_FLOWERING_BRANCHES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }
@@ -114,7 +114,7 @@ public class OrchidTreeLeaves extends LeavesBlock implements IForgeShearable {
     private void setDeciduous(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.ORCHID_TREE_BRANCHES.get()
+                FloweringTrees.ORCHID_TREE_BRANCHES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),
@@ -125,7 +125,7 @@ public class OrchidTreeLeaves extends LeavesBlock implements IForgeShearable {
     private void setNormal(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.ORCHID_TREE_LEAVES.get()
+                FloweringTrees.ORCHID_TREE_LEAVES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),
@@ -136,7 +136,7 @@ public class OrchidTreeLeaves extends LeavesBlock implements IForgeShearable {
     private void setWinterFlowering(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.ORCHID_TREE_FLOWERING_BRANCHES.get()
+                FloweringTrees.ORCHID_TREE_FLOWERING_BRANCHES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),

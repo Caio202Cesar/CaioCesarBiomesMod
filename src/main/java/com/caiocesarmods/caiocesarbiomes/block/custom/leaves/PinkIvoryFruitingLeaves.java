@@ -164,7 +164,7 @@ public class PinkIvoryFruitingLeaves extends LeavesBlock implements IForgeSheara
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.PINK_IVORY_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, Deciduous.PINK_IVORY_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

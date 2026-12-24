@@ -67,7 +67,7 @@ public class ElderberryFruitingLeaves extends LeavesBlock implements IForgeShear
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.ELDERBERRY_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, FloweringTrees.ELDERBERRY_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
             return;
         }
@@ -76,7 +76,7 @@ public class ElderberryFruitingLeaves extends LeavesBlock implements IForgeShear
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            worldIn.setBlockState(pos, TreeBlocks.ELDERBERRY_FALL_FRUITING_LEAVES.get()
+            worldIn.setBlockState(pos, FloweringTrees.ELDERBERRY_FALL_FRUITING_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }

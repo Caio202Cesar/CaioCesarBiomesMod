@@ -236,7 +236,7 @@ public class MediterraneanMerchantEntity extends AbstractVillagerEntity {
 
         offers.add(new MerchantOffer(
                 new ItemStack(Items.WHEAT, 25),
-                new ItemStack(TreeBlocks.FIG_SAPLING.get(), 1),
+                new ItemStack(OrchardTrees.FIG_SAPLING.get(), 1),
                 3, 20, 0.3F
         ));
 

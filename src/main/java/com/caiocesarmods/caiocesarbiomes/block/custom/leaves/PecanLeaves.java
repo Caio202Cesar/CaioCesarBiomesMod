@@ -28,7 +28,7 @@ public class PecanLeaves extends LeavesBlock implements IForgeShearable {
     private void setNormal(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.PECAN_LEAVES.get()
+                OrchardTrees.PECAN_LEAVES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),
@@ -39,7 +39,7 @@ public class PecanLeaves extends LeavesBlock implements IForgeShearable {
     private void setFruiting(ServerWorld world, BlockPos pos, int distance, boolean persistent) {
         world.setBlockState(
                 pos,
-                TreeBlocks.PECAN_FRUITING_LEAVES.get()
+                OrchardTrees.PECAN_FRUITING_LEAVES.get()
                         .getDefaultState()
                         .with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent),
@@ -82,20 +82,20 @@ public class PecanLeaves extends LeavesBlock implements IForgeShearable {
         //Pattern for subtropical biomes
         if (temp < 0.89F && temp > 0.8F && "FALL".equals(currentSeason) && random.nextInt(45) == 0) {
 
-            worldIn.setBlockState(pos, TreeBlocks.PECAN_FALL_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.PECAN_FALL_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
         //Pattern for temperate biomes
         if (temp < 0.79F && "FALL".equals(currentSeason) && random.nextInt(25) == 0) {
 
-            worldIn.setBlockState(pos, TreeBlocks.PECAN_FALL_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.PECAN_FALL_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
         if ("WINTER".equals(currentSeason) && random.nextInt(2) == 0) {
 
-            worldIn.setBlockState(pos, TreeBlocks.PECAN_FALL_LEAVES.get()
+            worldIn.setBlockState(pos, OrchardTrees.PECAN_FALL_LEAVES.get()
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
     }

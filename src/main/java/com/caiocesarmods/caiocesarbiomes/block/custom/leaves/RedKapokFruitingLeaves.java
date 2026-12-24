@@ -170,7 +170,7 @@ public class RedKapokFruitingLeaves extends LeavesBlock implements IForgeShearab
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.RED_KAPOK_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, FloweringTrees.RED_KAPOK_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 

@@ -2613,11 +2613,11 @@ public class TreeFeatures {
         protected static final BlockState CASTANOPSIS_LEAVES = Evergreen.CASTANOPSIS_LEAVES.get().getDefaultState();
 
         //protected static final BlockState JAPANESE_EVERGREEN_OAK_LOG = ModWood.JAPANESE_EVERGREEN_OAK_LOG.get().getDefaultState();
-        //protected static final BlockState JAPANESE_EVERGREEN_OAK_LEAVES = TreeBlocks.JAPANESE_EVERGREEN_OAK_LEAVES.get().getDefaultState();
+        //protected static final BlockState JAPANESE_EVERGREEN_OAK_LEAVES = Evergreen.JAPANESE_EVERGREEN_OAK_LEAVES.get().getDefaultState();
 
         protected static final BlockState ANNONA_LOG = ModWood.ANNONA_LOG.get().getDefaultState();
         protected static final BlockState SUGAR_APPLE_LEAVES = OrchardTrees.SUGAR_APPLE_LEAVES.get().getDefaultState();
-        //protected static final BlockState PAWPAW_LEAVES = TreeBlocks.PAWPAW_LEAVES.get().getDefaultState();
+        //protected static final BlockState PAWPAW_LEAVES = OrchardTrees.PAWPAW_LEAVES.get().getDefaultState();
 
         protected static final BlockState COLIHUE_BAMBOO_LOG = ModWood.COLIHUE_BAMBOO_BLOCK.get().getDefaultState();
         protected static final BlockState COLIHUE_BAMBOO_LEAVES = Evergreen.COLIHUE_BAMBOO_LEAVES.get().getDefaultState();

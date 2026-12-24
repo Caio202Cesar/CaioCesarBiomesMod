@@ -88,7 +88,7 @@ public class PersimmonFallFruitingLeaves extends LeavesBlock implements IForgeSh
 
             worldIn.addEntity(itemEntity);
 
-            worldIn.setBlockState(pos, TreeBlocks.PERSIMMON_FALL_LEAVES.get().getDefaultState());
+            worldIn.setBlockState(pos, OrchardTrees.PERSIMMON_FALL_LEAVES.get().getDefaultState());
 
             worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
 
