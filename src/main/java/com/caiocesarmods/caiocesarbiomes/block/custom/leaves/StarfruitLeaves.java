@@ -48,7 +48,7 @@ public class StarfruitLeaves extends LeavesBlock implements IForgeShearable {
         }
 
         // Pattern for subtropical biomes
-        if (temp <= 0.89F && "SPRING".equals(currentSeason) && random.nextInt(65) == 0) {
+        if (temp < 0.89F && "SPRING".equals(currentSeason) && random.nextInt(65) == 0) {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
@@ -56,7 +56,7 @@ public class StarfruitLeaves extends LeavesBlock implements IForgeShearable {
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
-        if (temp <= 0.89F && "SUMMER".equals(currentSeason) && random.nextInt(35) == 0) {
+        if (temp < 0.89F && "SUMMER".equals(currentSeason) && random.nextInt(35) == 0) {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
@@ -64,7 +64,7 @@ public class StarfruitLeaves extends LeavesBlock implements IForgeShearable {
                     .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
 
-        if (temp <= 0.89F && "FALL".equals(currentSeason) && random.nextInt(115) == 0) {
+        if (temp < 0.89F && "FALL".equals(currentSeason) && random.nextInt(115) == 0) {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
@@ -73,7 +73,7 @@ public class StarfruitLeaves extends LeavesBlock implements IForgeShearable {
         }
 
         //Zone 9 only
-        if (temp <= 0.84F && "WINTER".equals(currentSeason) && random.nextInt(25) == 0) {
+        if (temp < 0.84F && "WINTER".equals(currentSeason) && random.nextInt(25) == 0) {
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 

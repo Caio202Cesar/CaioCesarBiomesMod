@@ -299,7 +299,9 @@ public class OrchardTrees {
     public static final RegistryObject<Block> FIG_FRUITING_LEAVES = registerBlock("fig_fruiting_leaves",
             () -> new FigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    OrchardTrees.FIG_LEAVES)); //don't use normal TemperateCropBlock because it drops latex too
+                    OrchardTrees.FIG_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    ModItems.FIG)); //don't use normal TemperateCropBlock because it drops latex too
     public static final RegistryObject<Block> FIG_FALL_LEAVES = registerBlock("fig_fall_leaves",
             () -> new FigFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -313,9 +315,11 @@ public class OrchardTrees {
             () -> new WhiteFigLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
     public static final RegistryObject<Block> WHITE_FIG_FRUITING_LEAVES = registerBlock("fig_white_fruiting_leaves",
-            () -> new WhiteFigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new FigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    OrchardTrees.WHITE_FIG_LEAVES));
+                    OrchardTrees.WHITE_FIG_LEAVES,
+                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    ModItems.WHITE_FIG));
     public static final RegistryObject<Block> WHITE_FIG_FALL_LEAVES = registerBlock("fig_white_fall_leaves",
             () -> new WhiteFigFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),

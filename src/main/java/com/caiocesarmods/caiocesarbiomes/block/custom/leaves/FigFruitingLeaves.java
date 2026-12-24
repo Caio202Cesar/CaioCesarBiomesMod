@@ -1,6 +1,8 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import it.unimi.dsi.fastutil.objects.Object2ReferenceOpenCustomHashMap;
@@ -9,6 +11,7 @@ import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.entity.item.ItemEntity;
 import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.*;
 import net.minecraft.util.math.BlockPos;
@@ -24,25 +27,46 @@ import java.util.function.Supplier;
 
 public class FigFruitingLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> nextStage;
+    private final Supplier<Block> scorchedStage;
+    private final Supplier<Item> fruitItem;
 
-    public FigFruitingLeaves(Properties properties, Supplier<Block> nextStage) {
+    public FigFruitingLeaves(Properties properties, Supplier<Block> nextStage, Supplier<Block> scorchedStage,
+                             Supplier<Item> fruitItem) {
         super(properties);
         this.nextStage = nextStage;
-    }
+        this.scorchedStage = scorchedStage;
+        this.fruitItem = fruitItem;
 
+    }
 
     public boolean ticksRandomly(BlockState state) {
         return true;
     }
 
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param worldIn
-     * @param pos
-     * @param random
-     */
+    private static boolean doesWinterCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
+        String currentSeason = Season.getSeason(worldIn.getDayTime());
+
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature();
+
+        return "WINTER".equals(currentSeason) && temp < 0.5F;
+    }
+
+    public static boolean doesWarmerSeasonsCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
+        return heat == SummerHeat.ICY || heat == SummerHeat.TUNDRA_COLD;
+    }
+
+    public static boolean isBiomeHeatScorching(ServerWorld worldIn, BlockPos pos) {
+        SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
+        Biome biome = worldIn.getBiome(pos);
+
+        boolean isNether = biome.getCategory() == Biome.Category.NETHER;
+        boolean isSummerScorching = heat == SummerHeat.UNBEARABLE;
+
+        return isNether || isSummerScorching;
+    }
+
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
@@ -50,116 +74,42 @@ public class FigFruitingLeaves extends LeavesBlock implements IForgeShearable {
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        //Pattern for tropical climates
-        if (temp > 0.9F && "SPRING".equals(currentSeason) && nextStage != null && random.nextInt(25) == 0) {
-
-            int dropCount = 1;
-
-            ItemStack itemStack = new ItemStack(ModItems.FIG.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
-
-        if (temp > 0.9F && "SUMMER".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
-
-            int dropCount = 1;
-
-            ItemStack itemStack = new ItemStack(ModItems.FIG.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
-
-        if (temp > 0.9F && "FALL".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
-
-            int dropCount = 1;
-
-            ItemStack itemStack = new ItemStack(ModItems.FIG.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
         //Pattern for temperate climates
-        if (temp < 0.89F && "FALL".equals(currentSeason) && nextStage != null && random.nextInt(10) == 0) {
+        if (nextStage != null) {
+            if (!"SUMMER".equals(currentSeason) && random.nextInt(10) == 0) {
 
-            int dropCount = 1;
+                Item item = fruitItem.get();
 
-            ItemStack itemStack = new ItemStack(ModItems.FIG.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
+                ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5,
+                        item.getDefaultInstance());
+                worldIn.addEntity(itemEntity);
 
             BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
+
+            }
         }
 
-        if (temp < 0.89F && "WINTER".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
+        if (scorchedStage != null && ((doesWinterCauseFrostDamage(worldIn, pos)) || (doesWarmerSeasonsCauseFrostDamage(worldIn, pos))
+                || (isBiomeHeatScorching(worldIn, pos)))) {
 
-            int dropCount = 1;
-
-            ItemStack itemStack = new ItemStack(ModItems.FIG.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            BlockState newState = scorchedStage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
         }
 
-        if (temp < 0.89F && "SPRING".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
-
-            int dropCount = 1;
-
-            ItemStack itemStack = new ItemStack(ModItems.FIG.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
-
-            worldIn.setBlockState(pos, newState, 2);
-        }
     }
 
     @Override
     public ActionResultType onBlockActivated(BlockState state, World worldIn, BlockPos pos, PlayerEntity player, Hand handIn, BlockRayTraceResult hit) {
         if (!worldIn.isRemote) {
 
-            ItemStack fruit = new ItemStack(ModItems.FIG.get());
+            ItemStack fruit = new ItemStack(fruitItem.get());
             ItemStack latex = new ItemStack(ModItems.FICUS_LATEX.get());
 
             ItemEntity fruitEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, fruit);
