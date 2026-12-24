@@ -329,11 +329,11 @@ public class OrchardTrees {
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
                     ModItems.WHITE_FIG));
     public static final RegistryObject<Block> WHITE_FIG_FALL_LEAVES = registerBlock("fig_white_fall_leaves",
-            () -> new WhiteFigFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new FigFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     OrchardTrees.WHITE_FIG_BRANCHES));
     public static final RegistryObject<Block> WHITE_FIG_BRANCHES = registerBlock("fig_white_branches",
-            () -> new WhiteFigWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new FigWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     OrchardTrees.WHITE_FIG_LEAVES));
     public static final RegistryObject<Block> FIG_SAPLING = registerBlock("fig_sapling",

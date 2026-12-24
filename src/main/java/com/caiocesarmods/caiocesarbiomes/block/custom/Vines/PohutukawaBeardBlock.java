@@ -1,19 +1,14 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.Vines;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.FloweringTrees;
 import net.minecraft.block.*;
-import net.minecraft.client.renderer.RenderType;
-import net.minecraft.client.renderer.RenderTypeLookup;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
 import net.minecraft.world.IWorld;
 import net.minecraft.world.IWorldReader;
 import net.minecraft.world.World;
-import net.minecraft.world.biome.Biome;
 import net.minecraft.world.server.ServerWorld;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 
 import java.util.Random;
 
@@ -30,7 +25,7 @@ public class PohutukawaBeardBlock extends Block implements IGrowable {
 
             // Check if the space below is air
             if (belowState.isAir()) {
-                world.setBlockState(belowPos, TreeBlocks.POHUTUKAWA_BEARD.get().getDefaultState(), 2);
+                world.setBlockState(belowPos, FloweringTrees.POHUTUKAWA_BEARD.get().getDefaultState(), 2);
             }
         }
     }
@@ -55,9 +50,9 @@ public class PohutukawaBeardBlock extends Block implements IGrowable {
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
 
-        return above.getBlock() == TreeBlocks.POHUTUKAWA_LEAVES.get()
-                || above.getBlock() == TreeBlocks.POHUTUKAWA_FLOWERING_LEAVES.get()
-                || above.getBlock() == TreeBlocks.POHUTUKAWA_BEARD.get();
+        return above.getBlock() == FloweringTrees.POHUTUKAWA_LEAVES.get()
+                || above.getBlock() == FloweringTrees.POHUTUKAWA_FLOWERING_LEAVES.get()
+                || above.getBlock() == FloweringTrees.POHUTUKAWA_BEARD.get();
     }
 
     @Override
@@ -74,7 +69,7 @@ public class PohutukawaBeardBlock extends Block implements IGrowable {
     public void grow(ServerWorld worldIn, Random rand, BlockPos pos, BlockState state) {
         BlockPos down = pos.down();
         if (worldIn.isAirBlock(down)) {
-            worldIn.setBlockState(down, TreeBlocks.POHUTUKAWA_BEARD.get().getDefaultState(), 2);
+            worldIn.setBlockState(down, FloweringTrees.POHUTUKAWA_BEARD.get().getDefaultState(), 2);
         }
     }
 
