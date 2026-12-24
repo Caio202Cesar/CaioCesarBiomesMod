@@ -10,6 +10,7 @@ import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousBranches;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousFallLeaves;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -182,8 +183,10 @@ public class Conifers {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Conifers.LARCH_FALL_LEAVES,
+                    null,
                     ModBlocks.SCORCHED_CONIFER_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 1));
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 1,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.WARM, false));
     public static final RegistryObject<Block> LARCH_FALL_LEAVES = registerBlock("larch_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
