@@ -35,7 +35,7 @@ import java.util.Random;
 
 public class MangoSapling extends ClimaticSapling {
     public MangoSapling() {
-        super(new MangoSapling.BlackPoplarTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+        super(new MangoTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
@@ -153,6 +153,7 @@ public class MangoSapling extends ClimaticSapling {
                 return TreeFeatures.LARGE_MANGO_TREE;
             }
 
+            //Mango trees don't get this large in subtropical biomes.
             return null;
         }
 
