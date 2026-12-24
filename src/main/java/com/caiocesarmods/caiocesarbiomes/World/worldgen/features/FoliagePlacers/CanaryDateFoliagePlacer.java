@@ -1,7 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers;
 
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.block.BlockState;

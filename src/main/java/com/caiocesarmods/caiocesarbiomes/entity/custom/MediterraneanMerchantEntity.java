@@ -1,7 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.entity.custom;
 
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
-import com.caiocesarmods.caiocesarbiomes.block.TreeBlocks;
+
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Evergreen;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.entity.AgeableEntity;
