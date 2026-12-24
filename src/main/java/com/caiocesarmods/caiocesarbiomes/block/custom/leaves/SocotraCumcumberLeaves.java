@@ -65,26 +65,15 @@ public class SocotraCumcumberLeaves extends LeavesBlock implements IForgeShearab
             }
 
             //Subtropical response for cold
-        }
+            if (temp < 0.89F && (("WINTER".equals(currentSeason) && random.nextInt(15) == 0) ||
+                    ("LATE_FALL".equals(currentPhase) && random.nextInt(35) == 0))) {
 
-            DroughtPattern pattern = DroughtPatternRegistry.get(biome);
-
-            if (pattern == null) {
-                return;
-            }
-
-            float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-            float dryness = 1.0F - rainChance;
-
-            if (dryness > 0.85F && random.nextFloat() < dryness) {
-
-                BlockState newState = dryTropicalStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
+                BlockState newState = dryStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent);
 
                 worldIn.setBlockState(pos, newState, 2);
             }
         }
-
     }
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
