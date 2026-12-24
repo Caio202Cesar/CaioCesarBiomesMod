@@ -298,6 +298,7 @@ public class OrchardTrees {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     OrchardTrees.FIG_FRUITING_LEAVES,
                     OrchardTrees.FIG_FALL_LEAVES,
+                    OrchardTrees.FIG_BRANCHES,
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> FIG_FRUITING_LEAVES = registerBlock("fig_fruiting_leaves",
             () -> new FigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
@@ -319,6 +320,7 @@ public class OrchardTrees {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     OrchardTrees.WHITE_FIG_FRUITING_LEAVES,
                     OrchardTrees.WHITE_FIG_FALL_LEAVES,
+                    OrchardTrees.WHITE_FIG_BRANCHES,
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES));
     public static final RegistryObject<Block> WHITE_FIG_FRUITING_LEAVES = registerBlock("fig_white_fruiting_leaves",
             () -> new FigFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
