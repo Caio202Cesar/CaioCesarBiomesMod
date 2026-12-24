@@ -4,7 +4,6 @@ import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
-import com.caiocesarmods.caioclimates.block.ModBlocks;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
@@ -18,12 +17,12 @@ import net.minecraftforge.common.IForgeShearable;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class SocotraCumcumberLeaves extends LeavesBlock implements IForgeShearable {
+public class SocotraCucumberLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> dryStage;
     private final Supplier<Block> scorchedStage;
 
-    public SocotraCumcumberLeaves(Properties properties, Supplier<Block> dryStage,
-                                  Supplier<Block> scorchedStage) {
+    public SocotraCucumberLeaves(Properties properties, Supplier<Block> dryStage,
+                                 Supplier<Block> scorchedStage) {
         super(properties);
         this.dryStage = dryStage;
         this.scorchedStage = scorchedStage;
