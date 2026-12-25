@@ -1597,9 +1597,9 @@ public class TreeFeatures {
                     .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)))).build()));
 
     //Ginkgo
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CONIC_GINKGO_TREE = register("conic_ginkgo_tree",
-            ModFeature.GINKGO_TREE_FEATURE.get()
-                    .withConfiguration((new BaseTreeFeatureConfig.Builder(
+    public static final ConfiguredFeature<?, ?> CONIC_GINKGO_TREE = register("conic_ginkgo_tree",
+            ModFeature.DIOECIOUS_TREE.get().withConfiguration((
+                    new BaseTreeFeatureConfig.Builder(
                             new SimpleBlockStateProvider(States.GINKGO_LOG),
                             new SimpleBlockStateProvider(States.GINKGO_LEAVES),
                             new SpruceFoliagePlacer(FeatureSpread.create(2, 1),

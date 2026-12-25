@@ -9,20 +9,11 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public class ModFeature {
-
     public static final DeferredRegister<Feature<?>> FEATURES =
-            DeferredRegister.create(
-                    ForgeRegistries.FEATURES,
-                    CaioCesarBiomesMod.MOD_ID
-            );
+            DeferredRegister.create(ForgeRegistries.FEATURES, CaioCesarBiomesMod.MOD_ID);
 
     public static final RegistryObject<Feature<BaseTreeFeatureConfig>>
-            DIOECIOUS_TREE = FEATURES.register(
-            "dioecious_tree",
-            DioeciousTreeFeature::new
-    );
+            DIOECIOUS_TREE = FEATURES.register("dioecious_tree", DioeciousTreeFeature::new);
 
-    public static void register(IEventBus eventBus) {
-        FEATURES.register(eventBus);
-    }
+    public static void register(IEventBus eventBus) {FEATURES.register(eventBus);}
 }
