@@ -1,6 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree.DioeciousTreeFeature;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TrunkPlacers.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.*;
@@ -1597,12 +1598,14 @@ public class TreeFeatures {
 
     //Ginkgo
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CONIC_GINKGO_TREE = register("conic_ginkgo_tree",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.GINKGO_LOG),
-                    new SimpleBlockStateProvider(States.GINKGO_LEAVES),
-                    new SpruceFoliagePlacer(FeatureSpread.create(2, 1),
-                            FeatureSpread.create(0, 2), FeatureSpread.create(1, 1)),
-                    new StraightTrunkPlacer(5, 5, 1),
-                    new TwoLayerFeature(2, 0, 2))).build()));
+            DioeciousTreeFeature.GINKGO_TREE_FEATURE.get()
+                    .withConfiguration((new BaseTreeFeatureConfig.Builder(
+                            new SimpleBlockStateProvider(States.GINKGO_LOG),
+                            new SimpleBlockStateProvider(States.GINKGO_LEAVES),
+                            new SpruceFoliagePlacer(FeatureSpread.create(2, 1),
+                                    FeatureSpread.create(0, 2), FeatureSpread.create(1, 1)),
+                            new StraightTrunkPlacer(5, 5, 1),
+                            new TwoLayerFeature(2, 0, 2))).build()));
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> GINKGO_FANCY_TREE = register("ginkgo_fancy_tree",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.GINKGO_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.GINKGO_LEAVES),
