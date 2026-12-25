@@ -750,10 +750,6 @@ public class ModItems {
             () -> new SignItem(new Item.Properties().maxStackSize(16).group(ModItemGroup.WOOD),
                     ModWood.LIGHTWOOD_SIGN.get(), ModWood.LIGHTWOOD_WALL_SIGN.get()));
 
-    /*
-    public static final RegistryObject<Item> ASPEN_SAPLING_ITEM =
-            ITEMS.register("aspen_sapling", () -> new BlockItem(Deciduous.ASPEN_SAPLING.get(),
-                    new Item.Properties().group(ModItemGroup.TREES)));*/
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
