@@ -475,10 +475,15 @@ public class Deciduous {
                     doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.VINE),
                     SummerHeat.MILD, SummerHeat.SCORCHING));
     public static final RegistryObject<Block> SOCOTRA_CUCUMBER_BRANCHES = registerBlock("socotra_cucumber_branches",
-            SocotraCumcumberBranches::new);
+            () -> new SocotraCucumberBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.SOCOTRA_CUCUMBER_LEAVES,
+                    ModBlocks.DEAD_UPSIDE_DOWN_BRANCHES,
+                    SummerHeat.MILD, SummerHeat.SCORCHING));
     public static final RegistryObject<Block> SOCOTRA_CUCUMBER_BRANCHES_VINE = registerBlock("socotra_cucumber_branches_vine",
             () -> new SocotraCucumberBranchesVineBlock(AbstractBlock.Properties.create(Material.PLANTS, MaterialColor.GREEN_TERRACOTTA).tickRandomly().
-                    doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.VINE)));
+                    doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.VINE),
+                    SummerHeat.MILD, SummerHeat.SCORCHING));
     public static final RegistryObject<Block> SOCOTRA_CUCUMBER_SAPLING = registerBlock("socotra_cucumber_sapling",
             SocotraCucumberSapling::new);
     @SuppressWarnings("deprecation")
