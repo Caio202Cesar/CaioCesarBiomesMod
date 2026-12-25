@@ -4,6 +4,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeGender;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.GinkgoLeaves;
 import net.minecraft.block.BlockState;
+import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.ISeedReader;
 import net.minecraft.world.gen.ChunkGenerator;
@@ -23,8 +24,7 @@ public class GinkgoTreeFeature extends Feature<BaseTreeFeatureConfig> {
         TreeGender gender = rand.nextBoolean() ? TreeGender.FEMALE : TreeGender.MALE;
 
         BlockState leaves = Deciduous.GINKGO_LEAVES.get()
-                .getDefaultState()
-                .with(GinkgoLeaves.GENDER, gender);
+                .getDefaultState().with(GinkgoLeaves.GENDER, gender);
 
         BaseTreeFeatureConfig genderConfig =
                 new BaseTreeFeatureConfig.Builder(
