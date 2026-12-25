@@ -199,21 +199,29 @@ public class Deciduous {
                     SummerHeat.COOLER, SummerHeat.SCORCHING, false));
     //Only produced by female trees
     public static final RegistryObject<Block> GINKGO_FRUITING_LEAVES = registerBlock("ginkgo_fruiting_leaves",
-            () -> new GinkgoFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    Deciduous.GINKGO_FALL_LEAVES,
+                    Deciduous.GINKGO_FALL_FRUITING_LEAVES,
                     ModItems.GINKGO_FRUIT,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
                     SummerHeat.COOLER, SummerHeat.SCORCHING, false));
     public static final RegistryObject<Block> GINKGO_FALL_LEAVES = registerBlock("ginkgo_fall_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.GINKGO_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
                     SummerHeat.COOLER, SummerHeat.SCORCHING, false));
+    public static final RegistryObject<Block> GINKGO_FALL_FRUITING_LEAVES = registerBlock("ginkgo_fall_fruiting_leaves",
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.GINKGO_BRANCHES,
+                    ModItems.GINKGO_FRUIT,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, true));
     public static final RegistryObject<Block> GINKGO_BRANCHES = registerBlock("ginkgo_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
