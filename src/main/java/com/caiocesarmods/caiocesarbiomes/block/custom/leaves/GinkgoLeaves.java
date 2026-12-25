@@ -83,9 +83,12 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
         boolean nether = biome.getCategory() == Biome.Category.NETHER;
 
-        if ((state.get(GENDER) == TreeGender.FEMALE) && "SUMMER".equals(currentSeason)) {
+        if ((state.get(TreeProperties.GENDER) == TreeGender.FEMALE)
+                && "SUMMER".equals(currentSeason)) {
+
             worldIn.setBlockState(pos, Deciduous.GINKGO_FRUITING_LEAVES.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
+
         }
 
         //super.randomTick(state, worldIn, pos, random);

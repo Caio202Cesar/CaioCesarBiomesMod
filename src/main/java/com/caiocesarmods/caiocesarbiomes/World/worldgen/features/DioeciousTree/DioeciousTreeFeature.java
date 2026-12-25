@@ -11,10 +11,10 @@ import net.minecraft.world.gen.feature.Feature;
 
 import java.util.Random;
 
-public class DioeciousTreeFeature extends Feature<DioeciousTreeFeatureConfig> {
+public class DioeciousTreeFeature extends Feature<BaseTreeFeatureConfig> {
 
     public DioeciousTreeFeature() {
-        super(DioeciousTreeFeatureConfig.CODEC);
+        super(BaseTreeFeatureConfig.CODEC);
     }
 
     @Override
@@ -23,16 +23,16 @@ public class DioeciousTreeFeature extends Feature<DioeciousTreeFeatureConfig> {
             ChunkGenerator generator,
             Random rand,
             BlockPos pos,
-            DioeciousTreeFeatureConfig config) {
+            BaseTreeFeatureConfig config) {
 
         TreeGender gender = rand.nextBoolean()
                 ? TreeGender.FEMALE
                 : TreeGender.MALE;
 
         BlockState leaves = config.leavesProvider.getBlockState(rand, pos)
-                .with(config.genderProperty, gender);
+                .with(TreeProperties.GENDER, gender);
 
-        BaseTreeFeatureConfig treeConfig =
+        BaseTreeFeatureConfig genderConfig =
                 new BaseTreeFeatureConfig.Builder(
                         config.trunkProvider,
                         new SimpleBlockStateProvider(leaves),
@@ -45,11 +45,7 @@ public class DioeciousTreeFeature extends Feature<DioeciousTreeFeatureConfig> {
                         .build();
 
         return Feature.TREE.generate(
-                reader,
-                generator,
-                rand,
-                pos,
-                treeConfig
+                reader, generator, rand, pos, genderConfig
         );
     }
 }
