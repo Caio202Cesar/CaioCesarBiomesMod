@@ -1,21 +1,55 @@
 package com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree;
 
-import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeGender;
+import net.minecraft.block.BlockState;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.ISeedReader;
+import net.minecraft.world.gen.ChunkGenerator;
+import net.minecraft.world.gen.blockstateprovider.SimpleBlockStateProvider;
 import net.minecraft.world.gen.feature.BaseTreeFeatureConfig;
 import net.minecraft.world.gen.feature.Feature;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.RegistryObject;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.ForgeRegistries;
 
-public class DioeciousTreeFeature {
-    public static final DeferredRegister<Feature<?>> FEATURES =
-            DeferredRegister.create(ForgeRegistries.FEATURES, CaioCesarBiomesMod.MOD_ID);
+import java.util.Random;
 
-    public static final RegistryObject<Feature<BaseTreeFeatureConfig>> GINKGO_TREE_FEATURE =
-            FEATURES.register("ginkgo_tree_feature", GinkgoTreeFeature::new);
+public class DioeciousTreeFeature extends Feature<DioeciousTreeFeatureConfig> {
 
-    public static void register(IEventBus eventBus) {
-        FEATURES.register(eventBus);
+    public DioeciousTreeFeature() {
+        super(DioeciousTreeFeatureConfig.CODEC);
+    }
+
+    @Override
+    public boolean generate(
+            ISeedReader reader,
+            ChunkGenerator generator,
+            Random rand,
+            BlockPos pos,
+            DioeciousTreeFeatureConfig config) {
+
+        TreeGender gender = rand.nextBoolean()
+                ? TreeGender.FEMALE
+                : TreeGender.MALE;
+
+        BlockState leaves = config.leavesProvider.getBlockState(rand, pos)
+                .with(config.genderProperty, gender);
+
+        BaseTreeFeatureConfig treeConfig =
+                new BaseTreeFeatureConfig.Builder(
+                        config.trunkProvider,
+                        new SimpleBlockStateProvider(leaves),
+                        config.foliagePlacer,
+                        config.trunkPlacer,
+                        config.minimumSize
+                )
+                        .setIgnoreVines()
+                        .setHeightmap(config.heightmap)
+                        .build();
+
+        return Feature.TREE.generate(
+                reader,
+                generator,
+                rand,
+                pos,
+                treeConfig
+        );
     }
 }

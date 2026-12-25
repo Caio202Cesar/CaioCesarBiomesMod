@@ -1,7 +1,7 @@
 package com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features;
 
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
-import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree.DioeciousTreeFeature;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree.ModFeature;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TrunkPlacers.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.*;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.*;
@@ -1598,7 +1598,7 @@ public class TreeFeatures {
 
     //Ginkgo
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CONIC_GINKGO_TREE = register("conic_ginkgo_tree",
-            DioeciousTreeFeature.GINKGO_TREE_FEATURE.get()
+            ModFeature.GINKGO_TREE_FEATURE.get()
                     .withConfiguration((new BaseTreeFeatureConfig.Builder(
                             new SimpleBlockStateProvider(States.GINKGO_LOG),
                             new SimpleBlockStateProvider(States.GINKGO_LEAVES),

@@ -20,7 +20,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.Lush
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.TussockTundraBeach;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.TundraBiomes.TussockTundraBiome;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.ModBiomeRelationships;
-import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree.DioeciousTreeFeature;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree.ModFeature;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.ModFoliagePlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.ModTreeDecorators;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.gen.ModBiomeGeneration;
@@ -90,7 +90,7 @@ public class CaioCesarBiomesMod
         MiscBlocks.register(eventBus);
         ModTreeDecorators.register(eventBus);
 
-        DioeciousTreeFeature.register(eventBus);
+        ModFeature.register(eventBus);
 
         ModEffects.register(eventBus);
         ModPotions.register(eventBus);

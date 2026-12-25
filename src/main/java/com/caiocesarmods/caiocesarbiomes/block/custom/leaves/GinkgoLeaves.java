@@ -1,5 +1,6 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree.TreeProperties;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeGender;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
@@ -30,9 +31,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
     private final SummerHeat minSummerHeat;
     private final SummerHeat maxSummerHeat;
 
-    public static final EnumProperty<TreeGender> GENDER =
-            EnumProperty.create("gender", TreeGender.class);
-
     public GinkgoLeaves(Properties properties, Supplier<Block> fallStage, Supplier<Block> leafBurning,
                                     BiPredicate<ServerWorld, BlockPos> winterDamageZone,
                                     SummerHeat minSummerHeat, SummerHeat maxSummerHeat) {
@@ -43,14 +41,13 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
         this.minSummerHeat = minSummerHeat;
         this.maxSummerHeat = maxSummerHeat;
 
-        this.setDefaultState(this.stateContainer.getBaseState().with(GENDER, TreeGender.MALE));
+        this.setDefaultState(this.stateContainer.getBaseState().with(TreeProperties.GENDER, TreeGender.MALE));
     }
 
     @Override
     protected void fillStateContainer(StateContainer.Builder<Block, BlockState> builder) {
-
         super.fillStateContainer(builder);
-        builder.add(GENDER);
+        builder.add(TreeProperties.GENDER);
     }
 
     private boolean doesWinterCauseFrostDamage(ServerWorld world, BlockPos pos) {
