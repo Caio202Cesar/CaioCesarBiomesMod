@@ -191,13 +191,22 @@ public class Deciduous {
                     Deciduous.GINKGO_FALL_LEAVES,
                     null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false));
     public static final RegistryObject<Block> GINKGO_FALL_LEAVES = registerBlock("ginkgo_fall_leaves",
-            () -> new GinkgoFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.GINKGO_BRANCHES));
+            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.GINKGO_BRANCHES,
+                    null,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false));
     public static final RegistryObject<Block> GINKGO_BRANCHES = registerBlock("ginkgo_branches",
-            () -> new GinkgoWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.GINKGO_LEAVES));
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.GINKGO_LEAVES,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
     public static final RegistryObject<Block> GINKGO_SAPLING = registerBlock("ginkgo_sapling",
             GinkgoSapling::new);
     @SuppressWarnings("deprecation")
