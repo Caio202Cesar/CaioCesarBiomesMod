@@ -299,13 +299,15 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.NOTHOFAGUS_ANTARCTICA_FALL_LEAVES,
+                    null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 6));
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.WARM, false));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_FALL_LEAVES = registerBlock("nothofagus_antarctica_fall_leaves",
-            () -> new SouthernBeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.NOTHOFAGUS_ANTARCTICA_BRANCHES));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_BRANCHES = registerBlock("nothofagus_antarctica_branches",
-            () -> new SouthernBeechWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.NOTHOFAGUS_ANTARCTICA_LEAVES));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_SAPLING = registerBlock("nothofagus_antarctica_sapling",
             NothofagusAntarcticaSapling::new);
