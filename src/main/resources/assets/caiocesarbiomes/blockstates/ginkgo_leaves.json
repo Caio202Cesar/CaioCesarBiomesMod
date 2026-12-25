@@ -1,7 +1,10 @@
 {
-  "variants":{
-    "":[
-      {"model": "caiocesarbiomes:block/ginkgo_leaves"}
-    ]
+  "variants": {
+    "distance=1,persistent=false,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=1,persistent=false,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    }
   }
 }
