@@ -12,6 +12,7 @@ import net.minecraft.block.LeavesBlock;
 import net.minecraft.entity.item.ItemEntity;
 import net.minecraft.item.Item;
 import net.minecraft.state.EnumProperty;
+import net.minecraft.state.StateContainer;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
@@ -33,6 +34,9 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
     private final SummerHeat maxSummerHeat;
     private final boolean doesDropFruit;
 
+    public static final EnumProperty<TreeGender> GENDER =
+            EnumProperty.create("gender", TreeGender.class);
+
     public GinkgoLeaves(Properties properties, Supplier<Block> fallStage, Supplier<Item> fruitItem, Supplier<Block> leafBurning,
                                     BiPredicate<ServerWorld, BlockPos> winterDamageZone,
                                     SummerHeat minSummerHeat, SummerHeat maxSummerHeat, boolean doesDropFruit) {
@@ -44,6 +48,15 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
         this.minSummerHeat = minSummerHeat;
         this.maxSummerHeat = maxSummerHeat;
         this.doesDropFruit = doesDropFruit;
+
+        this.setDefaultState(this.stateContainer.getBaseState().with(GENDER, TreeGender.MALE));
+    }
+
+    @Override
+    protected void fillStateContainer(StateContainer.Builder<Block, BlockState> builder) {
+
+        super.fillStateContainer(builder);
+        builder.add(GENDER);
     }
 
     private boolean doesWinterCauseFrostDamage(ServerWorld world, BlockPos pos) {
@@ -60,10 +73,7 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
         SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(world, pos));
 
         return minSummerHeat != null && heat.ordinal() < minSummerHeat.ordinal();
-
     }
-
-    public static final EnumProperty<TreeGender> GENDER = EnumProperty.create("gender", TreeGender.class);
 
     public boolean ticksRandomly(BlockState state) {
         return true;
@@ -82,10 +92,12 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
         boolean nether = biome.getCategory() == Biome.Category.NETHER;
 
-        if (state.get(GENDER) == TreeGender.FEMALE) {
+        if ((state.get(GENDER) == TreeGender.FEMALE) && "SUMMER".equals(currentSeason)) {
             worldIn.setBlockState(pos, Deciduous.GINKGO_FRUITING_LEAVES.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
         }
+
+        //super.randomTick(state, worldIn, pos, random);
 
         if (fallStage != null) {
             //Zone 10
