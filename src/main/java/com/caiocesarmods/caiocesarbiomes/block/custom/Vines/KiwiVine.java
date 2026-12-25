@@ -27,15 +27,6 @@ public class KiwiVine extends VineBlock implements IForgeShearable {
         return true;
     }
 
-    /**
-     * Performs a random tick on a block.
-     *
-     * @param state
-     * @param worldIn
-     * @param pos
-     * @param random
-     */
-
     public static final float MIN_TEMP = 0.7F;
     public static final float MAX_TEMP = 0.84F;
 
@@ -49,13 +40,12 @@ public class KiwiVine extends VineBlock implements IForgeShearable {
 
         if ("WINTER".equals(currentSeason) && random.nextInt(15) == 0) {
 
-            BlockState currentState = state;
             BlockState newState = ModPlants.KIWI_DRY_VINE.get().getDefaultState();
 
             worldIn.setBlockState(pos, ModPlants.KIWI_DRY_VINE.get().getDefaultState());
 
-            newState = newState.with(VineBlock.NORTH, currentState.get(VineBlock.NORTH)).with(VineBlock.EAST, currentState.get(VineBlock.EAST))
-                    .with(VineBlock.SOUTH, currentState.get(VineBlock.SOUTH)).with(VineBlock.WEST, currentState.get(VineBlock.WEST));
+            newState = newState.with(VineBlock.NORTH, state.get(VineBlock.NORTH)).with(VineBlock.EAST, state.get(VineBlock.EAST))
+                    .with(VineBlock.SOUTH, state.get(VineBlock.SOUTH)).with(VineBlock.WEST, state.get(VineBlock.WEST));
 
             worldIn.setBlockState(pos, newState, 3);
         }

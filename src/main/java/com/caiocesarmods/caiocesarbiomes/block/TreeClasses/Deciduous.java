@@ -472,7 +472,8 @@ public class Deciduous {
                     SummerHeat.MILD, SummerHeat.SCORCHING));
     public static final RegistryObject<Block> SOCOTRA_CUCUMBER_LEAVES_VINE = registerBlock("socotra_cucumber_leaves_vine",
             () -> new SocotraCucumberLeavesVineBlock(AbstractBlock.Properties.create(Material.PLANTS, MaterialColor.GREEN_TERRACOTTA).tickRandomly().
-                    doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.VINE)));
+                    doesNotBlockMovement().zeroHardnessAndResistance().sound(SoundType.VINE),
+                    SummerHeat.MILD, SummerHeat.SCORCHING));
     public static final RegistryObject<Block> SOCOTRA_CUCUMBER_BRANCHES = registerBlock("socotra_cucumber_branches",
             SocotraCumcumberBranches::new);
     public static final RegistryObject<Block> SOCOTRA_CUCUMBER_BRANCHES_VINE = registerBlock("socotra_cucumber_branches_vine",
