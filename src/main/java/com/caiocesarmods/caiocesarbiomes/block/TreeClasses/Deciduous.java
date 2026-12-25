@@ -95,13 +95,15 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.BEECH_FALL_LEAVES,
+                    null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.HOT, false));
     public static final RegistryObject<Block> BEECH_FALL_LEAVES = registerBlock("beech_fall_leaves",
             () -> new BeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.BEECH_BRANCHES,
-                    ModBlocks.DEAD_BRANCHES));
+                    ModBlocks.DEAD_BRANCHES)); //NOT REPLACE!!!!
     public static final RegistryObject<Block> BEECH_BRANCHES = registerBlock("beech_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -113,12 +115,12 @@ public class Deciduous {
             () -> new BeechCooperLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.COOPER_BEECH_FALL_LEAVES,
-                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES));
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES)); //NOT REPLACE!!!!
     public static final RegistryObject<Block> COOPER_BEECH_FALL_LEAVES = registerBlock("beech_cooper_fall_leaves",
             () -> new BeechFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.COOPER_BEECH_BRANCHES,
-                    ModBlocks.DEAD_BRANCHES));
+                    ModBlocks.DEAD_BRANCHES)); //NOT REPLACE!!!!
     public static final RegistryObject<Block> COOPER_BEECH_BRANCHES = registerBlock("beech_cooper_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -137,8 +139,10 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.BLACK_POPLAR_FALL_LEAVES,
+                    null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 2)); //May produce cottons => string source
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 2,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false)); //May produce cottons => string source
     public static final RegistryObject<Block> BLACK_POPLAR_FALL_LEAVES = registerBlock("black_poplar_fall_leaves",
             () -> new BlackPoplarFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.BLACK_POPLAR_BRANCHES));
