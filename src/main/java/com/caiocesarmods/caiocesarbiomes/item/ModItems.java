@@ -209,6 +209,8 @@ public class ModItems {
             () -> new Item(new Item.Properties().group(ModItemGroup.PLANT_BASED)));
     public static final RegistryObject<Item> STICKY_LATEX = ITEMS.register("sticky_latex",
             () -> new Item(new Item.Properties().group(ModItemGroup.PLANT_BASED))); //Sharinga, euphorbias
+    public static final RegistryObject<Item> GINKGO_FRUIT = ITEMS.register("ginkgo_fruit",
+            () -> new Item(new Item.Properties().group(ModItemGroup.PLANT_BASED)));
 
     //Culinary
     public static final RegistryObject<Item> SALTED_GREEN_MANGO = ITEMS.register("salted_green_mango",

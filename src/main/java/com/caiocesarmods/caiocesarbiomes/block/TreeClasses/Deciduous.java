@@ -190,10 +190,19 @@ public class Deciduous {
     ///G
     //Ginkgo Forest
     public static final RegistryObject<Block> GINKGO_LEAVES = registerBlock("ginkgo_leaves",
-            () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new GinkgoLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.GINKGO_FALL_LEAVES,
                     null,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false));
+    //Only produced by female trees
+    public static final RegistryObject<Block> GINKGO_FRUITING_LEAVES = registerBlock("ginkgo_fruiting_leaves",
+            () -> new GinkgoFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.GINKGO_FALL_LEAVES,
+                    ModItems.GINKGO_FRUIT,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
                     SummerHeat.COOLER, SummerHeat.SCORCHING, false));

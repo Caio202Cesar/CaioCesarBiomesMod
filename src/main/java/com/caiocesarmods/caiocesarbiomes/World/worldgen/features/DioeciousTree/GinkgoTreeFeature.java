@@ -23,7 +23,8 @@ public class GinkgoTreeFeature extends Feature<BaseTreeFeatureConfig> {
                 ? TreeGender.FEMALE
                 : TreeGender.MALE;
 
-        BlockState leaves = gender == TreeGender.FEMALE
+        //This is to be handled inside the GinkgoLeaves block class
+        BlockState fruitingStage = gender == TreeGender.FEMALE
                 ? Deciduous.GINKGO_FRUITING_LEAVES.get().getDefaultState()
                 : Deciduous.GINKGO_LEAVES.get().getDefaultState();
 
