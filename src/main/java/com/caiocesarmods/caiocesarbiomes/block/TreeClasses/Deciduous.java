@@ -158,11 +158,18 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.FREMONT_POPLAR_FALL_LEAVES,
+                    null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false));
     public static final RegistryObject<Block> FREMONT_POPLAR_FALL_LEAVES = registerBlock("fremont_poplar_fall_leaves",
-            () -> new FremontPoplarAutumnLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.FREMONT_POPLAR_BRANCHES));
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.FREMONT_POPLAR_BRANCHES,
+                    null,
+                    ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false));
     public static final RegistryObject<Block> FREMONT_POPLAR_BRANCHES = registerBlock("fremont_poplar_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -182,6 +189,7 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.GINKGO_FALL_LEAVES,
+                    null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3));
     public static final RegistryObject<Block> GINKGO_FALL_LEAVES = registerBlock("ginkgo_fall_leaves",
@@ -305,10 +313,18 @@ public class Deciduous {
                     SummerHeat.TUNDRA_COLD, SummerHeat.WARM, false));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_FALL_LEAVES = registerBlock("nothofagus_antarctica_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.NOTHOFAGUS_ANTARCTICA_BRANCHES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.NOTHOFAGUS_ANTARCTICA_BRANCHES,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.WARM, false));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_BRANCHES = registerBlock("nothofagus_antarctica_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.NOTHOFAGUS_ANTARCTICA_LEAVES));
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.NOTHOFAGUS_ANTARCTICA_LEAVES,
+                    ModBlocks.DEAD_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_SAPLING = registerBlock("nothofagus_antarctica_sapling",
             NothofagusAntarcticaSapling::new);
     @SuppressWarnings("deprecation")
