@@ -9,8 +9,6 @@ import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
-import net.minecraft.entity.item.ItemEntity;
-import net.minecraft.item.Item;
 import net.minecraft.state.EnumProperty;
 import net.minecraft.state.StateContainer;
 import net.minecraft.util.Direction;
@@ -27,27 +25,23 @@ import java.util.function.Supplier;
 
 public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> fallStage;
-    private final Supplier<Item> fruitItem;
     private final Supplier<Block> leafBurning;
     private final BiPredicate<ServerWorld, BlockPos> winterDamageZone;
     private final SummerHeat minSummerHeat;
     private final SummerHeat maxSummerHeat;
-    private final boolean doesDropFruit;
 
     public static final EnumProperty<TreeGender> GENDER =
             EnumProperty.create("gender", TreeGender.class);
 
-    public GinkgoLeaves(Properties properties, Supplier<Block> fallStage, Supplier<Item> fruitItem, Supplier<Block> leafBurning,
+    public GinkgoLeaves(Properties properties, Supplier<Block> fallStage, Supplier<Block> leafBurning,
                                     BiPredicate<ServerWorld, BlockPos> winterDamageZone,
-                                    SummerHeat minSummerHeat, SummerHeat maxSummerHeat, boolean doesDropFruit) {
+                                    SummerHeat minSummerHeat, SummerHeat maxSummerHeat) {
         super(properties);
         this.fallStage = fallStage;
-        this.fruitItem = fruitItem;
         this.leafBurning = leafBurning;
         this.winterDamageZone = winterDamageZone;
         this.minSummerHeat = minSummerHeat;
         this.maxSummerHeat = maxSummerHeat;
-        this.doesDropFruit = doesDropFruit;
 
         this.setDefaultState(this.stateContainer.getBaseState().with(GENDER, TreeGender.MALE));
     }
@@ -110,19 +104,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
 
-                    if (doesDropFruit && fruitItem != null) {
-                        Item item = fruitItem.get();
-
-                        ItemEntity itemEntity = new ItemEntity(
-                                worldIn,
-                                pos.getX() + 0.5,
-                                pos.getY() + 1,
-                                pos.getZ() + 0.5,
-                                item.getDefaultInstance()
-                        );
-
-                        worldIn.addEntity(itemEntity);
-                    }
                 }
             }
 
@@ -136,19 +117,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
 
-                    if (doesDropFruit && fruitItem != null) {
-                        Item item = fruitItem.get();
-
-                        ItemEntity itemEntity = new ItemEntity(
-                                worldIn,
-                                pos.getX() + 0.5,
-                                pos.getY() + 1,
-                                pos.getZ() + 0.5,
-                                item.getDefaultInstance()
-                        );
-
-                        worldIn.addEntity(itemEntity);
-                    }
                 }
             }
 
@@ -163,19 +131,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
 
-                    if (doesDropFruit && fruitItem != null) {
-                        Item item = fruitItem.get();
-
-                        ItemEntity itemEntity = new ItemEntity(
-                                worldIn,
-                                pos.getX() + 0.5,
-                                pos.getY() + 1,
-                                pos.getZ() + 0.5,
-                                item.getDefaultInstance()
-                        );
-
-                        worldIn.addEntity(itemEntity);
-                    }
                 }
             }
 
@@ -191,19 +146,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
 
-                    if (doesDropFruit && fruitItem != null) {
-                        Item item = fruitItem.get();
-
-                        ItemEntity itemEntity = new ItemEntity(
-                                worldIn,
-                                pos.getX() + 0.5,
-                                pos.getY() + 1,
-                                pos.getZ() + 0.5,
-                                item.getDefaultInstance()
-                        );
-
-                        worldIn.addEntity(itemEntity);
-                    }
                 }
             }
 
@@ -219,19 +161,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
 
-                    if (doesDropFruit && fruitItem != null) {
-                        Item item = fruitItem.get();
-
-                        ItemEntity itemEntity = new ItemEntity(
-                                worldIn,
-                                pos.getX() + 0.5,
-                                pos.getY() + 1,
-                                pos.getZ() + 0.5,
-                                item.getDefaultInstance()
-                        );
-
-                        worldIn.addEntity(itemEntity);
-                    }
                 }
             }
 
@@ -247,19 +176,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
 
-                    if (doesDropFruit && fruitItem != null) {
-                        Item item = fruitItem.get();
-
-                        ItemEntity itemEntity = new ItemEntity(
-                                worldIn,
-                                pos.getX() + 0.5,
-                                pos.getY() + 1,
-                                pos.getZ() + 0.5,
-                                item.getDefaultInstance()
-                        );
-
-                        worldIn.addEntity(itemEntity);
-                    }
                 }
             }
 
@@ -273,19 +189,6 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
                     worldIn.setBlockState(pos, newState, 2);
 
-                    if (doesDropFruit && fruitItem != null) {
-                        Item item = fruitItem.get();
-
-                        ItemEntity itemEntity = new ItemEntity(
-                                worldIn,
-                                pos.getX() + 0.5,
-                                pos.getY() + 1,
-                                pos.getZ() + 0.5,
-                                item.getDefaultInstance()
-                        );
-
-                        worldIn.addEntity(itemEntity);
-                    }
                 }
             }
         }

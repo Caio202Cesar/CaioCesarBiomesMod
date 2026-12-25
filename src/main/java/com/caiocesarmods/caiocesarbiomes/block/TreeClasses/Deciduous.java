@@ -193,10 +193,9 @@ public class Deciduous {
             () -> new GinkgoLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.GINKGO_FALL_LEAVES,
-                    null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
-                    SummerHeat.COOLER, SummerHeat.SCORCHING, false));
+                    SummerHeat.COOLER, SummerHeat.SCORCHING));
     //Only produced by female trees
     public static final RegistryObject<Block> GINKGO_FRUITING_LEAVES = registerBlock("ginkgo_fruiting_leaves",
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
