@@ -217,7 +217,6 @@ public class JapaneseMapleFallLeaves extends LeavesBlock implements IGrowable {
     //If (age = 0 && climateUnsuitable) {return to lastStage}
     @Override
     public boolean canGrow(IBlockReader worldIn, BlockPos pos, BlockState state, boolean isClient) {
-        //If climate is suitable (zone 11 to bellow = flowering // if it is zone 12 = randomTick to nextState when in age 0)
         return worldIn instanceof ServerWorld;
     }
 
