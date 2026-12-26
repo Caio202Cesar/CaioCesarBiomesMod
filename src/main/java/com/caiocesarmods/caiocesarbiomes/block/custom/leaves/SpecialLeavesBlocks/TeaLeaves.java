@@ -1,4 +1,4 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks;
 
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
@@ -7,8 +7,6 @@ import com.caiocesarmods.caioclimates.Seasons.Season;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
-import net.minecraft.block.SoundType;
-import net.minecraft.block.material.Material;
 import net.minecraft.entity.item.ItemEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
@@ -20,7 +18,6 @@ import net.minecraft.world.World;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
-import net.minecraftforge.common.ToolType;
 
 import java.util.Random;
 import java.util.function.Supplier;

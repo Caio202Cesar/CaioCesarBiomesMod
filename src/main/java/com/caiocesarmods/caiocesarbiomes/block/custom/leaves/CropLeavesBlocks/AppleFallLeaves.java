@@ -1,4 +1,4 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CropLeavesBlocks;
 
 import com.caiocesarmods.caioclimates.Seasons.Season;import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -12,10 +12,10 @@ import net.minecraftforge.common.IForgeShearable;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class AlmondFallLeaves extends LeavesBlock implements IForgeShearable {
+public class AppleFallLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> nextStage;
 
-    public AlmondFallLeaves(Properties properties, Supplier<Block> nextStage) {
+    public AppleFallLeaves(Properties properties, Supplier<Block> nextStage) {
         super(properties);
         this.nextStage = nextStage;
     }
@@ -48,7 +48,7 @@ public class AlmondFallLeaves extends LeavesBlock implements IForgeShearable {
 
         }
 
-        if ("SPRING".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
+        if ("SPRING".equals(currentSeason) && nextStage != null && random.nextInt(5) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);

@@ -4,6 +4,10 @@ import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Vines.PohutukawaBeardBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CropLeavesBlocks.AppleBlossom;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CropLeavesBlocks.AppleFallLeaves;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CropLeavesBlocks.AppleLeaves;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CropLeavesBlocks.AppleWinterBranches;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
@@ -15,7 +19,6 @@ import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TropicalSubtropicalDe
 import net.minecraft.block.*;
 import net.minecraft.block.material.Material;
 import net.minecraft.block.material.MaterialColor;
-import net.minecraft.block.trees.OakTree;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraftforge.common.ToolType;

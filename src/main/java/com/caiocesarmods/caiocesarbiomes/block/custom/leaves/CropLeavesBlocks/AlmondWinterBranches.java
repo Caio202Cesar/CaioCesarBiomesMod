@@ -1,29 +1,22 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves.CropLeavesBlocks;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
-import com.caiocesarmods.caioclimates.Seasons.Season;
-import com.caiocesarmods.caiocesarbiomes.item.ModItems;
-import net.minecraft.block.Block;
+import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
-import net.minecraft.entity.item.ItemEntity;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.item.ItemStack;
-import net.minecraft.util.*;
+import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.BlockRayTraceResult;
 import net.minecraft.world.IBlockReader;
-import net.minecraft.world.World;
+import net.minecraft.world.biome.Biome;
 import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class AlmondFruitingLeaves extends LeavesBlock implements IForgeShearable {
+public class AlmondWinterBranches extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> nextStage;
 
-    public AlmondFruitingLeaves(Properties properties, Supplier<Block> nextStage) {
+    public AlmondWinterBranches(Properties properties, Supplier<Block> nextStage) {
         super(properties);
         this.nextStage = nextStage;
     }
@@ -44,8 +37,13 @@ public class AlmondFruitingLeaves extends LeavesBlock implements IForgeShearable
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         String currentSeason = Season.getSeason(worldIn.getDayTime());
+        String phase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
-        if ("SUMMER".equals(currentSeason) && nextStage != null && random.nextInt(5) == 0) {
+        Biome biome = worldIn.getBiome(pos);
+        float temp = biome.getTemperature(pos);
+
+        //Early blooms only in zone 7 to above
+        if (temp >= 0.7F && "LATE_WINTER".equals(phase) && nextStage != null && random.nextInt(15) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
@@ -53,9 +51,10 @@ public class AlmondFruitingLeaves extends LeavesBlock implements IForgeShearable
             BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
+
         }
 
-        if ("FALL".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
+        if ("SPRING".equals(currentSeason) && nextStage != null && random.nextInt(15) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
@@ -63,9 +62,10 @@ public class AlmondFruitingLeaves extends LeavesBlock implements IForgeShearable
             BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
+
         }
 
-        if ("WINTER".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
+        if ("SUMMER".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
@@ -73,28 +73,9 @@ public class AlmondFruitingLeaves extends LeavesBlock implements IForgeShearable
             BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
 
             worldIn.setBlockState(pos, newState, 2);
+
         }
     }
-
-    @Override
-    public ActionResultType onBlockActivated(BlockState state, World worldIn, BlockPos pos, PlayerEntity player, Hand handIn, BlockRayTraceResult hit) {
-        if (!worldIn.isRemote) {
-
-            int dropCount = 1;
-
-            ItemStack itemStack = new ItemStack(ModItems.UNRIPE_ALMOND.get(), dropCount);
-            ItemEntity itemEntity = new ItemEntity(worldIn, pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5, itemStack);
-
-            worldIn.addEntity(itemEntity);
-
-            worldIn.setBlockState(pos, OrchardTrees.ALMOND_LEAVES.get().getDefaultState());
-
-            worldIn.playSound(null, pos, SoundEvents.BLOCK_GRASS_BREAK, SoundCategory.BLOCKS, 1.0F, 1.0F);
-
-        }
-        return ActionResultType.SUCCESS;
-    }
-
 
 
     public int getFlammability(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
