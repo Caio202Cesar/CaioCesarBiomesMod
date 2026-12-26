@@ -267,6 +267,9 @@ public class Deciduous {
     //Japanese Maple
     public static final RegistryObject<Block> JAPANESE_MAPLE_LEAVES = registerBlock("japanese_maple_leaves",
             () -> new JapaneseMapleLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.JAPANESE_MAPLE_FALL_LEAVES));
+    public static final RegistryObject<Block> JAPANESE_MAPLE_FALL_LEAVES = registerBlock("japanese_maple_fall_leaves",
+            () -> new JapaneseMapleLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.JAPANESE_MAPLE_BRANCHES));
     public static final RegistryObject<Block> JAPANESE_MAPLE_BRANCHES = registerBlock("japanese_maple_branches",
             () -> new JapaneseMapleWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
