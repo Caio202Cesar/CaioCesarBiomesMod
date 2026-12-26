@@ -13,6 +13,7 @@ import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateCropLeavesBlock;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousBranches;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousFallLeaves;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
@@ -198,7 +199,7 @@ public class Deciduous {
                     SummerHeat.COOLER, SummerHeat.SCORCHING));
     //Only produced by female trees
     public static final RegistryObject<Block> GINKGO_FRUITING_LEAVES = registerBlock("ginkgo_fruiting_leaves",
-            () -> new GinkgoFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateCropLeavesBlock(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.GINKGO_FALL_FRUITING_LEAVES,
                     ModItems.GINKGO_FRUIT,
