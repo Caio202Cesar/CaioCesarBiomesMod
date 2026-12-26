@@ -269,11 +269,7 @@ public class Deciduous {
             () -> new JapaneseMapleLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.JAPANESE_MAPLE_FALL_LEAVES,
-                    null,
-                    ModBlocks.SCORCHED_JAPANESE_MAPLE_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 5,
-                    SummerHeat.COOLER, SummerHeat.WARM, //leaves need sheltering
-                    false));
+                    ModBlocks.SCORCHED_JAPANESE_MAPLE_LEAVES)); //Leaves need sheltering
     public static final RegistryObject<Block> JAPANESE_MAPLE_FALL_LEAVES = registerBlock("japanese_maple_fall_leaves",
             () -> new JapaneseMapleFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),

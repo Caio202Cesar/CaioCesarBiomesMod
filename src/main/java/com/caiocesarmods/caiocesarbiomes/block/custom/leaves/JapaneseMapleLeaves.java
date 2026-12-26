@@ -7,7 +7,6 @@ import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
-import net.minecraft.item.Item;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockReader;
@@ -16,29 +15,16 @@ import net.minecraft.world.server.ServerWorld;
 import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
-import java.util.function.BiPredicate;
 import java.util.function.Supplier;
 
 public class JapaneseMapleLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> fallStage;
-    private final Supplier<Item> fruitItem;
-    private final Supplier<Block> leafBurning;
-    private final BiPredicate<ServerWorld, BlockPos> winterDamageZone;
-    private final SummerHeat minSummerHeat;
-    private final SummerHeat maxSummerHeat;
-    private final boolean doesDropFruit;
+    private final Supplier<Block> scorchedStage;
 
-    public JapaneseMapleLeaves(Properties properties, Supplier<Block> fallStage, Supplier<Item> fruitItem, Supplier<Block> leafBurning,
-            BiPredicate<ServerWorld, BlockPos> winterDamageZone,
-            SummerHeat minSummerHeat, SummerHeat maxSummerHeat, boolean doesDropFruit) {
+    public JapaneseMapleLeaves(Properties properties, Supplier<Block> fallStage, Supplier<Block> scorchedStage) {
         super(properties);
         this.fallStage = fallStage;
-        this.fruitItem = fruitItem;
-        this.leafBurning = leafBurning;
-        this.winterDamageZone = winterDamageZone;
-        this.minSummerHeat = minSummerHeat;
-        this.maxSummerHeat = maxSummerHeat;
-        this.doesDropFruit = doesDropFruit;
+        this.scorchedStage = scorchedStage;
     }
 
     private static boolean doesWinterCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
@@ -47,7 +33,7 @@ public class JapaneseMapleLeaves extends LeavesBlock implements IForgeShearable 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature();
 
-        return "WINTER".equals(currentSeason) && temp < 0.7F;
+        return "WINTER".equals(currentSeason) && temp < 0.5F;
     }
 
     public static boolean doesWarmerSeasonsCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
@@ -89,7 +75,7 @@ public class JapaneseMapleLeaves extends LeavesBlock implements IForgeShearable 
         SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
         boolean protectedByLeaves = isProtectedByLeaves(worldIn, pos);
 
-        return heat == SummerHeat.VERY_HOT && !protectedByLeaves;
+        return (heat == SummerHeat.HOT || heat == SummerHeat.VERY_HOT) && !protectedByLeaves;
 
     }
 
@@ -107,8 +93,6 @@ public class JapaneseMapleLeaves extends LeavesBlock implements IForgeShearable 
 
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-        boolean nether = biome.getCategory() == Biome.Category.NETHER;
 
         if (fallStage != null) {
             //Zone 10
