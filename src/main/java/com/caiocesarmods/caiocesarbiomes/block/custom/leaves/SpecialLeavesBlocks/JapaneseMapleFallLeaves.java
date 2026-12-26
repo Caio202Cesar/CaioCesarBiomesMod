@@ -1,7 +1,6 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks;
 
 import com.caiocesarmods.caioclimates.Seasons.Season;
-import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.IGrowable;
@@ -19,12 +18,12 @@ import net.minecraft.world.server.ServerWorld;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class BeechFallLeaves extends LeavesBlock implements IGrowable {
-    public static final IntegerProperty AGE = BlockStateProperties.AGE_0_1;
+public class JapaneseMapleFallLeaves extends LeavesBlock implements IGrowable {
+    public static final IntegerProperty AGE = BlockStateProperties.AGE_0_2;
     private final Supplier<Block> winterStage;
     private final Supplier<Block> frostDamage;
 
-    public BeechFallLeaves(Properties builder, Supplier<Block> winterStage, Supplier<Block> frostDamage) {
+    public JapaneseMapleFallLeaves(Properties builder, Supplier<Block> winterStage, Supplier<Block> frostDamage) {
         super(builder);
         this.setDefaultState(this.getDefaultState().with(AGE, 0));
         this.winterStage = winterStage;

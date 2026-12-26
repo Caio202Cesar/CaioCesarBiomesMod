@@ -8,6 +8,10 @@ import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabFlowerBlock
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabFruitBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.fruiting.BaobabStalkBlock;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks.BeechCooperLeaves;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks.BeechFallLeaves;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks.JapaneseMapleFallLeaves;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks.JapaneseMapleLeaves;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;

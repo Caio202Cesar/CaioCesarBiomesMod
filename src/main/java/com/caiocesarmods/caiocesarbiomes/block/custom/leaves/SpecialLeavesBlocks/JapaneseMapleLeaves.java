@@ -1,4 +1,4 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks;
 
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
