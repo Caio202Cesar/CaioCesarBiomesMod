@@ -91,7 +91,11 @@ public class Conifers {
 
     //Blue Spruce
     public static final RegistryObject<Block> BLUE_SPRUCE_LEAVES = registerBlock("blue_spruce_leaves",
-            ModLeaves::new);
+            () -> new EvergreenLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
+                    .tickRandomly().notSolid().sound(SoundType.PLANT),
+                    ModBlocks.SCORCHED_CONIFER_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 8,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.WARM));
     public static final RegistryObject<Block> BLUE_SPRUCE_SAPLING = registerBlock("blue_spruce_sapling",
             BlueSpruceSapling::new);
     @SuppressWarnings("deprecation")
