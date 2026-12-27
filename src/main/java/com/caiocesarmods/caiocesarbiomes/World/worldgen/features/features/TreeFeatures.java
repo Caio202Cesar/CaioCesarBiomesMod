@@ -1821,16 +1821,16 @@ public class TreeFeatures {
                     OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Bismarck Palm (savanna)
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> TALL_BISMARCK_PALM = register("silver_bismarck_palm_tall",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BISMARCK_PALM_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.BISMARCK_PALM_LEAVES),
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> TALL_SILVER_BISMARCK_PALM = register("silver_bismarck_palm_tall",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.SILVER_BISMARCK_PALM_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.SILVER_BISMARCK_PALM_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new StraightTrunkPlacer(10, 2, 4),
                     new TwoLayerFeature(1, 0, 1)))
                     .setDecorators(ImmutableList.of(ModFeatures.Placements.GLORIOSA_VINE_PLACEMENT)).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BISMARCK_PALM = register("silver_bismarck_palm",
-            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BISMARCK_PALM_LOG),
-                    new SimpleBlockStateProvider(TreeFeatures.States.BISMARCK_PALM_LEAVES),
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> SILVER_BISMARCK_PALM = register("silver_bismarck_palm",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.SILVER_BISMARCK_PALM_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.SILVER_BISMARCK_PALM_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new StraightTrunkPlacer(5, 2, 4),
                     new TwoLayerFeature(1, 0, 1)))
@@ -2697,8 +2697,8 @@ public class TreeFeatures {
         protected static final BlockState ASPEN_LEAVES = Deciduous.ASPEN_LEAVES.get().getDefaultState();
         protected static final BlockState ASPEN_TAIGA_SPRING_BRANCHES = Deciduous.ASPEN_BRANCHES.get().getDefaultState();
 
-        protected static final BlockState BISMARCK_PALM_LOG = ModWood.BISMARCK_PALM_LOG.get().getDefaultState();
-        protected static final BlockState BISMARCK_PALM_LEAVES = Evergreen.BISMARCK_PALM_LEAVES.get().getDefaultState();
+        protected static final BlockState SILVER_BISMARCK_PALM_LOG = ModWood.SILVER_BISMARCK_PALM_LOG.get().getDefaultState();
+        protected static final BlockState SILVER_BISMARCK_PALM_LEAVES = Evergreen.SILVER_BISMARCK_PALM_LEAVES.get().getDefaultState();
 
         protected static final BlockState MARULA_LOG = ModWood.MARULA_LOG.get().getDefaultState();
         protected static final BlockState MARULA_LEAVES = OrchardTrees.MARULA_LEAVES.get().getDefaultState();

@@ -19,9 +19,9 @@ import net.minecraft.world.gen.feature.ConfiguredFeature;
 import javax.annotation.Nullable;
 import java.util.Random;
 
-public class BismarckPalmSapling extends ClimaticSapling {
-    public BismarckPalmSapling() {
-        super(new BismarckPalmSapling.BismarckPalmTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+public class SilverBismarckPalmSapling extends ClimaticSapling {
+    public SilverBismarckPalmSapling() {
+        super(new SilverBismarckPalmSapling.BismarckPalmTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
@@ -50,11 +50,11 @@ public class BismarckPalmSapling extends ClimaticSapling {
             if (temp > 0.85 && doSummerAllowsTallTreeGrowth(world, blockPos)
                     && random.nextInt(10) == 0) {
 
-                return TreeFeatures.TALL_BISMARCK_PALM;
+                return TreeFeatures.TALL_SILVER_BISMARCK_PALM;
             }
 
             else {
-                return TreeFeatures.BISMARCK_PALM;
+                return TreeFeatures.SILVER_BISMARCK_PALM;
             }
         }
     }

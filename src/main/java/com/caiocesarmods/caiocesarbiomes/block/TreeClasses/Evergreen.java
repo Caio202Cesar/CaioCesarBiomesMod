@@ -42,20 +42,6 @@ public class Evergreen {
     public static final RegistryObject<Block> BAMBOOLEAF_OAK_SAPLING = registerBlock("bambooleaf_oak_sapling",
             RingCuppedOakSapling::new);
 
-    //Bismarck Palm
-    public static final RegistryObject<Block> BISMARCK_PALM_LEAVES = registerBlock("silver_bismarck_palm_leaves",
-            () -> new EvergreenLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
-                    .tickRandomly().notSolid().sound(SoundType.PLANT),
-                    ModBlocks.SCORCHED_SHORT_PALM_FROND,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 9,
-                    SummerHeat.MILD, SummerHeat.SCORCHING));
-    public static final RegistryObject<Block> BISMARCK_PALM_SAPLING = registerBlock("silver_bismarck_palm_sapling",
-            BismarckPalmSapling::new);
-    @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_BISMARCK_PALM_SAPLING = BLOCKS.register("potted_silver_bismarck_palm_sapling",
-            () -> new FlowerPotBlock(Evergreen.BISMARCK_PALM_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
-                    .zeroHardnessAndResistance().notSolid()));
-
     /// C
     //California Laurel
     public static final RegistryObject<Block> CALIFORNIA_LAUREL_LEAVES = registerBlock("california_laurel_leaves",
@@ -376,6 +362,20 @@ public class Evergreen {
     public static final RegistryObject<Block> SAND_LAUREL_OAK_SAPLING = registerBlock("sand_laurel_oak_sapling",
             SandLaurelOakSapling::new);
 
+    //Silver Bismarck Palm
+    public static final RegistryObject<Block> SILVER_BISMARCK_PALM_LEAVES = registerBlock("silver_bismarck_palm_leaves",
+            () -> new EvergreenLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
+                    .tickRandomly().notSolid().sound(SoundType.PLANT),
+                    ModBlocks.SCORCHED_SHORT_PALM_FROND,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 9,
+                    SummerHeat.MILD, SummerHeat.SCORCHING));
+    public static final RegistryObject<Block> SILVER_BISMARCK_PALM_SAPLING = registerBlock("silver_bismarck_palm_sapling",
+            SilverBismarckPalmSapling::new);
+    @SuppressWarnings("deprecation")
+    public static final RegistryObject<Block> POTTED_SILVER_BISMARCK_PALM_SAPLING = BLOCKS.register("potted_silver_bismarck_palm_sapling",
+            () -> new FlowerPotBlock(Evergreen.SILVER_BISMARCK_PALM_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
+                    .zeroHardnessAndResistance().notSolid()));
+    
     //Southern Wax Myrtle
     public static final RegistryObject<Block> SOUTHERN_WAX_MYRTLE_LEAVES = registerBlock("southern_wax_myrtle_leaves",
             ModLeaves::new);
