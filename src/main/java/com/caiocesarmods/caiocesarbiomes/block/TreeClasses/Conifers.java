@@ -49,7 +49,11 @@ public class Conifers {
 
     //Aleppo Pine
     public static final RegistryObject<Block> ALEPPO_PINE_LEAVES = registerBlock("aleppo_pine_leaves",
-            ModLeaves::new);
+            () -> new EvergreenLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
+                    .tickRandomly().notSolid().sound(SoundType.PLANT),
+                    ModBlocks.SCORCHED_CONIFER_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 8,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING));
     public static final RegistryObject<Block> ALEPPO_PINE_SAPLING = registerBlock("aleppo_pine_sapling",
             AleppoPineSapling::new);
 
