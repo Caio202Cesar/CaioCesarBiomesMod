@@ -40,7 +40,7 @@ public class Evergreen {
     public static final RegistryObject<Block> BAMBOOLEAF_OAK_LEAVES = registerBlock("bambooleaf_oak_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> BAMBOOLEAF_OAK_SAPLING = registerBlock("bambooleaf_oak_sapling",
-            RingCuppedOakSapling::new);
+            BambooleafOakSapling::new);
 
     /// C
     //California Laurel

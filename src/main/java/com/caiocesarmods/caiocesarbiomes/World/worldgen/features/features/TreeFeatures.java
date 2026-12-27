@@ -2553,10 +2553,36 @@ public class TreeFeatures {
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).setDecorators(ImmutableList.of(Features.Placements.BEES_005_PLACEMENT))
                     .setIgnoreVines().build()));
 
+    //Bambooleaf Oak
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BAMBOOLEAF_OAK_TREE = register("bambooleaf_oak_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BLACKWOOD_ACACIA_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.BLACKWOOD_ACACIA_LEAVES),
+                    new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
+                    new StraightTrunkPlacer(4, 2, 0),
+                    new TwoLayerFeature(1, 0, 1)))
+                    .setDecorators(ImmutableList.of(Features.Placements.BEES_0002_PLACEMENT)).setIgnoreVines().build()));
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BAMBOOLEAF_OAK_FANCY_TREE = register("bambooleaf_oak_fancy_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.BAMBOOLEAF_OAK_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.BAMBOOLEAF_OAK_LEAVES),
+                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
+                    new FancyTrunkPlacer(10, 11, 3), new TwoLayerFeature(0, 0, 0,
+                    OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING)
+                    .setDecorators(ImmutableList.of(Features.Placements.BEES_0002_PLACEMENT)).build()));
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BAMBOOLEAF_OAK_BIG_TREE = register("big_bambooleaf_oak_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BEECH_LOG),
+                    new SimpleBlockStateProvider(States.BAMBOOLEAF_OAK_LEAVES),
+                    new YewFoliagePlacer(FeatureSpread.create(0), FeatureSpread.create(0)),
+                    new GiantTrunkPlacer(8, 3, 2),
+                    new TwoLayerFeature(2, 0, 2))
+                    .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
+
 
     public static final class States {
         protected static final BlockState ACEROLA_LOG = ModWood.ACEROLA_LOG.get().getDefaultState();
         protected static final BlockState ACEROLA_LEAVES = OrchardTrees.ACEROLA_LEAVES.get().getDefaultState();
+
+        protected static final BlockState BAMBOOLEAF_OAK_LOG = ModWood.BAMBOOLEAF_OAK_LOG.get().getDefaultState();
+        protected static final BlockState BAMBOOLEAF_OAK_LEAVES = Evergreen.BAMBOOLEAF_OAK_LEAVES.get().getDefaultState();
 
         protected static final BlockState MYRTACEAE_LOG = ModWood.MYRTACEAE_LOG.get().getDefaultState();
         protected static final BlockState LILLY_PILLY_LEAVES = Evergreen.COMMON_LILLY_PILLY_LEAVES.get().getDefaultState();

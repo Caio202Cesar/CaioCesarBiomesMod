@@ -244,7 +244,9 @@ public class DefaultBiomeTreeFeatures {
                             RING_CUPPED_OAK_FANCY_TREE.withChance(0.2F), OAK.withChance(0.2F), OAK_BEES_002.withChance(0.2F),
                             FANCY_OAK.withChance(0.2F), FANCY_OAK_BEES_002.withChance(0.2F), SOUTHERN_LIVE_OAK_TREE.withChance(0.2F),
                             FANCY_OAK_TREE_WITH_IVY.withChance(0.2F), OAK_TREE_WITH_IVY.withChance(0.2F),
-                            BIG_LIVE_OAK_TREE.withChance(0.2F)), OAK_TREE_WITH_KIWI))
+                            BIG_LIVE_OAK_TREE.withChance(0.2F), BAMBOOLEAF_OAK_BIG_TREE.withChance(0.2F),
+                            BAMBOOLEAF_OAK_TREE.withChance(0.2F), BAMBOOLEAF_OAK_FANCY_TREE.withChance(0.2F)),
+                            OAK_TREE_WITH_KIWI))
                     .withPlacement(Features.Placements.HEIGHTMAP_PLACEMENT)
                     .withPlacement(Placement.COUNT_EXTRA.configure(new AtSurfaceWithExtraConfig(30, 0.6F, 6))));
 
