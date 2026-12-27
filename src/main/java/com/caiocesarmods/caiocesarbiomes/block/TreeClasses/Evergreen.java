@@ -7,7 +7,10 @@ import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks.TeaLeaves;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
+import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
+import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.EvergreenLeaves;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerPotBlock;
@@ -41,7 +44,11 @@ public class Evergreen {
 
     //Bismarck Palm
     public static final RegistryObject<Block> BISMARCK_PALM_LEAVES = registerBlock("bismarck_palm_leaves",
-            ModLeaves::new);
+            () -> new EvergreenLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
+                    .tickRandomly().notSolid().sound(SoundType.PLANT),
+                    ModBlocks.SCORCHED_SHORT_PALM_FROND,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 9,
+                    SummerHeat.MILD, SummerHeat.SCORCHING));
     public static final RegistryObject<Block> BISMARCK_PALM_SAPLING = registerBlock("bismarck_palm_sapling",
             BismarckPalmSapling::new);
     @SuppressWarnings("deprecation")
