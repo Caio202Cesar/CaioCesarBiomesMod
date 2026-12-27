@@ -2367,7 +2367,7 @@ public class TreeFeatures {
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.AGATHIS_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.AGATHIS_LEAVES),
                     new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
-                    new MegaJungleTrunkPlacer(8, 16, 8),
+                    new BigFancyTrunkPlacer(12, 6, 8),
                     new TwoLayerFeature(2, 0, 1)))
                     .setDecorators(ImmutableList.of(new AlterGroundTreeDecorator(new SimpleBlockStateProvider(States.PODZOL)),
                             ModFeatures.Placements.SPANISH_MOSS_PLACEMENT)).build()));

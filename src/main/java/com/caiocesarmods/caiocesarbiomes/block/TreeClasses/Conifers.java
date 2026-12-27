@@ -9,6 +9,7 @@ import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.EvergreenLeaves;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousBranches;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousFallLeaves;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
@@ -38,7 +39,11 @@ public class Conifers {
     /// A
     //Agathis
     public static final RegistryObject<Block> AGATHIS_LEAVES = registerBlock("agathis_leaves",
-            ModLeaves::new);
+            () -> new EvergreenLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
+                    .tickRandomly().notSolid().sound(SoundType.PLANT),
+                    ModBlocks.SCORCHED_CONIFER_LEAVES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 9,
+                    SummerHeat.COOLER, SummerHeat.VERY_HOT));
     public static final RegistryObject<Block> AGATHIS_SAPLING = registerBlock("agathis_sapling",
             AgathisSapling::new);
 
