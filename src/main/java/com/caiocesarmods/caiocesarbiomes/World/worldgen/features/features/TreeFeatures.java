@@ -1821,14 +1821,14 @@ public class TreeFeatures {
                     OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING).build()));
 
     //Bismarck Palm (savanna)
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> TALL_BISMARCK_PALM = register("bismarck_palm_tall",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> TALL_BISMARCK_PALM = register("silver_bismarck_palm_tall",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BISMARCK_PALM_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.BISMARCK_PALM_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),
                     new StraightTrunkPlacer(10, 2, 4),
                     new TwoLayerFeature(1, 0, 1)))
                     .setDecorators(ImmutableList.of(ModFeatures.Placements.GLORIOSA_VINE_PLACEMENT)).build()));
-    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BISMARCK_PALM = register("bismarck_palm",
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> BISMARCK_PALM = register("silver_bismarck_palm",
             Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.BISMARCK_PALM_LOG),
                     new SimpleBlockStateProvider(TreeFeatures.States.BISMARCK_PALM_LEAVES),
                     new BlobFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(0), 3),

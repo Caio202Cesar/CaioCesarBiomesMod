@@ -43,16 +43,16 @@ public class Evergreen {
             RingCuppedOakSapling::new);
 
     //Bismarck Palm
-    public static final RegistryObject<Block> BISMARCK_PALM_LEAVES = registerBlock("bismarck_palm_leaves",
+    public static final RegistryObject<Block> BISMARCK_PALM_LEAVES = registerBlock("silver_bismarck_palm_leaves",
             () -> new EvergreenLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2f)
                     .tickRandomly().notSolid().sound(SoundType.PLANT),
                     ModBlocks.SCORCHED_SHORT_PALM_FROND,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 9,
                     SummerHeat.MILD, SummerHeat.SCORCHING));
-    public static final RegistryObject<Block> BISMARCK_PALM_SAPLING = registerBlock("bismarck_palm_sapling",
+    public static final RegistryObject<Block> BISMARCK_PALM_SAPLING = registerBlock("silver_bismarck_palm_sapling",
             BismarckPalmSapling::new);
     @SuppressWarnings("deprecation")
-    public static final RegistryObject<Block> POTTED_BISMARCK_PALM_SAPLING = BLOCKS.register("potted_bismarck_palm_sapling",
+    public static final RegistryObject<Block> POTTED_BISMARCK_PALM_SAPLING = BLOCKS.register("potted_silver_bismarck_palm_sapling",
             () -> new FlowerPotBlock(Evergreen.BISMARCK_PALM_SAPLING.get(), AbstractBlock.Properties.create(Material.MISCELLANEOUS)
                     .zeroHardnessAndResistance().notSolid()));
 

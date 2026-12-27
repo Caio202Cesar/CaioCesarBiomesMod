@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "caiocesarbiomes:block/silver_bismarck_palm_sapling",
+    "particle": "caiocesarbiomes:block/silver_bismarck_palm_sapling"
+  }
+}

@@ -191,9 +191,9 @@ public class ModWood {
             ModLogs::new);
     public static final RegistryObject<Block> DATE_WOOD = registerBlock("date_wood",
             ModLogs::new);
-    public static final RegistryObject<Block> BISMARCK_PALM_LOG = registerBlock("bismarck_palm_log",
+    public static final RegistryObject<Block> BISMARCK_PALM_LOG = registerBlock("silver_bismarck_palm_log",
             ModLogs::new);
-    public static final RegistryObject<Block> BISMARCK_PALM_WOOD = registerBlock("bismarck_palm_wood",
+    public static final RegistryObject<Block> BISMARCK_PALM_WOOD = registerBlock("silver_bismarck_palm_wood",
             ModLogs::new);
     public static final RegistryObject<Block> COCONUT_LOG = registerBlock("coconut_log",
             ModLogs::new);
