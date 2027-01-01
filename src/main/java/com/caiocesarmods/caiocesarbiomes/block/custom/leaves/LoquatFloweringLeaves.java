@@ -97,7 +97,8 @@ public class LoquatFloweringLeaves extends LeavesBlock implements IForgeShearabl
         SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
 
         boolean winterHarmLeaves = (currentSeason == Season.WINTER) && zone < 8;
-        boolean summerColdHarmLeaves = heat == SummerHeat.ICY;
+        boolean summerColdHarmLeaves = heat == SummerHeat.ICY
+                || heat == SummerHeat.TUNDRA_COLD || heat == SummerHeat.COOLER;
         boolean scorchingSummer = heat == SummerHeat.SCORCHING || heat == SummerHeat.UNBEARABLE;
 
         boolean canBeFrostDamaged = winterHarmLeaves || summerColdHarmLeaves;
