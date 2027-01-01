@@ -364,9 +364,16 @@ public class Deciduous {
                     (world, pos) -> HardinessZones.getZone(world, pos) < 6,
                     SummerHeat.ICY, SummerHeat.HOT, false));
     public static final RegistryObject<Block> RED_LENGA_FALL_LEAVES = registerBlock("lenga_red_fall_leaves",
-            () -> new LengaFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    Deciduous.RED_LENGA_BRANCHES));
+                    Deciduous.RED_LENGA_LEAVES,
+                    Deciduous.RED_LENGA_BRANCHES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> RED_LENGA_BRANCHES = registerBlock("lenga_red_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -384,9 +391,16 @@ public class Deciduous {
                     (world, pos) -> HardinessZones.getZone(world, pos) < 6,
                     SummerHeat.ICY, SummerHeat.HOT, false));
     public static final RegistryObject<Block> ORANGE_LENGA_FALL_LEAVES = registerBlock("lenga_orange_fall_leaves",
-            () -> new LengaFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    Deciduous.ORANGE_LENGA_BRANCHES));
+                    Deciduous.ORANGE_LENGA_LEAVES,
+                    Deciduous.ORANGE_LENGA_BRANCHES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> ORANGE_LENGA_BRANCHES = registerBlock("lenga_orange_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -404,9 +418,16 @@ public class Deciduous {
                     (world, pos) -> HardinessZones.getZone(world, pos) < 6,
                     SummerHeat.ICY, SummerHeat.HOT, false));
     public static final RegistryObject<Block> YELLOW_LENGA_FALL_LEAVES = registerBlock("lenga_yellow_fall_leaves",
-            () -> new LengaFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    Deciduous.YELLOW_LENGA_BRANCHES));
+                    Deciduous.YELLOW_LENGA_LEAVES,
+                    Deciduous.YELLOW_LENGA_BRANCHES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> YELLOW_LENGA_BRANCHES = registerBlock("lenga_yellow_branches",
             () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -449,11 +470,14 @@ public class Deciduous {
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_FALL_LEAVES = registerBlock("nothofagus_antarctica_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.NOTHOFAGUS_ANTARCTICA_LEAVES,
                     Deciduous.NOTHOFAGUS_ANTARCTICA_BRANCHES,
                     null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 6,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.WARM, false));
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_BRANCHES = registerBlock("nothofagus_antarctica_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
