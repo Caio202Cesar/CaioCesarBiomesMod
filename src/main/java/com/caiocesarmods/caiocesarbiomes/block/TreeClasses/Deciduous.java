@@ -646,7 +646,9 @@ public class Deciduous {
                     null,
                     null,
                     ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false, true));
     public static final RegistryObject<Block> RED_OAK_SAPLING = registerBlock("red_oak_sapling",
             RedOakSapling::new);
     @SuppressWarnings("deprecation")
