@@ -37,7 +37,7 @@ public class WalnutSapling extends SaplingBlock {
     //Hardy from zone 5 to 10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
 
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
         float minTemp = 0.5f;

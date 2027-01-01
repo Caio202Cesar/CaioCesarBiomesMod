@@ -63,7 +63,7 @@ public class BeechFallLeaves extends LeavesBlock implements IGrowable {
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);

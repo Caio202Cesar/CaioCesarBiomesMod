@@ -25,7 +25,7 @@ public class DateLeaves extends LeavesBlock {
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         super.randomTick(state, worldIn, pos, random);
 
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
 

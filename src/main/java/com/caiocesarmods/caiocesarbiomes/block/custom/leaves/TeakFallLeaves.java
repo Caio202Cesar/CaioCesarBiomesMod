@@ -35,7 +35,7 @@ public class TeakFallLeaves extends LeavesBlock implements IForgeShearable {
      */
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         if ("FALL".equals(currentSeason) && nextStage != null && random.nextInt(2) == 0) {
 

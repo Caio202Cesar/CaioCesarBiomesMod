@@ -41,7 +41,7 @@ public class LaurelOakSapling extends SaplingBlock {
     //Hardy to zone 6 to 10
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
 
         Biome biome = world.getBiome(pos);
 

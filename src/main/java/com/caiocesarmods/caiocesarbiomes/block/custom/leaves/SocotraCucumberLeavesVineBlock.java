@@ -38,7 +38,7 @@ public class SocotraCucumberLeavesVineBlock extends LeavesBlock implements IGrow
     }
 
     private static boolean doesWinterCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature();
@@ -68,7 +68,7 @@ public class SocotraCucumberLeavesVineBlock extends LeavesBlock implements IGrow
         }
 
         //Seasonal dry out
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
         String currentPhase = SeasonalPhase.getPhase(world.getDayTime());
 
         Biome biome = world.getBiome(pos);

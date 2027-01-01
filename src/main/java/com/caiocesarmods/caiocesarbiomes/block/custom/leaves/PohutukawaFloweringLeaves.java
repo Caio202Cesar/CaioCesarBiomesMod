@@ -66,7 +66,7 @@ public class PohutukawaFloweringLeaves extends LeavesBlock implements IGrowable 
 
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
@@ -104,7 +104,7 @@ public class PohutukawaFloweringLeaves extends LeavesBlock implements IGrowable 
     }
 
     private boolean isClimateSuitable(ServerWorld world, BlockPos pos) {
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
 
         Biome biome = world.getBiome(pos);
         float temp = biome.getTemperature(pos);

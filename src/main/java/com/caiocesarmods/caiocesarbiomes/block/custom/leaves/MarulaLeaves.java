@@ -34,7 +34,7 @@ public class MarulaLeaves extends LeavesBlock implements IForgeShearable {
      */
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         //Real life marula fruits on SUMMER, which corresponds to the wet season in most savanna climates (Koopen's Aw) in real life.
         //However, since Minecraft's season mods usually takes the SUMMER as these climates' dry season and the WINTER as the wet one, the mod's marula tree will fruit in the WINTER.

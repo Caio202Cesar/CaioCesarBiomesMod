@@ -44,7 +44,7 @@ public class JapaneseMapleSapling extends SaplingBlock {
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
 
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
         Biome biome = world.getBiome(pos);
         float temp = biome.getTemperature(pos);
 

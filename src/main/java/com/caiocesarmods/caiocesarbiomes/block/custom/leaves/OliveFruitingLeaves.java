@@ -43,7 +43,7 @@ public class OliveFruitingLeaves extends LeavesBlock implements IForgeShearable 
      */
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         if ("WINTER".equals(currentSeason) && nextStage != null && random.nextInt(60) == 0) {
 

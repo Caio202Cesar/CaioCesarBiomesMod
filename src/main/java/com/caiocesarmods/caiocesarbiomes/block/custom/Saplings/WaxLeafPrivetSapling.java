@@ -45,7 +45,7 @@ public class WaxLeafPrivetSapling extends SaplingBlock {
     //Hardy to zone 7 to 10 (L. japonicum e L. lucidum)
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
 
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
         float minTemp = 0.7f;

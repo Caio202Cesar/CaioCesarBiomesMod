@@ -35,7 +35,7 @@ public class SausageTreeFruitingLeaves extends LeavesBlock implements IForgeShea
      */
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         if ("WINTER".equals(currentSeason) && nextStage != null && random.nextInt(45) == 0) {
 

@@ -44,7 +44,7 @@ public class MarulaSapling extends SaplingBlock {
 
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
 
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
         float minTemp = 0.85f;

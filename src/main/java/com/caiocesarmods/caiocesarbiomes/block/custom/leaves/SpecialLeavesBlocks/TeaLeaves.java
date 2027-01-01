@@ -31,7 +31,7 @@ public class TeaLeaves extends LeavesBlock implements IForgeShearable {
     }
 
     private static boolean doesWinterCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature();

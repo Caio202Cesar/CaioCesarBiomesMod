@@ -42,7 +42,7 @@ public class PersimmonFallFruitingLeaves extends LeavesBlock implements IForgeSh
      */
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         if ("WINTER".equals(currentSeason) && nextStage != null && random.nextInt(15) == 0) {
 

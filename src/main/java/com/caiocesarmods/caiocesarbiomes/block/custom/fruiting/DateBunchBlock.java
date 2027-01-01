@@ -45,7 +45,7 @@ public class DateBunchBlock extends Block implements IForgeShearable {
      */
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
 
         if ("FALL".equals(currentSeason) && random.nextFloat() < 0.0025F) {
 

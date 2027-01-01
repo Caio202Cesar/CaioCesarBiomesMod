@@ -29,7 +29,7 @@ public class CookPineSapling extends SaplingBlock {
     //Hardy to zone 9
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
 
         float biomeTemp = world.getBiome(pos).getTemperature(pos);
         float minTempToGrow = 0.8f;
