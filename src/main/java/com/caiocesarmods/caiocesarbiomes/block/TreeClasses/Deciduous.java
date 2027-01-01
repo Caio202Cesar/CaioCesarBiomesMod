@@ -168,13 +168,30 @@ public class Deciduous {
                     null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 2,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false)); //May produce cottons => string source
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false));
+    //May produce cottons between late-spring and early summer => string source (if female) = class PoplarFruitingLeaves
     public static final RegistryObject<Block> BLACK_POPLAR_FALL_LEAVES = registerBlock("black_poplar_fall_leaves",
-            () -> new BlackPoplarFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.BLACK_POPLAR_BRANCHES));
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BLACK_POPLAR_LEAVES,
+                    Deciduous.BLACK_POPLAR_BRANCHES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 2,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> BLACK_POPLAR_BRANCHES = registerBlock("black_poplar_branches",
-            () -> new BlackPoplarWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.BLACK_POPLAR_LEAVES));
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.BLACK_POPLAR_LEAVES,
+                    Deciduous.BLACK_POPLAR_FALL_LEAVES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 2,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> BLACK_POPLAR_SAPLING = registerBlock("black_poplar_sapling",
             BlackPoplarSapling::new);
     @SuppressWarnings("deprecation")
@@ -188,6 +205,7 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.FREMONT_POPLAR_FALL_LEAVES,
+                    Deciduous.FREMONT_POPLAR_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
@@ -195,6 +213,7 @@ public class Deciduous {
     public static final RegistryObject<Block> FREMONT_POPLAR_FALL_LEAVES = registerBlock("fremont_poplar_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.FREMONT_POPLAR_LEAVES,
                     Deciduous.FREMONT_POPLAR_BRANCHES,
                     null,
                     null,
@@ -206,6 +225,7 @@ public class Deciduous {
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.FREMONT_POPLAR_LEAVES,
+                    Deciduous.FREMONT_POPLAR_FALL_LEAVES,
                     null,
                     null,
                     ModBlocks.DEAD_BRANCHES,
@@ -240,6 +260,7 @@ public class Deciduous {
     public static final RegistryObject<Block> GINKGO_FALL_LEAVES = registerBlock("ginkgo_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.GINKGO_LEAVES,
                     Deciduous.GINKGO_BRANCHES,
                     null,
                     null,
@@ -250,6 +271,7 @@ public class Deciduous {
     public static final RegistryObject<Block> GINKGO_FALL_FRUITING_LEAVES = registerBlock("ginkgo_fall_fruiting_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.GINKGO_FRUITING_LEAVES,
                     Deciduous.GINKGO_BRANCHES,
                     Deciduous.GINKGO_FALL_LEAVES,
                     ModItems.GINKGO_FRUIT,
@@ -261,8 +283,20 @@ public class Deciduous {
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.GINKGO_LEAVES,
+                    Deciduous.GINKGO_FALL_LEAVES,
                     null,
                     null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false,false));
+    public static final RegistryObject<Block> GINKGO_FRUITING_BRANCHES = registerBlock("ginkgo_fruiting_branches",
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.GINKGO_FRUITING_LEAVES,
+                    Deciduous.GINKGO_FALL_FRUITING_LEAVES,
+                    Deciduous.GINKGO_BRANCHES,
+                    ModItems.GINKGO_FRUIT,
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
