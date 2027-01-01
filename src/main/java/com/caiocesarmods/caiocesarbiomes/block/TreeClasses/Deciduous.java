@@ -547,7 +547,7 @@ public class Deciduous {
                     null,
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
-                    SummerHeat.COOLER, SummerHeat.UNBEARABLE, false));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.UNBEARABLE, false));
     public static final RegistryObject<Block> PLANE_FALL_LEAVES = registerBlock("plane_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -558,7 +558,7 @@ public class Deciduous {
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
-                    SummerHeat.COOLER, SummerHeat.SCORCHING, false, false));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> PLANE_BRANCHES = registerBlock("plane_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -569,7 +569,7 @@ public class Deciduous {
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
-                    SummerHeat.COOLER, SummerHeat.SCORCHING, false, false));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> PLANE_SAPLING = registerBlock("plane_sapling",
             PlaneSapling::new);
     @SuppressWarnings("deprecation")
@@ -583,6 +583,7 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.RED_MAPLE_FALL_LEAVES,
+                    Deciduous.RED_MAPLE_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
@@ -590,17 +591,25 @@ public class Deciduous {
     public static final RegistryObject<Block> RED_MAPLE_FALL_LEAVES = registerBlock("red_maple_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.RED_MAPLE_LEAVES,
                     Deciduous.RED_MAPLE_BRANCHES,
                     null,
-                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false, false));
     public static final RegistryObject<Block> RED_MAPLE_BRANCHES = registerBlock("red_maple_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.RED_MAPLE_LEAVES,
+                    Deciduous.RED_MAPLE_FALL_LEAVES,
+                    null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 3));
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false, false));
     public static final RegistryObject<Block> RED_MAPLE_SAPLING = registerBlock("red_maple_sapling",
             RedMapleSapling::new);
     @SuppressWarnings("deprecation")
