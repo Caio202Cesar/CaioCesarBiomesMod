@@ -69,7 +69,7 @@ public class SocotraCucumberLeavesVineBlock extends LeavesBlock implements IGrow
 
         //Seasonal dry out
         Season currentSeason = Season.getSeason(world.getDayTime());
-        String currentPhase = SeasonalPhase.getPhase(world.getDayTime());
+        SeasonalPhase currentPhase = SeasonalPhase.getPhase(world.getDayTime());
 
         Biome biome = world.getBiome(pos);
         float temp = biome.getTemperature(pos);

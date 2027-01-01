@@ -36,7 +36,7 @@ public class CommonMyrtleFloweringLeaves extends LeavesBlock implements IForgeSh
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         Season currentSeason = Season.getSeason(worldIn.getDayTime());
-        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
+        SeasonalPhase currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         if ("LATE_SUMMER".equals(currentPhase) && nextStage != null && random.nextInt(125) == 0) {
 

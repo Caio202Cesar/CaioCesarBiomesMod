@@ -61,7 +61,7 @@ public class BeechCooperLeaves extends LeavesBlock implements IGrowable {
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
         Season currentSeason = Season.getSeason(worldIn.getDayTime());
-        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
+        SeasonalPhase currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         if ("SUMMER".equals(currentSeason)) {
             worldIn.setBlockState(pos, withAge(state, getMaxAge()), 2);

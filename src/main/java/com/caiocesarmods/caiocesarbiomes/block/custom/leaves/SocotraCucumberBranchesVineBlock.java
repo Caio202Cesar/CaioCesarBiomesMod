@@ -64,7 +64,7 @@ public class SocotraCucumberBranchesVineBlock extends LeavesBlock implements IGr
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         Season currentSeason = Season.getSeason(world.getDayTime());
-        String currentPhase = SeasonalPhase.getPhase(world.getDayTime());
+        SeasonalPhase currentPhase = SeasonalPhase.getPhase(world.getDayTime());
 
         Biome biome = world.getBiome(pos);
         float temp = biome.getTemperature(pos);

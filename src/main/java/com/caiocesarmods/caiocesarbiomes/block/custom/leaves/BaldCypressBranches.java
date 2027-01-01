@@ -4,6 +4,7 @@ import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
+import com.caiocesarmods.caioclimates.Seasons.ISeasonalLeaves;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
@@ -20,7 +21,7 @@ import net.minecraftforge.common.IForgeShearable;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class BaldCypressBranches extends LeavesBlock implements IForgeShearable {
+public class BaldCypressBranches extends LeavesBlock implements IForgeShearable, ISeasonalLeaves {
     private final Supplier<Block> greenStage;
     private final Supplier<Block> frostDamage;
 
@@ -51,7 +52,7 @@ public class BaldCypressBranches extends LeavesBlock implements IForgeShearable 
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         Season currentSeason = Season.getSeason(worldIn.getDayTime());
-        String currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
+        SeasonalPhase currentPhase = SeasonalPhase.getPhase(worldIn.getDayTime());
 
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature(pos);
@@ -65,7 +66,7 @@ public class BaldCypressBranches extends LeavesBlock implements IForgeShearable 
             return;
         }
 
-        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
+        float rainChance = pattern.getRainChance(currentPhase);
 
         //Tropical drought response
         if (greenStage != null) {
@@ -144,5 +145,10 @@ public class BaldCypressBranches extends LeavesBlock implements IForgeShearable 
 
     public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
         return 100;
+    }
+
+    @Override
+    public void synchronizeSeason(BlockState blockState, ServerWorld serverWorld, BlockPos blockPos, SeasonalPhase seasonalPhase) {
+
     }
 }
