@@ -2577,9 +2577,28 @@ public class TreeFeatures {
                     .setHeightmap(Heightmap.Type.MOTION_BLOCKING).build())));
 
 
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> LIQUIDAMBAR_TREE = register("liquidambar_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(States.LIQUIDAMBAR_LOG),
+                    new SimpleBlockStateProvider(States.LIQUIDAMBAR_LEAVES),
+                    new SpruceFoliagePlacer(FeatureSpread.create(3), FeatureSpread.create(4), FeatureSpread.create(6)),
+                    new StraightTrunkPlacer(7, 4, 0),
+                    new TwoLayerFeature(1, 0, 1)))
+                    .setDecorators(ImmutableList.of(Features.Placements.BEES_0002_PLACEMENT)).build()));
+    public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> LIQUIDAMBAR_FANCY_TREE = register("liquidambar_fancy_tree",
+            Feature.TREE.withConfiguration((new BaseTreeFeatureConfig.Builder(new SimpleBlockStateProvider(TreeFeatures.States.LIQUIDAMBAR_LOG),
+                    new SimpleBlockStateProvider(TreeFeatures.States.LIQUIDAMBAR_LEAVES),
+                    new FancyFoliagePlacer(FeatureSpread.create(2), FeatureSpread.create(4), 4),
+                    new FancyTrunkPlacer(10, 11, 3), new TwoLayerFeature(0, 0, 0,
+                    OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING)
+                    .setDecorators(ImmutableList.of(Features.Placements.BEES_002_PLACEMENT)).build()));
+
+
     public static final class States {
         protected static final BlockState ACEROLA_LOG = ModWood.ACEROLA_LOG.get().getDefaultState();
         protected static final BlockState ACEROLA_LEAVES = OrchardTrees.ACEROLA_LEAVES.get().getDefaultState();
+
+        protected static final BlockState LIQUIDAMBAR_LOG = ModWood.LIQUIDAMBAR_LOG.get().getDefaultState();
+        protected static final BlockState LIQUIDAMBAR_LEAVES = Deciduous.LIQUIDAMBAR_LEAVES.get().getDefaultState();
 
         protected static final BlockState BAMBOOLEAF_OAK_LOG = ModWood.BAMBOOLEAF_OAK_LOG.get().getDefaultState();
         protected static final BlockState BAMBOOLEAF_OAK_LEAVES = Evergreen.BAMBOOLEAF_OAK_LEAVES.get().getDefaultState();
