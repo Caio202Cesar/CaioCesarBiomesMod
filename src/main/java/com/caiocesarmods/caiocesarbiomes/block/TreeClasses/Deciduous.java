@@ -622,6 +622,7 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.RED_OAK_FALL_LEAVES,
+                    Deciduous.RED_OAK_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
@@ -629,15 +630,21 @@ public class Deciduous {
     public static final RegistryObject<Block> RED_OAK_FALL_LEAVES = registerBlock("red_oak_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.RED_OAK_LEAVES,
                     Deciduous.RED_MAPLE_BRANCHES,
+                    null,
                     com.caiocesarmods.caioclimates.item.ModItems.DARK_OAK_ACORN,
-                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, true));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false, true));
     public static final RegistryObject<Block> RED_OAK_BRANCHES = registerBlock("red_oak_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.RED_OAK_LEAVES,
+                    Deciduous.RED_OAK_FALL_LEAVES,
+                    null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3));
     public static final RegistryObject<Block> RED_OAK_SAPLING = registerBlock("red_oak_sapling",
