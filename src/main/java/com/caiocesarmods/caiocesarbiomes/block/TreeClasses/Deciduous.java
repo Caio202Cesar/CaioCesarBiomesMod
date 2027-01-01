@@ -50,6 +50,7 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.ASPEN_FALL_LEAVES,
+                    Deciduous.ASPEN_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 1,
@@ -57,6 +58,7 @@ public class Deciduous {
     public static final RegistryObject<Block> ASPEN_FALL_LEAVES = registerBlock("aspen_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.ASPEN_LEAVES,
                     Deciduous.ASPEN_BRANCHES,
                     null,
                     null,
@@ -68,6 +70,7 @@ public class Deciduous {
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.ASPEN_LEAVES,
+                    Deciduous.ASPEN_FALL_LEAVES,
                     null,
                     null,
                     ModBlocks.DEAD_BRANCHES,
@@ -106,6 +109,7 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.BEECH_FALL_LEAVES,
+                    Deciduous.BEECH_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
@@ -119,6 +123,7 @@ public class Deciduous {
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.BEECH_LEAVES,
+                    Deciduous.BEECH_FALL_LEAVES,
                     null,
                     null,
                     ModBlocks.DEAD_BRANCHES,
@@ -140,6 +145,7 @@ public class Deciduous {
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.COOPER_BEECH_LEAVES,
+                    Deciduous.COOPER_BEECH_FALL_LEAVES,
                     null,
                     null,
                     ModBlocks.DEAD_BRANCHES,
@@ -158,6 +164,7 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.BLACK_POPLAR_FALL_LEAVES,
+                    Deciduous.BLACK_POPLAR_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_SMALL_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 2,
