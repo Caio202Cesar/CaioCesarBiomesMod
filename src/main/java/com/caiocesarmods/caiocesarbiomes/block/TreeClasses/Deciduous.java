@@ -375,9 +375,16 @@ public class Deciduous {
                     (world, pos) -> HardinessZones.getZone(world, pos) < 6,
                     SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> RED_LENGA_BRANCHES = registerBlock("lenga_red_branches",
-            () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    Deciduous.RED_LENGA_LEAVES));
+                    Deciduous.RED_LENGA_LEAVES,
+                    Deciduous.RED_LENGA_FALL_LEAVES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> LENGA_RED_SAPLING = registerBlock("lenga_red_sapling",
             LengaRedSapling::new);
 
@@ -402,9 +409,16 @@ public class Deciduous {
                     (world, pos) -> HardinessZones.getZone(world, pos) < 6,
                     SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> ORANGE_LENGA_BRANCHES = registerBlock("lenga_orange_branches",
-            () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    Deciduous.ORANGE_LENGA_LEAVES));
+                    Deciduous.ORANGE_LENGA_LEAVES,
+                    Deciduous.ORANGE_LENGA_FALL_LEAVES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> LENGA_ORANGE_SAPLING = registerBlock("lenga_orange_sapling",
             LengaOrangeSapling::new);
 
@@ -429,9 +443,16 @@ public class Deciduous {
                     (world, pos) -> HardinessZones.getZone(world, pos) < 6,
                     SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> YELLOW_LENGA_BRANCHES = registerBlock("lenga_yellow_branches",
-            () -> new LengaWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
-                    Deciduous.YELLOW_LENGA_LEAVES));
+                    Deciduous.YELLOW_LENGA_LEAVES,
+                    Deciduous.YELLOW_LENGA_FALL_LEAVES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> LENGA_YELLOW_SAPLING = registerBlock("lenga_yellow_sapling",
             LengaYellowSapling::new);
 
@@ -482,8 +503,13 @@ public class Deciduous {
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.NOTHOFAGUS_ANTARCTICA_LEAVES,
+                    Deciduous.NOTHOFAGUS_ANTARCTICA_FALL_LEAVES,
+                    null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 6));
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 6,
+                    SummerHeat.ICY, SummerHeat.HOT, false,false));
     public static final RegistryObject<Block> NOTHOFAGUS_ANTARCTICA_SAPLING = registerBlock("nothofagus_antarctica_sapling",
             NothofagusAntarcticaSapling::new);
     @SuppressWarnings("deprecation")
