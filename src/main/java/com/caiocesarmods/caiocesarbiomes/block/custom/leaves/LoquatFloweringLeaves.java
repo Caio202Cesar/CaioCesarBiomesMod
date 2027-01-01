@@ -1,7 +1,9 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
+import com.caiocesarmods.caioclimates.Seasons.ISeasonalLeaves;
 import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.util.Direction;
@@ -12,7 +14,7 @@ import net.minecraftforge.common.IForgeShearable;
 
 import java.util.Random;
 
-public class LoquatFloweringLeaves extends LeavesBlock implements IForgeShearable {
+public class LoquatFloweringLeaves extends LeavesBlock implements IForgeShearable, ISeasonalLeaves {
     public LoquatFloweringLeaves(Properties properties) {
         super(properties);
 
@@ -32,46 +34,42 @@ public class LoquatFloweringLeaves extends LeavesBlock implements IForgeShearabl
      */
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
-        String currentSeason = Season.getSeason(worldIn.getDayTime());
+        Season currentSeason = Season.getSeason(worldIn.getDayTime());
+
+        boolean fruitingSeasons = currentSeason == Season.WINTER || currentSeason == Season.SPRING;
 
         // Only operate in winter
-        if ("WINTER".equals(currentSeason) && random.nextInt(25) == 0) {
+        if (fruitingSeasons && random.nextInt(25) == 0) {
             float temp = worldIn.getBiome(pos).getTemperature(pos);
 
             int distance = state.get(LeavesBlock.DISTANCE);
             boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
-            // --- ZONE 9 and 10 → Full fruiting ---
-            if (temp >= 0.80F && temp <= 0.89F) {
+            // --- ZONE 10 → Full fruiting ---
+            if (temp > 0.85F && temp < 0.89F) {
                 setFruiting(worldIn, pos, distance, persistent);
                 return;
             }
 
-            // --- ZONE 8 → rare fruit---
-            if (temp <= 0.79F && temp >= 0.75F) {
-                if (random.nextInt(10) == 0) {
+            // --- ZONE 9 → rare loss during winter ---
+            if (temp > 0.8F && temp < 0.84F && currentSeason == Season.WINTER) {
+                if (random.nextInt(900) == 0) {
                     setNormal(worldIn, pos, distance, persistent);
                 }
-                if (random.nextInt(1200) == 0) {
+                if (random.nextInt(25) == 0) {
                     setFruiting(worldIn, pos, distance, persistent);
                 }
             }
-        }
 
-        if ("SPRING".equals(currentSeason) && random.nextInt(2) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            setNormal(worldIn, pos, distance, persistent);
-
-        }
-
-        if ("SUMMER".equals(currentSeason) && random.nextInt(2) == 0) {
-            int distance = state.get(LeavesBlock.DISTANCE);
-            boolean persistent = state.get(LeavesBlock.PERSISTENT);
-
-            setNormal(worldIn, pos, distance, persistent);
-
+            // --- ZONE 8 → rare fruit---
+            if (temp < 0.79F && temp > 0.75F) {
+                if (random.nextInt(10) == 0) {
+                    setNormal(worldIn, pos, distance, persistent);
+                }
+                if (random.nextInt(900) == 0) {
+                    setFruiting(worldIn, pos, distance, persistent);
+                }
+            }
         }
     }
 
@@ -108,5 +106,20 @@ public class LoquatFloweringLeaves extends LeavesBlock implements IForgeShearabl
 
     public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
         return 100;
+    }
+
+    @Override
+    public void synchronizeSeason(BlockState blockState, ServerWorld serverWorld, BlockPos blockPos, SeasonalPhase seasonalPhase) {
+
+        Season currentSeason = Season.getSeason(serverWorld.getDayTime());
+
+        if (currentSeason == Season.SUMMER) {
+
+            int distance = blockState.get(LeavesBlock.DISTANCE);
+            boolean persistent = blockState.get(LeavesBlock.PERSISTENT);
+
+            setNormal(serverWorld, blockPos, distance, persistent);
+
+        }
     }
 }

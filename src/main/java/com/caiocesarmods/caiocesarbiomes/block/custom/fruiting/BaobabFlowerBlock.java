@@ -28,29 +28,27 @@ public class BaobabFlowerBlock extends Block {
         return true;
     }
 
+    @SuppressWarnings("deprecation")
     @Override
     public void randomTick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         super.randomTick(state, world, pos, random);
 
-        String currentSeason = Season.getSeason(world.getDayTime());
+        Season currentSeason = Season.getSeason(world.getDayTime());
 
         Biome biome = world.getBiome(pos);
         float temp = biome.getTemperature(pos);
 
-        if (temp >= 0.9F && "SPRING".equals(currentSeason) && random.nextInt(15) == 0) {
+        if (random.nextInt(55) == 0) {
             world.setBlockState(pos, Deciduous.BAOBAB_FRUIT.get().getDefaultState());
         }
 
-        if (temp <= 0.89F && "FALL".equals(currentSeason) && random.nextInt(15) == 0) {
-            world.setBlockState(pos, Deciduous.BAOBAB_FRUIT.get().getDefaultState());
-        }
-
-        //Frost kill buds
-        if (temp < 0.84F && "WINTER".equals(currentSeason) && random.nextInt(5) == 0) {
+        //Frost kill buds even in hardiness zone 10
+        if (temp < 0.89F && currentSeason == Season.WINTER && random.nextInt(5) == 0) {
             world.destroyBlock(pos, false);
         }
     }
 
+    @SuppressWarnings("deprecation")
     @Override
     public boolean isValidPosition(BlockState state, IWorldReader world, BlockPos pos) {
         BlockState above = world.getBlockState(pos.up());
@@ -72,6 +70,8 @@ public class BaobabFlowerBlock extends Block {
         return 10;
     }
 
+    @SuppressWarnings("deprecation")
+    @Override
     public PushReaction getPushReaction(BlockState state) {
         return PushReaction.DESTROY;
     }
