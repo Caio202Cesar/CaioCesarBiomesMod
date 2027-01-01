@@ -7,7 +7,6 @@ import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
 import com.caiocesarmods.caioclimates.Seasons.Season;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
-import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDeciduousLeaves;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;

@@ -9,7 +9,7 @@ import com.caiocesarmods.caiocesarbiomes.block.custom.logs.BananaLog;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
-import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateCropLeavesBlock;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDecidous.TemperateCropLeavesBlock;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.FlowerPotBlock;
