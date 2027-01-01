@@ -460,7 +460,7 @@ public class Deciduous {
     public static final RegistryObject<Block> LIQUIDAMBAR_LEAVES = registerBlock("liquidambar_leaves",
             ModLeaves::new);
     public static final RegistryObject<Block> LIQUIDAMBAR_SAPLING = registerBlock("liquidambar_sapling",
-            ChampakSapling::new);
+            LiquidambarSapling::new);
 
     /// M
     //Mesquite
@@ -543,24 +543,33 @@ public class Deciduous {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.PLANE_FALL_LEAVES,
-                    null,
-                    ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false));
-    public static final RegistryObject<Block> PLANE_FALL_LEAVES = registerBlock("plane_fall_leaves",
-            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.PLANE_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_LARGE_BROAD_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.SCORCHING, false));
+                    SummerHeat.COOLER, SummerHeat.UNBEARABLE, false));
+    public static final RegistryObject<Block> PLANE_FALL_LEAVES = registerBlock("plane_fall_leaves",
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.PLANE_LEAVES,
+                    Deciduous.PLANE_BRANCHES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> PLANE_BRANCHES = registerBlock("plane_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.PLANE_LEAVES,
+                    Deciduous.PLANE_FALL_LEAVES,
+                    null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 4));
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> PLANE_SAPLING = registerBlock("plane_sapling",
             PlaneSapling::new);
     @SuppressWarnings("deprecation")

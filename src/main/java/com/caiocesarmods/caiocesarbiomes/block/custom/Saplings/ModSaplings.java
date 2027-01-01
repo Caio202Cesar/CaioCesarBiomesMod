@@ -207,6 +207,8 @@ public class ModSaplings {
         RenderTypeLookup.setRenderLayer(Deciduous.LENGA_RED_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Deciduous.LENGA_YELLOW_SAPLING.get(), RenderType.getCutout());
 
+        RenderTypeLookup.setRenderLayer(Deciduous.LIQUIDAMBAR_SAPLING.get(), RenderType.getCutout());
+
         RenderTypeLookup.setRenderLayer(Evergreen.LIVE_OAK_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Evergreen.POTTED_LIVE_OAK_SAPLING.get(), RenderType.getCutout());
         RenderTypeLookup.setRenderLayer(Evergreen.MOSSED_LIVE_OAK_SAPLING.get(), RenderType.getCutout());

@@ -25,7 +25,7 @@ import java.util.Random;
 
 public class PlaneSapling extends SaplingBlock {
     public PlaneSapling() {
-        super(new FigTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
+        super(new PlaneTree(), Properties.from(Blocks.OAK_SAPLING).hardnessAndResistance(0.0f)
                 .sound(SoundType.PLANT));
     }
 
@@ -108,7 +108,7 @@ public class PlaneSapling extends SaplingBlock {
         return 60;
     }
 
-    private static class FigTree extends Tree {
+    private static class PlaneTree extends Tree {
         @Nullable
         @Override
         protected ConfiguredFeature<BaseTreeFeatureConfig, ?> getTreeFeature(Random random, boolean p_225546_2_) {
