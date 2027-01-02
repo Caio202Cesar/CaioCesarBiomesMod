@@ -1,11 +1,13 @@
 package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
 
-import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
+import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeatHelper;
+import com.caiocesarmods.caioclimates.Seasons.ISeasonalLeaves;
 import com.caiocesarmods.caioclimates.Seasons.Season;
+import com.caiocesarmods.caioclimates.Seasons.SeasonTransitionManager;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -20,20 +22,23 @@ import net.minecraftforge.common.IForgeShearable;
 import java.util.Random;
 import java.util.function.Supplier;
 
-public class FigLeaves extends LeavesBlock implements IForgeShearable {
+import static com.caiocesarmods.caioclimates.Seasons.SeasonTransitionManager.shouldAdvanceToFall;
+
+public class FigLeaves extends LeavesBlock implements IForgeShearable, ISeasonalLeaves {
     private final Supplier<Block> fruitingStage;
     private final Supplier<Block> fallStage;
-    private final Supplier<Block> dryTropicalStage;
+    private final Supplier<Block> winterStage;
     private final Supplier<Block> scorchedStage;
 
     public FigLeaves(Properties properties,
-                     Supplier<Block> fruitingStage, Supplier<Block> fallStage,
-                     Supplier<Block> dryTropicalStage, Supplier<Block> scorchedStage) {
+                     Supplier<Block> fruitingStage,
+                     Supplier<Block> fallStage, Supplier<Block> winterStage,
+                     Supplier<Block> scorchedStage) {
 
         super(properties);
         this.fruitingStage = fruitingStage;
         this.fallStage = fallStage;
-        this.dryTropicalStage = dryTropicalStage;
+        this.winterStage = winterStage;
         this.scorchedStage = scorchedStage;
     }
 
@@ -47,12 +52,12 @@ public class FigLeaves extends LeavesBlock implements IForgeShearable {
         Biome biome = worldIn.getBiome(pos);
         float temp = biome.getTemperature();
 
-        return "WINTER".equals(currentSeason) && temp < 0.5F;
+        return currentSeason == Season.WINTER && temp < 0.5F;
     }
 
     public static boolean doesWarmerSeasonsCauseFrostDamage(ServerWorld worldIn, BlockPos pos) {
         SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(worldIn, pos));
-        return heat == SummerHeat.ICY || heat == SummerHeat.TUNDRA_COLD;
+        return heat == SummerHeat.ICY || heat == SummerHeat.TUNDRA_COLD || heat == SummerHeat.COOLER;
     }
 
     public static boolean isBiomeHeatScorching(ServerWorld worldIn, BlockPos pos) {
@@ -78,8 +83,10 @@ public class FigLeaves extends LeavesBlock implements IForgeShearable {
         int distance = state.get(LeavesBlock.DISTANCE);
         boolean persistent = state.get(LeavesBlock.PERSISTENT);
 
+        int zone = HardinessZones.getZone(worldIn, pos);
+
         //Defoliation pattern for tropical climates with dry season = defoliation at dry season
-        if (dryTropicalStage != null && temp > 0.9F && !isRiver) {
+        if (winterStage != null && temp > 0.9F && !isRiver) {
 
             DroughtPattern pattern = DroughtPatternRegistry.get(biome);
 
@@ -87,60 +94,42 @@ public class FigLeaves extends LeavesBlock implements IForgeShearable {
                 return;
             }
 
-            float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
+            float rainChance = pattern.getRainChance(currentPhase);
             float dryness = 1.0F - rainChance;
 
             if (dryness > 0.85F && random.nextFloat() < dryness) {
 
-                BlockState newState = dryTropicalStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
+                BlockState newState = winterStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
                         .with(LeavesBlock.PERSISTENT, persistent);
 
                 worldIn.setBlockState(pos, newState, 2);
             }
         }
 
-        //Fruiting pattern for tropical climates with dry season = fruiting at wet season
-        if (temp >= 0.9F && "WINTER".equals(currentSeason)
-                && biome.getPrecipitation() == Biome.RainType.NONE
-                && random.nextInt(55) == 0) {
+        /// Fall transition
+        if (temp < 0.89 && fallStage != null && shouldAdvanceToFall(currentPhase, zone, random, true)) {
 
-            worldIn.setBlockState(
-                    pos,
-                    OrchardTrees.FIG_FRUITING_LEAVES.get()
-                            .getDefaultState()
-                            .with(LeavesBlock.DISTANCE, distance)
-                            .with(LeavesBlock.PERSISTENT, persistent),
-                    3
-            );
+            BlockState newState = fallStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
+                    .with(LeavesBlock.PERSISTENT, persistent);
+
+            worldIn.setBlockState(pos, newState, 2);
+
         }
 
-        //Fruiting pattern for temperate climates
-        if (temp <= 0.89F && "SUMMER".equals(currentSeason) && random.nextInt(55) == 0) {
+        /// Fruiting
+        if (currentSeason == Season.SUMMER && fruitingStage != null && random.nextInt(55) == 0) {
 
-            worldIn.setBlockState(pos, OrchardTrees.FIG_FRUITING_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
+            if ((temp > 0.9F && biome.getPrecipitation() == Biome.RainType.NONE) //Fruiting pattern for tropical climates with dry season = fruiting at wet season
+                    || temp < 0.89F) //Temperate climates
+            {
+                BlockState newState = fruitingStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)
+                        .with(LeavesBlock.PERSISTENT, persistent);
+
+                worldIn.setBlockState(pos, newState, 2);
+            }
         }
 
-        //Fall pattern for subtropical biomes
-        if (temp <= 0.89F && temp >= 0.8F && "FALL".equals(currentSeason) && random.nextInt(45) == 0) {
-
-            worldIn.setBlockState(pos, OrchardTrees.FIG_FALL_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-        }
-
-        //Fall pattern for temperate biomes
-        if (temp <= 0.79F && "FALL".equals(currentSeason) && random.nextInt(30) == 0) {
-
-            worldIn.setBlockState(pos, OrchardTrees.FIG_FALL_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-        }
-
-        if (temp <= 0.89F && "WINTER".equals(currentSeason) && random.nextInt(5) == 0) {
-
-            worldIn.setBlockState(pos, OrchardTrees.FIG_FALL_LEAVES.get()
-                    .getDefaultState().with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
-        }
-
+        /// Leaf kill
         if (scorchedStage != null && ((doesWinterCauseFrostDamage(worldIn, pos)) || (doesWarmerSeasonsCauseFrostDamage(worldIn, pos))
                 || (isBiomeHeatScorching(worldIn, pos)))) {
 
@@ -157,5 +146,34 @@ public class FigLeaves extends LeavesBlock implements IForgeShearable {
 
     public int getFireSpreadSpeed(BlockState state, IBlockReader world, BlockPos pos, Direction face) {
         return 100;
+    }
+
+    @Override
+    public void synchronizeSeason(BlockState state, ServerWorld world, BlockPos pos, SeasonalPhase phase) {
+        int zone = HardinessZones.getZone(world, pos);
+
+        boolean summerOutdated = SeasonTransitionManager.isSummerStageOutdated(phase, zone);
+        boolean fallOutdated = SeasonTransitionManager.isFallStageOutdated(phase, zone);
+
+        int distance = state.get(LeavesBlock.DISTANCE);
+        boolean persistent = state.get(LeavesBlock.PERSISTENT);
+
+        if (summerOutdated && fallStage != null) {
+
+            BlockState newState = fallStage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            world.setBlockState(pos, newState, 2);
+
+            return;
+        }
+
+        if (fallOutdated && winterStage != null) {
+
+            BlockState newState = winterStage.get().getDefaultState()
+                    .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent);
+            world.setBlockState(pos, newState, 2);
+
+            return;
+        }
     }
 }
