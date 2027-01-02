@@ -24,6 +24,8 @@ import java.util.Random;
 import java.util.function.BiPredicate;
 import java.util.function.Supplier;
 
+import static com.caiocesarmods.caioclimates.Seasons.SeasonTransitionManager.shouldAdvanceToFall;
+
 public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
     private final Supplier<Block> fallStage;
     private final Supplier<Block> leafBurning;
@@ -84,7 +86,7 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
         boolean nether = biome.getCategory() == Biome.Category.NETHER;
 
         if ((state.get(TreeProperties.GENDER) == TreeGender.FEMALE)
-                && "SUMMER".equals(currentSeason)) {
+                && currentSeason == Season.SUMMER) {
 
             worldIn.setBlockState(pos, Deciduous.GINKGO_FRUITING_LEAVES.get().getDefaultState()
                             .with(LeavesBlock.DISTANCE, distance).with(LeavesBlock.PERSISTENT, persistent), 3);
@@ -93,9 +95,13 @@ public class GinkgoLeaves extends LeavesBlock implements IForgeShearable {
 
         //super.randomTick(state, worldIn, pos, random);
 
-        if (fallStage != null) {
+        if (fallStage != null && shouldAdvanceToFall(currentPhase, )) {
             //Zone 10
             if (temp > 0.85F && temp < 0.89F) {
+                //Usar should advance to fall
+                if ()
+
+
                 if (("LATE_FALL".equals(currentPhase) && random.nextInt(65) == 0)
                         || ("WINTER".equals(currentSeason) && random.nextInt(25) == 0)) {
 
