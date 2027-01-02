@@ -728,7 +728,7 @@ public class Deciduous {
                     Deciduous.ROWAN_FLOWERING_LEAVES,
                     Deciduous.ROWAN_FRUITING_LEAVES,
                     Deciduous.ROWAN_FALL_FRUITING_LEAVES,
-                    ROWAN_LEAVES,
+                    Deciduous.ROWAN_BRANCHES,
                     ModItems.ROWAN_BERRIES,
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,

@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.entity.custom;
 
 import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 
+import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.Deciduous;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.OrchardTrees;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
 import net.minecraft.entity.AgeableEntity;
