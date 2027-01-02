@@ -37,8 +37,7 @@ public class CrapeMyrtleFloweringLeaves extends LeavesBlock implements IForgeShe
         float temp = biome.getTemperature(pos);
 
         DroughtPattern pattern = DroughtPatternRegistry.get(biome);
-        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-
+        float rainChance = pattern.getRainChance(currentPhase);
         //Zone 11 to above (tropical) = wet climate
         if (temp > 0.9F) {
             return rainChance > 0.29F && random.nextFloat() < rainChance;

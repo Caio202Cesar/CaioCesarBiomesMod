@@ -76,8 +76,7 @@ public class SocotraCucumberBranchesVineBlock extends LeavesBlock implements IGr
             //Tropical drought response
             if (temp > 0.9F && pattern != null) {
 
-                float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-
+                float rainChance = pattern.getRainChance(currentPhase);
                 if (rainChance > 0.50F && random.nextFloat() < rainChance) {
 
                     BlockState nextState = Deciduous.SOCOTRA_CUCUMBER_LEAVES_VINE.get().getDefaultState();

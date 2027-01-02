@@ -76,8 +76,7 @@ public class BaldCypressLeaves extends LeavesBlock implements IForgeShearable {
                 return;
             }
 
-            float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-            float dryness = 1.0F - rainChance;
+            float rainChance = pattern.getRainChance(currentPhase);            float dryness = 1.0F - rainChance;
 
             if (dryness > 0.85F && random.nextFloat() < dryness) {
 

@@ -82,8 +82,7 @@ public class SocotraCucumberBranches extends LeavesBlock implements IForgeSheara
 
             if (temp > 0.9F && pattern != null) {
 
-                float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-
+                float rainChance = pattern.getRainChance(currentPhase);
                 if (rainChance > 0.50F && random.nextFloat() < rainChance) {
 
                     BlockState newState = nextStage.get().getDefaultState().with(LeavesBlock.DISTANCE, distance)

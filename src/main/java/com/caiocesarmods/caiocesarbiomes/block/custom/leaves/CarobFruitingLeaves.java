@@ -45,8 +45,7 @@ public class CarobFruitingLeaves extends LeavesBlock implements IForgeShearable 
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         Season currentSeason = Season.getSeason(worldIn.getDayTime());
-        String phase = SeasonalPhase.getPhase(worldIn.getDayTime());
-
+        SeasonalPhase phase = SeasonalPhase.getPhase(worldIn.getDayTime());
         if ("WINTER".equals(currentSeason) && nextStage != null && random.nextInt(25) == 0) {
 
             int dropCount = 1;

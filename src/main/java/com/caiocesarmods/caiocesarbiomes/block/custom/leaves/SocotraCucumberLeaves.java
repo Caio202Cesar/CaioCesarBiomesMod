@@ -83,8 +83,7 @@ public class SocotraCucumberLeaves extends LeavesBlock implements IForgeShearabl
             //Tropical drought response
             if (temp > 0.9F && pattern != null) {
 
-                float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-                float dryness = 1.0F - rainChance;
+                float rainChance = pattern.getRainChance(currentPhase);                float dryness = 1.0F - rainChance;
 
                 if (dryness > 0.90F && random.nextFloat() < dryness) {
 

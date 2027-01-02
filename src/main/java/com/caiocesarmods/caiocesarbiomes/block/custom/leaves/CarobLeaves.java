@@ -36,8 +36,7 @@ public class CarobLeaves extends LeavesBlock implements IForgeShearable {
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
         Season currentSeason = Season.getSeason(worldIn.getDayTime());
-        String phase = SeasonalPhase.getPhase(worldIn.getDayTime());
-
+        SeasonalPhase phase = SeasonalPhase.getPhase(worldIn.getDayTime());
         if ("LATE_SUMMER".equals(phase) && nextStage != null && random.nextInt(55) == 0) {
 
             int distance = state.get(LeavesBlock.DISTANCE);

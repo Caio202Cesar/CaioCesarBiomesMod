@@ -63,8 +63,7 @@ public class CrapeMyrtleBranches extends LeavesBlock implements IForgeShearable 
                     return;
                 }
 
-                float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(currentPhase));
-
+                float rainChance = pattern.getRainChance(currentPhase);
                 if (rainChance > 0.29F && random.nextFloat() < rainChance) {
 
                     BlockState newState = nextStage.get().getDefaultState()
