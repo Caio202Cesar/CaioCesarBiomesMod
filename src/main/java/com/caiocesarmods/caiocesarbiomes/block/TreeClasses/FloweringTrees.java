@@ -15,6 +15,7 @@ import com.caiocesarmods.caioclimates.Climate.SummerHeat.SummerHeat;
 import com.caiocesarmods.caioclimates.block.ModBlocks;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDecidous.TemperateCropLeavesBlock;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDecidous.TemperateDeciduousBlossomingBranches;
+import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TemperateDecidous.TemperateDeciduousFallLeaves;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TropicalDecidous.TropicalSubtropicalDeciduousBranches;
 import com.caiocesarmods.caioclimates.block.SeasonalLeaves.TropicalDecidous.TropicalSubtropicalDeciduousLeaves;
 import net.minecraft.block.*;
@@ -339,11 +340,27 @@ public class FloweringTrees {
             () -> new HawthornFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), FloweringTrees.HAWTHORN_FRUITING_LEAVES));
     public static final RegistryObject<Block> HAWTHORN_FALL_LEAVES = registerBlock("hawthorn_fall_leaves",
-            () -> new HawthornFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    FloweringTrees.HAWTHORN_LEAVES,
+                    FloweringTrees.HAWTHORN_BRANCHES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false, false));
     public static final RegistryObject<Block> HAWTHORN_FALL_FRUITING_LEAVES = registerBlock("hawthorn_fall_fruiting_leaves",
-            () -> new HawthornFallFruitingLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    FloweringTrees.HAWTHORN_FRUITING_LEAVES,
+                    FloweringTrees.HAWTHORN_FRUITING_BRANCHES,
+                    FloweringTrees.HAWTHORN_FALL_LEAVES,
+                    ModItems.ROWAN_BERRIES,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 4,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, true, false));
     public static final RegistryObject<Block> HAWTHORN_BRANCHES = registerBlock("hawthorn_branches",
             () -> new TemperateDeciduousBlossomingBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -355,7 +372,7 @@ public class FloweringTrees {
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.HOT, false, false));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false, false));
     public static final RegistryObject<Block> HAWTHORN_FRUITING_BRANCHES = registerBlock("hawthorn_fruiting_branches",
             () -> new TemperateDeciduousBlossomingBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -367,7 +384,7 @@ public class FloweringTrees {
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 4,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.HOT, true, true));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, true, true));
     public static final RegistryObject<Block> HAWTHORN_SAPLING = registerBlock("hawthorn_sapling",
             HawthornSapling::new);
     @SuppressWarnings("deprecation")

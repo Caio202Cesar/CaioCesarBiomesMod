@@ -704,7 +704,7 @@ public class Deciduous {
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.ROWAN_FRUITING_LEAVES,
                     Deciduous.ROWAN_FRUITING_BRANCHES,
-                    Deciduous.ROWAN_LEAVES,
+                    Deciduous.ROWAN_FALL_LEAVES,
                     ModItems.ROWAN_BERRIES,
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,
