@@ -203,9 +203,10 @@ public class Conifers {
                     Conifers.LARCH_FALL_LEAVES,
                     Conifers.LARCH_BRANCHES,
                     null,
+                    null,
                     ModBlocks.SCORCHED_CONIFER_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 1,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.WARM, false));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.WARM, false,false));
     public static final RegistryObject<Block> LARCH_FALL_LEAVES = registerBlock("larch_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
