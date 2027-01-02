@@ -667,8 +667,16 @@ public class Deciduous {
             () -> new RowanFloweringLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.ROWAN_FRUITING_LEAVES));
     public static final RegistryObject<Block> ROWAN_FALL_LEAVES = registerBlock("rowan_fall_leaves",
-            () -> new RowanFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
-                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE)));
+            () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+                    .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Deciduous.ROWAN_LEAVES,
+                    Deciduous.ROWAN_BRANCHES,
+                    null,
+                    null,
+                    ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 2,
+                    SummerHeat.TUNDRA_COLD, SummerHeat.HOT, false, false));
     public static final RegistryObject<Block> ROWAN_FALL_FRUITING_LEAVES = registerBlock("rowan_fall_fruiting_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -679,7 +687,7 @@ public class Deciduous {
                     ModBlocks.DEAD_BRANCHES,
                     ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 2,
-                    SummerHeat.TUNDRA_COLD, SummerHeat.HOT, true, true));
+                    SummerHeat.TUNDRA_COLD, SummerHeat.HOT, true, false));
     public static final RegistryObject<Block> ROWAN_BRANCHES = registerBlock("rowan_branches",
             () -> new RowanWinterBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.ROWAN_FLOWERING_LEAVES));
