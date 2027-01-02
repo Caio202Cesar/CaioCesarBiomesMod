@@ -2,6 +2,7 @@ package com.caiocesarmods.caiocesarbiomes.block.custom.Vines;
 
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
+import com.caiocesarmods.caioclimates.Climate.HardinessZones.HardinessZones;
 import com.caiocesarmods.caioclimates.Seasons.Season;import com.caiocesarmods.caiocesarbiomes.block.ModPlants;
 import com.caiocesarmods.caioclimates.Seasons.SeasonalPhase;
 import net.minecraft.block.Block;
@@ -219,11 +220,14 @@ public class ResurrectionFernDormantBlock extends Block implements IForgeShearab
         return true;
     }
 
-    public static final float MIN_TEMP = 0.6F;
-    public static final float MAX_TEMP = 1.2F;
+    public static final int MIN_ZONE = 7;
+    public static final int MAX_ZONE = 12;
 
     @Override
     public void randomTick(BlockState state, ServerWorld worldIn, BlockPos pos, Random random) {
+
+        int zone = HardinessZones.getZone(worldIn, pos);
+
         Season currentSeason = Season.getSeason(worldIn.getDayTime());
         SeasonalPhase phase = SeasonalPhase.getPhase(worldIn.getDayTime());
         Biome biome = worldIn.getBiome(pos);
@@ -235,12 +239,10 @@ public class ResurrectionFernDormantBlock extends Block implements IForgeShearab
             return;
         }
 
-        float rainChance = pattern.getRainChance(SeasonalPhase.valueOf(phase));
+        float rainChance = pattern.getRainChance(phase);
 
         boolean goWarmClimatesWetSeasonGreen = (temp > 0.75F && rainChance > 0.29F && random.nextFloat() < rainChance);
-        boolean goTemperateWarmerSeasonsGreen = (temp < 0.74F && "SPRING".equals(currentSeason)
-                || temp < 0.74F && "SUMMER".equals(currentSeason)
-                || temp < 0.74F && "FALL".equals(currentSeason));
+        boolean goTemperateWarmerSeasonsGreen = (temp < 0.74F && !(currentSeason == Season.WINTER));
 
         BlockState newState = state;
 
@@ -264,7 +266,7 @@ public class ResurrectionFernDormantBlock extends Block implements IForgeShearab
         }
 
         // Hardiness limit
-        if (temp < MIN_TEMP || temp > MAX_TEMP) {
+        if (zone < MIN_ZONE || zone > MAX_ZONE) {
             worldIn.destroyBlock(pos, false);
         }
     }

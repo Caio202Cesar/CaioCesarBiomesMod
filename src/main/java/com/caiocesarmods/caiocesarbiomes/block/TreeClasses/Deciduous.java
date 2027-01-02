@@ -702,7 +702,7 @@ public class Deciduous {
                     SummerHeat.TUNDRA_COLD, SummerHeat.HOT, true, false));
     /// ///////
     public static final RegistryObject<Block> ROWAN_BRANCHES = registerBlock("rowan_branches",
-            () -> new TemperateDeciduousBlossomBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousBlossomingBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Deciduous.ROWAN_LEAVES,
                     Deciduous.ROWAN_FALL_LEAVES,
@@ -713,7 +713,7 @@ public class Deciduous {
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
                     SummerHeat.TUNDRA_COLD, SummerHeat.VERY_HOT, false, false));
     public static final RegistryObject<Block> ROWAN_FRUITING_BRANCHES = registerBlock("rowan_fruiting_branches",
-            () -> new RowanWinterFruitingBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
+            () -> new TemperateDeciduousBlossomingBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE), Deciduous.ROWAN_FLOWERING_LEAVES));
     public static final RegistryObject<Block> ROWAN_SAPLING = registerBlock("rowan_sapling",
             RowanSapling::new);
