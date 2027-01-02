@@ -399,8 +399,6 @@ public class CaioCesarBiomesMod
             ModBiomeRelationships.register();
 
             WoodType.register(ModWoodTypes.LIGHTWOOD);
-
-            TreeFeatures.registerDioeciousTreeFeatures();
         });
     }
 
