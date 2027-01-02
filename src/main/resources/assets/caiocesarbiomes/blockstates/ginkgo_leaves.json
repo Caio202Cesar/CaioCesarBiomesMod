@@ -5,6 +5,84 @@
     },
     "distance=1,persistent=false,gender=female": {
       "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=1,persistent=true,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=1,persistent=true,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=2,persistent=false,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=2,persistent=false,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=2,persistent=true,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=2,persistent=true,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=3,persistent=false,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=3,persistent=false,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=3,persistent=true,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=3,persistent=true,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=4,persistent=false,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=4,persistent=false,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=4,persistent=true,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=4,persistent=true,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=5,persistent=false,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=5,persistent=false,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=5,persistent=true,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=5,persistent=true,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=6,persistent=false,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=6,persistent=false,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=6,persistent=true,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=6,persistent=true,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=7,persistent=false,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=7,persistent=false,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=7,persistent=true,gender=male": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
+    },
+    "distance=7,persistent=true,gender=female": {
+      "model": "caiocesarbiomes:block/ginkgo_leaves"
     }
   }
 }

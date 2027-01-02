@@ -2557,6 +2557,7 @@ public class TreeFeatures {
                     OptionalInt.of(4)))).setIgnoreVines().setHeightmap(Heightmap.Type.MOTION_BLOCKING)
                     .setDecorators(ImmutableList.of(Features.Placements.BEES_002_PLACEMENT)).build()));
 
+    //Ginko
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> CONIC_GINKGO_TREE = register("conic_ginkgo_tree",
             ModFeature.DIOECIOUS_TREE_INSTANCE.withConfiguration(
                     new BaseTreeFeatureConfig.Builder(
@@ -2569,7 +2570,6 @@ public class TreeFeatures {
                             new StraightTrunkPlacer(5, 5, 1),
                             new TwoLayerFeature(2, 0, 2))
                             .build()));
-
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> GINKGO_FANCY_TREE = register("ginkgo_fancy_tree",
             ModFeature.DIOECIOUS_TREE_INSTANCE.withConfiguration(
                     new BaseTreeFeatureConfig.Builder(
@@ -2583,7 +2583,6 @@ public class TreeFeatures {
                             .setIgnoreVines()
                             .setHeightmap(Heightmap.Type.MOTION_BLOCKING)
                             .build()));
-
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> LARGE_CONIC_GINKGO_TREE = register("large_conic_ginkgo_tree",
             ModFeature.DIOECIOUS_TREE_INSTANCE.withConfiguration(
                     new BaseTreeFeatureConfig.Builder(
@@ -2596,7 +2595,6 @@ public class TreeFeatures {
                             new GiantTrunkPlacer(13, 2, 14),
                             new TwoLayerFeature(1, 1, 2))
                             .build()));
-
     public static final ConfiguredFeature<BaseTreeFeatureConfig, ?> ANCIENT_GINKGO_TREE = register("ancient_ginkgo_tree",
             ModFeature.DIOECIOUS_TREE_INSTANCE.withConfiguration(
                     new BaseTreeFeatureConfig.Builder(
