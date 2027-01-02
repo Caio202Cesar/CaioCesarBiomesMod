@@ -3,6 +3,8 @@ package com.caiocesarmods.caiocesarbiomes.block.TreeClasses;
 import com.caiocesarmods.caiocesarbiomes.CaioCesarBiomesMod;
 import com.caiocesarmods.caiocesarbiomes.block.custom.Saplings.*;
 import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.*;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks.BaldCypressBranches;
+import com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks.BaldCypressLeaves;
 import com.caiocesarmods.caiocesarbiomes.block.custom.plants.BaldCypressAerialRoot;
 import com.caiocesarmods.caiocesarbiomes.item.ModItemGroup;
 import com.caiocesarmods.caiocesarbiomes.item.ModItems;
@@ -68,11 +70,14 @@ public class Conifers {
     public static final RegistryObject<Block> BALD_CYPRESS_FALL_LEAVES = registerBlock("bald_cypress_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Conifers.BALD_CYPRESS_LEAVES,
                     Conifers.BALD_CYPRESS_BRANCHES,
                     null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
+                    ModBlocks.CHARRED_BRANCHES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 3,
-                    SummerHeat.COOLER, SummerHeat.SCORCHING, false));
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> BALD_CYPRESS_BRANCHES = registerBlock("bald_cypress_branches",
             () -> new BaldCypressBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
@@ -196,6 +201,7 @@ public class Conifers {
             () -> new TemperateDeciduousLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Conifers.LARCH_FALL_LEAVES,
+                    Conifers.LARCH_BRANCHES,
                     null,
                     ModBlocks.SCORCHED_CONIFER_LEAVES,
                     (world, pos) -> HardinessZones.getZone(world, pos) < 1,
@@ -203,17 +209,25 @@ public class Conifers {
     public static final RegistryObject<Block> LARCH_FALL_LEAVES = registerBlock("larch_fall_leaves",
             () -> new TemperateDeciduousFallLeaves(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
+                    Conifers.LARCH_LEAVES,
                     Conifers.LARCH_BRANCHES,
                     null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 3,
-                    SummerHeat.COOLER, SummerHeat.SCORCHING, false));
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 1,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> LARCH_BRANCHES = registerBlock("larch_branches",
             () -> new TemperateDeciduousBranches(AbstractBlock.Properties.create(Material.LEAVES).hardnessAndResistance(0.2F).tickRandomly()
                     .notSolid().sound(SoundType.PLANT).harvestTool(ToolType.HOE),
                     Conifers.LARCH_LEAVES,
+                    Conifers.LARCH_FALL_LEAVES,
+                    null,
+                    null,
                     ModBlocks.DEAD_BRANCHES,
-                    (world, pos) -> HardinessZones.getZone(world, pos) < 0));
+                    ModBlocks.CHARRED_BRANCHES,
+                    (world, pos) -> HardinessZones.getZone(world, pos) < 1,
+                    SummerHeat.COOLER, SummerHeat.SCORCHING, false, false));
     public static final RegistryObject<Block> LARCH_SAPLING = registerBlock("larch_sapling",
             LarchSapling::new);
     @SuppressWarnings("deprecation")

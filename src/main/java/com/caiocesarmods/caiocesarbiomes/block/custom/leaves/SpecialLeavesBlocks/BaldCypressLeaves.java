@@ -1,4 +1,4 @@
-package com.caiocesarmods.caiocesarbiomes.block.custom.leaves;
+package com.caiocesarmods.caiocesarbiomes.block.custom.leaves.SpecialLeavesBlocks;
 
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPattern;
 import com.caiocesarmods.caioclimates.Climate.Drought.DroughtPatternRegistry;
@@ -39,7 +39,7 @@ public class BaldCypressLeaves extends LeavesBlock implements IForgeShearable {
 
     private static boolean isSummerColdBurning(World world, BlockPos pos) {
         SummerHeat heat = SummerHeat.fromTemperature(SummerHeatHelper.get(world, pos));
-        return heat == SummerHeat.ICY;
+        return heat == SummerHeat.ICY || heat == SummerHeat.TUNDRA_COLD;
     }
 
     public boolean ticksRandomly(BlockState state) {
