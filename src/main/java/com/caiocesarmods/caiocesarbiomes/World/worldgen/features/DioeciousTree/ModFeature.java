@@ -10,10 +10,24 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 public class ModFeature {
     public static final DeferredRegister<Feature<?>> FEATURES =
-            DeferredRegister.create(ForgeRegistries.FEATURES, CaioCesarBiomesMod.MOD_ID);
+            DeferredRegister.create(
+                    ForgeRegistries.FEATURES,
+                    CaioCesarBiomesMod.MOD_ID
+            );
 
+    // Instância disponível imediatamente
+    public static final DioeciousTreeFeature DIOECIOUS_TREE_INSTANCE =
+            new DioeciousTreeFeature();
+
+    // Registro da mesma instância no Forge
     public static final RegistryObject<Feature<BaseTreeFeatureConfig>>
-            DIOECIOUS_TREE = FEATURES.register("dioecious_tree", DioeciousTreeFeature::new);
+            DIOECIOUS_TREE =
+            FEATURES.register(
+                    "dioecious_tree",
+                    () -> DIOECIOUS_TREE_INSTANCE
+            );
 
-    public static void register(IEventBus eventBus) {FEATURES.register(eventBus);}
+    public static void register(IEventBus eventBus) {
+        FEATURES.register(eventBus);
+    }
 }

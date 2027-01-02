@@ -23,6 +23,7 @@ import com.caiocesarmods.caiocesarbiomes.World.worldgen.Biomes.ModBiomeRelations
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.DioeciousTree.ModFeature;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.FoliagePlacers.ModFoliagePlacer;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.TreeDecorators.ModTreeDecorators;
+import com.caiocesarmods.caiocesarbiomes.World.worldgen.features.features.TreeFeatures;
 import com.caiocesarmods.caiocesarbiomes.World.worldgen.gen.ModBiomeGeneration;
 import com.caiocesarmods.caiocesarbiomes.block.*;
 import com.caiocesarmods.caiocesarbiomes.block.TreeClasses.*;
@@ -399,6 +400,7 @@ public class CaioCesarBiomesMod
 
             WoodType.register(ModWoodTypes.LIGHTWOOD);
 
+            TreeFeatures.registerDioeciousTreeFeatures();
         });
     }
 
